@@ -149,12 +149,12 @@ View tour
 
 By plane
 
-### [Paris, France — 5-Day Group Tour](https://besttraveler.ge/en/tours/paris-france-group-tour/)
+### [Morocco Group Tour with a Stop in Rome](https://besttraveler.ge/en/tours/morocco-group-tour-via-rome/)
 
-5 days10–14 Nov 2026
+10 days / 9 nights13–22 Nov 2026
 
-5 days in Paris: Versailles, the Louvre, Montmartre, the Champs-Élysées and Notre-Dame.
+10 days: Rome, Marrakesh, Ait Ben Haddou, Rabat, Chefchaouen, Fes and Casablanca. Morocco visa included.
 
-per person2,500 GEL
+per person2,200 EUR
 
 View tour

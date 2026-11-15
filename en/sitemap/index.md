@@ -37,7 +37,6 @@ URL: https://besttraveler.ge/en/sitemap/
 
 - [Nile Cruise: Luxor, Aswan, Abu Simbel, Hurghada and El Gouna](https://besttraveler.ge/en/tours/nile-cruise-luxor-aswan-hurghada/)
 - [Hurghada, Luxor, Port Said and the Suez Canal — 7 Days](https://besttraveler.ge/en/tours/egypt-hurghada-luxor-suez-canal-tour/)
-- [Paris, France — 5-Day Group Tour](https://besttraveler.ge/en/tours/paris-france-group-tour/)
 - [Morocco Group Tour with a Stop in Rome](https://besttraveler.ge/en/tours/morocco-group-tour-via-rome/)
 - [France: Alsace and Paris — Group Tour from Kutaisi](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
 - [Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria](https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/)
@@ -45,6 +44,7 @@ URL: https://besttraveler.ge/en/sitemap/
 - [Bari and Puglia, Italy — New Year Group Tour via Yerevan](https://besttraveler.ge/en/tours/italy-bari-puglia-new-year-tour/)
 - [Lake Nasser Cruise, Cairo and Luxor — Group Tour](https://besttraveler.ge/en/tours/egypt-lake-nasser-cruise-cairo-luxor/)
 - [New Year Tour: Alsace, Germany and Luxembourg — 15–22 December](https://besttraveler.ge/en/tours/new-year-tour-alsace-germany-luxembourg/)
+- [Paris, France — 5-Day Group Tour](https://besttraveler.ge/en/tours/paris-france-group-tour/)
 - [Sri Lanka Tour: Sigiriya, Kandy, Ella, Mirissa and Colombo](https://besttraveler.ge/en/tours/sri-lanka-kandy-ella-mirissa-tour/)
 - [Sri Lanka and Maldives Group Tour](https://besttraveler.ge/en/tours/sri-lanka-maldives-group-tour/)
 - [Venice Carnival 2027 — 4-Day Tour of Italy](https://besttraveler.ge/en/tours/venice-carnival-tour/)
@@ -107,9 +107,14 @@ URL: https://besttraveler.ge/en/sitemap/
 - [Turkey and Greece — 14-Day Tour by Bus](https://besttraveler.ge/en/tours/turkey-greece-14-day-tour/)
 - [Upper Adjara 2-Day Tour: Goderdzi, Shuamta Lakes, Zarzma](https://besttraveler.ge/en/tours/upper-adjara-2-day-tour-goderdzi/)
 - [Tusheti 3-Day Tour: Abano Pass, Dartlo, Bochorna, Omalo](https://besttraveler.ge/en/tours/tusheti-3-day-tour-omalo-dartlo/)
+- [5-Day Adjara Tour for Visitors: Batumi, Gonio, Makhuntseti](https://besttraveler.ge/en/tours/georgia-5-day-tour-batumi-adjara/)
+- [5-Day Samtskhe-Javakheti Tour for Visitors: Vardzia, Paravani, Borjomi](https://besttraveler.ge/en/tours/georgia-5-day-tour-vardzia-javakheti/)
 - [Batumi and Adjara summer tour](https://besttraveler.ge/en/tours/batumi-adjara-summer-tour/)
 - [Borjomi and Bakuriani tour with the Kukushka train](https://besttraveler.ge/en/tours/borjomi-bakuriani-tour/)
+- [Kakheti and Tusheti — 5-Day Tour of Georgia with Airport Pickup](https://besttraveler.ge/en/tours/georgia-5-day-tour-kakheti-tusheti/)
 - [Kutaisi, caves and canyons tour: Prometheus, Martvili, Okatse](https://besttraveler.ge/en/tours/kutaisi-caves-canyons-tour/)
+- [Svaneti and Ushguli — 5-Day Tour of Georgia with Airport Pickup](https://besttraveler.ge/en/tours/georgia-5-day-tour-svaneti-ushguli/)
+- [Tbilisi and Surroundings — 5-Day Tour of Georgia with Airport Pickup](https://besttraveler.ge/en/tours/georgia-5-day-tour-tbilisi-mtskheta-kazbegi/)
 
 ## Day tours
 

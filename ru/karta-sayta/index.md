@@ -37,7 +37,6 @@ URL: https://besttraveler.ge/ru/karta-sayta/
 
 - [Круиз по Нилу: Луксор, Асуан, Абу-Симбел, Хургада и Эль-Гуна](https://besttraveler.ge/ru/tury/kruiz-po-nilu-luksor-asuan-khurgada/)
 - [Хургада, Луксор, Порт-Саид и Суэцкий канал — 7 дней](https://besttraveler.ge/ru/tury/egipet-khurgada-luksor-suetskiy-kanal/)
-- [Париж, Франция — групповой тур на 5 дней](https://besttraveler.ge/ru/tury/parizh-frantsiya-gruppovoy-tur/)
 - [Групповой тур в Марокко с остановкой в Риме](https://besttraveler.ge/ru/tury/marokko-gruppovoy-tur-cherez-rim/)
 - [Франция: Эльзас и Париж — групповой тур из Кутаиси](https://besttraveler.ge/ru/tury/frantsiya-elzas-parizh-tur/)
 - [Круиз по Нилу: Каир, Луксор, Асуан, Абу-Симбел и Александрия](https://besttraveler.ge/ru/tury/kruiz-po-nilu-kair-luksor-aleksandriya/)
@@ -45,6 +44,7 @@ URL: https://besttraveler.ge/ru/karta-sayta/
 - [Бари и Апулия, Италия — новогодний групповой тур через Ереван](https://besttraveler.ge/ru/tury/italiya-bari-apuliya-novogodniy-tur/)
 - [Круиз по озеру Насер, Каир и Луксор — групповой тур](https://besttraveler.ge/ru/tury/egipet-kruiz-po-ozeru-naser/)
 - [Новогодний тур: Эльзас, Германия и Люксембург — 15–22 декабря](https://besttraveler.ge/ru/tury/novogodniy-tur-elzas-germaniya-lyuksemburg/)
+- [Париж, Франция — групповой тур на 5 дней](https://besttraveler.ge/ru/tury/parizh-frantsiya-gruppovoy-tur/)
 - [Шри-Ланка: Сигирия, Канди, Элла, Мирисса и Коломбо](https://besttraveler.ge/ru/tury/shri-lanka-kandi-ella-mirissa-tur/)
 - [Шри-Ланка и Мальдивы — групповой тур](https://besttraveler.ge/ru/tury/shri-lanka-maldivy-gruppovoy-tur/)
 - [Карнавал в Венеции 2027 — тур на 4 дня](https://besttraveler.ge/ru/tury/venetsianskiy-karnaval-tur/)
@@ -107,9 +107,14 @@ URL: https://besttraveler.ge/ru/karta-sayta/
 - [Турция и Греция — автобусный тур на 14 дней](https://besttraveler.ge/ru/tury/turtsiya-gretsiya-tur-14-dney/)
 - [Тур в Верхнюю Аджарию на 2 дня: Годердзи, озёра Шуамта, Зарзма](https://besttraveler.ge/ru/tury/verkhnyaya-adzhariya-tur-na-2-dnya/)
 - [Тур в Тушетию на 3 дня: перевал Абано, Дартло, Омало](https://besttraveler.ge/ru/tury/tusheti-tur-na-3-dnya-omalo-dartlo/)
+- [5-дневный тур по Аджарии для гостей Грузии: Батуми, Гонио, Махунцети](https://besttraveler.ge/ru/tury/tur-po-gruzii-5-dney-batumi-adzhariya/)
+- [5-дневный тур по Самцхе-Джавахети для гостей Грузии: Вардзия, Паравани, Боржоми](https://besttraveler.ge/ru/tury/tur-po-gruzii-5-dney-vardziya-dzhavakheti/)
 - [Батуми и Аджария — летний тур](https://besttraveler.ge/ru/tury/batumi-adzhariya-letniy-tur/)
 - [Боржоми и Бакуриани — тур с поездом «Кукушка»](https://besttraveler.ge/ru/tury/borzhomi-bakuriani-tur/)
+- [Кахетия и Тушетия — 5-дневный тур по Грузии со встречей в аэропорту](https://besttraveler.ge/ru/tury/tur-po-gruzii-5-dney-kakhetiya-tusheti/)
 - [Кутаиси, пещеры и каньоны: Прометей, Мартвили, Окаце](https://besttraveler.ge/ru/tury/kutaisi-peshchery-kanony-tur/)
+- [Сванетия и Ушгули — 5-дневный тур по Грузии со встречей в аэропорту](https://besttraveler.ge/ru/tury/tur-po-gruzii-5-dney-svanetiya/)
+- [Тбилиси и окрестности — 5-дневный тур по Грузии со встречей в аэропорту](https://besttraveler.ge/ru/tury/tur-po-gruzii-5-dney-tbilisi-mtskheta-kazbegi/)
 
 ## Однодневные туры
 

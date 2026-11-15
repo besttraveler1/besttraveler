@@ -200,18 +200,6 @@ URL: https://besttraveler.ge/ru/tury/tur-frantsiya-lyuksemburg-germaniya-belgiya
 
 Авиатур
 
-### [Париж, Франция — групповой тур на 5 дней](https://besttraveler.ge/ru/tury/parizh-frantsiya-gruppovoy-tur/)
-
-5 дней10–14 ноября 2026
-
-5 дней в Париже: Версаль, Лувр, Монмартр, Елисейские Поля и Нотр-Дам.
-
-за человека2 500 лари
-
-Смотреть тур 
-
-Авиатур
-
 ### [Франция: Эльзас и Париж — групповой тур из Кутаиси](https://besttraveler.ge/ru/tury/frantsiya-elzas-parizh-tur/)
 
 8 дней / 7 ночей19–26 ноября 2026
@@ -231,5 +219,17 @@ URL: https://besttraveler.ge/ru/tury/tur-frantsiya-lyuksemburg-germaniya-belgiya
 Новогодний Эльзас и Германия: Страсбург, Кольмар, деревни Эльзаса, Фрайбург, Гейдельберг, Ротенбург и Люксембург.
 
 за человека4 200 лари
+
+Смотреть тур 
+
+Авиатур
+
+### [Париж, Франция — групповой тур на 5 дней](https://besttraveler.ge/ru/tury/parizh-frantsiya-gruppovoy-tur/)
+
+5 дней22–26 декабря 2026
+
+5 дней в Париже: Версаль, Лувр, Монмартр, Елисейские Поля и Нотр-Дам.
+
+за человека2 500 лари
 
 Смотреть тур

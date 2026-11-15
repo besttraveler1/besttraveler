@@ -10,18 +10,6 @@ All our tours that start in July 2027: 36 tours abroad and in Georgia, with pric
 
 ## Tours in July 2027
 
-By plane
-
-### [Paris, France — 5-Day Group Tour](https://besttraveler.ge/en/tours/paris-france-group-tour/)
-
-5 days10–14 Nov 2026
-
-5 days in Paris: Versailles, the Louvre, Montmartre, the Champs-Élysées and Notre-Dame.
-
-per person2,500 GEL
-
-View tour 
-
 Day tour
 
 ### [Kakheti and Sighnaghi Tour: Ninotsminda, Manavi, Bodbe](https://besttraveler.ge/en/tours/sighnaghi-bodbe-kakheti-day-trip/)
@@ -55,6 +43,18 @@ Day tour
 Paravani and Saghamo lakes, the Poka monasteries, Gorelovka and the Madatapa reserve.
 
 per person65 GEL
+
+View tour 
+
+By plane
+
+### [Paris, France — 5-Day Group Tour](https://besttraveler.ge/en/tours/paris-france-group-tour/)
+
+5 days22–26 Dec 2026
+
+5 days in Paris: Versailles, the Louvre, Montmartre, the Champs-Élysées and Notre-Dame.
+
+per person2,500 GEL
 
 View tour 
 
@@ -444,4 +444,4 @@ View tour
 
 ## Tours by month
 
-[November 2026 12](https://besttraveler.ge/en/tours/november-2026/)[December 2026 11](https://besttraveler.ge/en/tours/december-2026/)[January 2027 14](https://besttraveler.ge/en/tours/january-2027/)[February 2027 13](https://besttraveler.ge/en/tours/february-2027/)[March 2027 26](https://besttraveler.ge/en/tours/march-2027/)[April 2027 41](https://besttraveler.ge/en/tours/april-2027/)[May 2027 60](https://besttraveler.ge/en/tours/may-2027/)[June 2027 52](https://besttraveler.ge/en/tours/june-2027/)[August 2027 30](https://besttraveler.ge/en/tours/august-2027/)[September 2027 35](https://besttraveler.ge/en/tours/september-2027/)[October 2027 21](https://besttraveler.ge/en/tours/october-2027/)[New Year tours 2027 12](https://besttraveler.ge/en/tours/new-year-tours-2027/)
+[November 2026 11](https://besttraveler.ge/en/tours/november-2026/)[December 2026 11](https://besttraveler.ge/en/tours/december-2026/)[January 2027 14](https://besttraveler.ge/en/tours/january-2027/)[February 2027 13](https://besttraveler.ge/en/tours/february-2027/)[March 2027 26](https://besttraveler.ge/en/tours/march-2027/)[April 2027 41](https://besttraveler.ge/en/tours/april-2027/)[May 2027 60](https://besttraveler.ge/en/tours/may-2027/)[June 2027 52](https://besttraveler.ge/en/tours/june-2027/)[August 2027 30](https://besttraveler.ge/en/tours/august-2027/)[September 2027 35](https://besttraveler.ge/en/tours/september-2027/)[October 2027 21](https://besttraveler.ge/en/tours/october-2027/)[New Year tours 2027 12](https://besttraveler.ge/en/tours/new-year-tours-2027/)

@@ -122,7 +122,7 @@ URL: https://besttraveler.ge/ru/blog/ruchnaya-klad-na-loukosterakh/
 
 ### [Париж, Франция — групповой тур на 5 дней](https://besttraveler.ge/ru/tury/parizh-frantsiya-gruppovoy-tur/)
 
-5 дней10–14 ноября 2026
+5 дней22–26 декабря 2026
 
 5 дней в Париже: Версаль, Лувр, Монмартр, Елисейские Поля и Нотр-Дам.
 

@@ -11,21 +11,9 @@ Group tours to France: Paris, Alsace, Provence, the Côte d'Azur and the Alps.
 - 14 tours
 - from 2500 ₾
 - 5–10 days
-- Next: 10–14 Nov 2026
+- Next: 19–26 Nov 2026
 
 ## Tours to France
-
-By plane
-
-### [Paris, France — 5-Day Group Tour](https://besttraveler.ge/en/tours/paris-france-group-tour/)
-
-5 days10–14 Nov 2026
-
-5 days in Paris: Versailles, the Louvre, Montmartre, the Champs-Élysées and Notre-Dame.
-
-per person2,500 GEL
-
-View tour 
 
 By plane
 
@@ -48,6 +36,18 @@ By plane
 Alsace and Germany at New Year: Strasbourg, Colmar, Alsace villages, Freiburg, Heidelberg, Rothenburg and Luxembourg.
 
 per person4,200 GEL
+
+View tour 
+
+By plane
+
+### [Paris, France — 5-Day Group Tour](https://besttraveler.ge/en/tours/paris-france-group-tour/)
+
+5 days22–26 Dec 2026
+
+5 days in Paris: Versailles, the Louvre, Montmartre, the Champs-Élysées and Notre-Dame.
+
+per person2,500 GEL
 
 View tour 
 

@@ -8,11 +8,10 @@ URL: https://besttraveler.ge/ka/dagegmili-turebi/
 
 ყველა უახლოესი ტური თარიღების მიხედვით. აირჩიეთ დღე, გახსენით პროგრამა და დაჯავშნეთ ადგილი WhatsApp-ით ან ზარით.
 
-## ნოემბერი 2026 12 გასვლა
+## ნოემბერი 2026 11 გასვლა
 
 - [ნილოსის კრუიზი: ლუქსორი, ასუანი, აბუ-სიმბელი, ჰურგადა და ელ-გუნა 8–15 ნოემბერი, კვირა ავიატური 8 დღე 4 500 ლარი](https://besttraveler.ge/ka/turebi/nilosis-kruizi-luksori-asuani-hurgada/)
 - [ჰურგადა, ლუქსორი, პორტ-საიდი და სუეცის არხი — 7 დღე 9–15 ნოემბერი, ორშაბათი ავიატური 7 დღე / 6 ღამე 6 100 ლარი](https://besttraveler.ge/ka/turebi/egvipte-hurgada-luksori-suetsis-arkhi/)
-- [პარიზი, საფრანგეთი — 5-დღიანი ჯგუფური ტური 10–14 ნოემბერი, სამშაბათი ავიატური 5 დღე 2 500 ლარი](https://besttraveler.ge/ka/turebi/parizi-saprangeti-jgupuri-turi/)
 - [მაროკოს ჯგუფური ტური რომის გავლით 13–22 ნოემბერი, პარასკევი ავიატური 10 დღე / 9 ღამე 2 200 ევრო](https://besttraveler.ge/ka/turebi/maroko-jgupuri-turi-romis-gavlit/)
 - [საფრანგეთი: ელზასი და პარიზი — ჯგუფური ტური ქუთაისიდან 19–26 ნოემბერი, ხუთშაბათი ავიატური 8 დღე / 7 ღამე 4 200 ლარი](https://besttraveler.ge/ka/turebi/saprangeti-elzasi-parizi-turi/)
 - [კახეთისა და სიღნაღის ტური: ნინოწმინდა, მანავი, ბოდბე, სიღნაღი 21 ნოემბერი, შაბათი ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/kakheti-sighnaghi-bodbe-turi/)

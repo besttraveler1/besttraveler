@@ -171,18 +171,6 @@ URL: https://besttraveler.ge/ka/turebi/provansi-monako-lazhvardovani-sanapiro/
 
 ავიატური
 
-### [პარიზი, საფრანგეთი — 5-დღიანი ჯგუფური ტური](https://besttraveler.ge/ka/turebi/parizi-saprangeti-jgupuri-turi/)
-
-5 დღე10–14 ნოემბერი 2026
-
-5 დღე პარიზში: ვერსალი, ლუვრი, მონმარტრი, შანზ-ელიზე და ნოტრ-დამი.
-
-ერთ ადამიანზე2 500 ლარი
-
-ტურის ნახვა 
-
-ავიატური
-
 ### [მაროკოს ჯგუფური ტური რომის გავლით](https://besttraveler.ge/ka/turebi/maroko-jgupuri-turi-romis-gavlit/)
 
 10 დღე / 9 ღამე13–22 ნოემბერი 2026
@@ -202,5 +190,17 @@ URL: https://besttraveler.ge/ka/turebi/provansi-monako-lazhvardovani-sanapiro/
 8 დღე: რეიმსი, მეცი, სტრასბურგი, ელზასის სოფლები, კოლმარი და პარიზი.
 
 ერთ ადამიანზე4 200 ლარი
+
+ტურის ნახვა 
+
+ავიატური
+
+### [ბარი და აპულია, იტალია — საახალწლო ჯგუფური ტური ერევნიდან](https://besttraveler.ge/ka/turebi/italia-bari-apulia-saakhaltslo-turi/)
+
+5 დღე8–12 დეკემბერი 2026
+
+5 დღე აპულიაში: ბარი, მონოპოლი, პოლინიანო-ა-მარე, ალბერობელო და მატერა. გაფრენა ერევნიდან.
+
+ერთ ადამიანზე2 600 ლარი
 
 ტურის ნახვა

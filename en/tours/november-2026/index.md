@@ -1,12 +1,12 @@
 # Tours in November 2026 — prices and dates
 
-> 12 tours that start in November 2026: flight tours, bus tours and day tours from Georgia. Prices, dates and full day-by-day programmes.
+> 11 tours that start in November 2026: flight tours, bus tours and day tours from Georgia. Prices, dates and full day-by-day programmes.
 
 URL: https://besttraveler.ge/en/tours/november-2026/
 
 # Tours in November 2026
 
-All our tours that start in November 2026: 12 tours abroad and in Georgia, with prices and full programmes.
+All our tours that start in November 2026: 11 tours abroad and in Georgia, with prices and full programmes.
 
 ## Tours in November 2026
 
@@ -31,18 +31,6 @@ By plane
 7 days in Hurghada: the Suez Canal and Port Said, Hula Hula island, Luxor and the monasteries.
 
 per person6,100 GEL
-
-View tour 
-
-By plane
-
-### [Paris, France — 5-Day Group Tour](https://besttraveler.ge/en/tours/paris-france-group-tour/)
-
-5 days10–14 Nov 2026
-
-5 days in Paris: Versailles, the Louvre, Montmartre, the Champs-Élysées and Notre-Dame.
-
-per person2,500 GEL
 
 View tour 
 

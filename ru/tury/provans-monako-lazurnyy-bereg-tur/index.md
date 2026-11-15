@@ -171,18 +171,6 @@ URL: https://besttraveler.ge/ru/tury/provans-monako-lazurnyy-bereg-tur/
 
 Авиатур
 
-### [Париж, Франция — групповой тур на 5 дней](https://besttraveler.ge/ru/tury/parizh-frantsiya-gruppovoy-tur/)
-
-5 дней10–14 ноября 2026
-
-5 дней в Париже: Версаль, Лувр, Монмартр, Елисейские Поля и Нотр-Дам.
-
-за человека2 500 лари
-
-Смотреть тур 
-
-Авиатур
-
 ### [Групповой тур в Марокко с остановкой в Риме](https://besttraveler.ge/ru/tury/marokko-gruppovoy-tur-cherez-rim/)
 
 10 дней / 9 ночей13–22 ноября 2026
@@ -202,5 +190,17 @@ URL: https://besttraveler.ge/ru/tury/provans-monako-lazurnyy-bereg-tur/
 8 дней: Реймс, Мец, Страсбург, деревни Эльзаса, Кольмар и Париж.
 
 за человека4 200 лари
+
+Смотреть тур 
+
+Авиатур
+
+### [Бари и Апулия, Италия — новогодний групповой тур через Ереван](https://besttraveler.ge/ru/tury/italiya-bari-apuliya-novogodniy-tur/)
+
+5 дней8–12 декабря 2026
+
+5 дней в Апулии: Бари, Монополи, Полиньяно-а-Маре, Альберобелло и Матера. Вылет из Еревана.
+
+за человека2 600 лари
 
 Смотреть тур

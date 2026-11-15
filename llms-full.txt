@@ -142,39 +142,6 @@ Not included:
 Optional extras:
 - Safari on the free day (jeeps, quad bikes, buggies, Bedouin village, camels) — 25 USD (optional)
 
-## Paris, France — 5-Day Group Tour
-
-URL: https://besttraveler.ge/en/tours/paris-france-group-tour/
-
-- Type: By plane
-- Countries: France
-- Duration: 5 days
-- Price: 2,500 GEL per person (deposit 1,000 GEL)
-- Departure: From Kutaisi airport
-- Dates: 10–14 Nov 2026, 22–26 Dec 2026, 12–16 Jan 2027, 16–20 Feb 2027, 2–6 Mar 2027, 5–9 Apr 2027, 10–14 May 2027, 7–11 Jun 2027, 12–16 Jul 2027, 2–6 Aug 2027, 13–17 Sep 2027, 11–15 Oct 2027
-
-A group tour of Paris with a flight from Kutaisi to Beauvais: the Palace of Versailles, the main museums, squares and boulevards, and a free last day.
-
-**Day 1:** Arrival in Beauvais at 17:25; Transfer to the hotel
-**Day 2:** Palace of Versailles; Montmartre; Seine river cruise (optional); Eiffel Tower and Paris in the evening
-**Day 3:** Louvre; Tuileries Garden; Arc de Triomphe du Carrousel; Place de la Concorde; Walk along the Champs-Élysées; Arc de Triomphe; Pont Alexandre III
-**Day 4:** Les Invalides; Musée d'Orsay; Notre-Dame de Paris; Sacré-Cœur; Disneyland (optional)
-**Day 5:** Free time; Transfer to the airport; Flight to Kutaisi at 18:55
-
-Included:
-- Flights Kutaisi–Beauvais–Kutaisi
-- Hand luggage 10 kg (40x30x20 cm)
-- Hotel with breakfast
-- Tour escort
-- Travel insurance
-
-Not included:
-- Transfer from the Paris airport to the hotel and back (25 EUR each way)
-- Transfer to Kutaisi and back (60 GEL)
-- Paid sights (optional), city and transport fees (170–200 EUR in total)
-- Disneyland ticket and transport (optional)
-- Meals other than breakfast
-
 ## Morocco Group Tour with a Stop in Rome
 
 URL: https://besttraveler.ge/en/tours/morocco-group-tour-via-rome/
@@ -608,6 +575,39 @@ Not included:
 
 Notes:
 - Places are limited.
+
+## Paris, France — 5-Day Group Tour
+
+URL: https://besttraveler.ge/en/tours/paris-france-group-tour/
+
+- Type: By plane
+- Countries: France
+- Duration: 5 days
+- Price: 2,500 GEL per person (deposit 1,000 GEL)
+- Departure: From Kutaisi airport
+- Dates: 22–26 Dec 2026, 12–16 Jan 2027, 16–20 Feb 2027, 2–6 Mar 2027, 5–9 Apr 2027, 10–14 May 2027, 7–11 Jun 2027, 12–16 Jul 2027, 2–6 Aug 2027, 13–17 Sep 2027, 11–15 Oct 2027
+
+A group tour of Paris with a flight from Kutaisi to Beauvais: the Palace of Versailles, the main museums, squares and boulevards, and a free last day.
+
+**Day 1:** Arrival in Beauvais at 17:25; Transfer to the hotel
+**Day 2:** Palace of Versailles; Montmartre; Seine river cruise (optional); Eiffel Tower and Paris in the evening
+**Day 3:** Louvre; Tuileries Garden; Arc de Triomphe du Carrousel; Place de la Concorde; Walk along the Champs-Élysées; Arc de Triomphe; Pont Alexandre III
+**Day 4:** Les Invalides; Musée d'Orsay; Notre-Dame de Paris; Sacré-Cœur; Disneyland (optional)
+**Day 5:** Free time; Transfer to the airport; Flight to Kutaisi at 18:55
+
+Included:
+- Flights Kutaisi–Beauvais–Kutaisi
+- Hand luggage 10 kg (40x30x20 cm)
+- Hotel with breakfast
+- Tour escort
+- Travel insurance
+
+Not included:
+- Transfer from the Paris airport to the hotel and back (25 EUR each way)
+- Transfer to Kutaisi and back (60 GEL)
+- Paid sights (optional), city and transport fees (170–200 EUR in total)
+- Disneyland ticket and transport (optional)
+- Meals other than breakfast
 
 ## Sri Lanka Tour: Sigiriya, Kandy, Ella, Mirissa and Colombo
 
@@ -3450,6 +3450,63 @@ Included:
 - Photography
 - Travel insurance
 
+## 5-Day Adjara Tour for Visitors: Batumi, Gonio, Makhuntseti
+
+URL: https://besttraveler.ge/en/tours/georgia-5-day-tour-batumi-adjara/
+
+- Type: By bus
+- Countries: Georgia
+- Duration: 5 days
+- Price: 1,400 EUR per person
+- Departure: From Tbilisi
+- Dates: on request
+
+A 5-day group tour of Adjara for visitors to Georgia. The price includes transport, accommodation with two meals a day (breakfast and dinner) and entrance tickets to all sites visited.
+
+**Day 1:** Departure for Batumi; Evening on Batumi Boulevard
+**Day 2:** Gonio-Apsaros Fortress (1st century); Mirveti Waterfall; Tamar Fortress; Makhuntseti Waterfall
+**Day 3:** Green Cape — Batumi Botanical Garden; Petra Fortress (6th century); Miniature park "Georgia in Miniatures"
+**Day 4:** Batumi; Dolphinarium
+**Day 5:** Return to Tbilisi; Transfer to the airport
+
+Included:
+- Transport for the whole tour
+- Accommodation with two meals a day (breakfast, dinner)
+- Entrance tickets to all sites visited
+
+Notes:
+- Price per person.
+
+## 5-Day Samtskhe-Javakheti Tour for Visitors: Vardzia, Paravani, Borjomi
+
+URL: https://besttraveler.ge/en/tours/georgia-5-day-tour-vardzia-javakheti/
+
+- Type: By bus
+- Countries: Georgia
+- Duration: 5 days
+- Price: 1,300 EUR per person
+- Departure: From Tbilisi
+- Dates: on request
+
+A 5-day group tour of Samtskhe-Javakheti for visitors to Georgia. The price includes transport, accommodation with two meals a day (breakfast and dinner) and entrance tickets to all sites visited.
+
+**Day 1:** Chule Monastery; Chule Waterfall; Akhaltsikhe Fortress (Rabati); Sapara Monastery complex
+**Day 2:** Lake Paravani — Georgia's largest lake; Boat ride on Lake Paravani (optional); Lake Saghamo; Gorelovka; Madatapa Managed Reserve
+**Day 3:** Vardzia complex; Village of Saro; Khertvisi Fortress; St George's Church in Daba
+**Day 4:** Borjomi Park; Bakuriani
+**Day 5:** Return to Tbilisi; Transfer to the airport
+
+Included:
+- Transport for the whole tour
+- Accommodation with two meals a day (breakfast, dinner)
+- Entrance tickets to all sites visited
+
+Optional extras:
+- Boat ride on Lake Paravani (optional)
+
+Notes:
+- Price per person.
+
 ## Batumi and Adjara summer tour
 
 URL: https://besttraveler.ge/en/tours/batumi-adjara-summer-tour/
@@ -3484,6 +3541,34 @@ Stops: Borjomi Central Park and mineral springs; Kukushka — narrow-gauge train
 Notes:
 - Price, dates and the exact programme are agreed individually — call or message us on WhatsApp.
 
+## Kakheti and Tusheti — 5-Day Tour of Georgia with Airport Pickup
+
+URL: https://besttraveler.ge/en/tours/georgia-5-day-tour-kakheti-tusheti/
+
+- Type: By bus
+- Countries: Georgia
+- Duration: 5 days
+- Price: 1,000 EUR per person
+- Departure: From Tbilisi
+- Dates: on request
+
+A 5-day group tour for visitors to Georgia. Airport pickup, a day in Kakheti and three days in the Tusheti mountains. The road to Tusheti is open only in summer, from 15 June to 15 September.
+
+**Day 1:** Airport pickup; Drive to the Kakheti region; Ujarma fortress-city — an ancient royal fortress in Kakheti (3rd–4th century); Batonis Tsikhe (the Master's Fortress) — residence of the Kings of Kakheti (17th–18th century), with the Palace of Erekle II, a church, a bathhouse and a history museum; The 900-year-old plane tree of Telavi, near Batonis Tsikhe; Tsinandali Estate — the palace and historic garden of Alexander Chavchavadze; Shumi Winery — wine museum and tasting
+**Day 2:** Drive to Tusheti; Abano Pass (2,900 m above sea level); Shenako village; Diklo village
+**Day 3:** Dartlo village; Dano and Kvavlo villages (walk 1.2 km one way, easy); Chesho village; Parsma village (walk 0.5 km one way, easy); Bochorna village (2,350 m) — one of the highest permanently inhabited villages in Europe; Dochu village (seen from a distance)
+**Day 4:** Keselo towers in Omalo; Kue viewpoint; Visitor centre; Return to Tbilisi
+**Day 5:** Transfer to the airport
+
+Included:
+- Transport for the whole tour
+- Accommodation with two meals a day (breakfast and dinner)
+- Entrance tickets to all sites visited
+
+Notes:
+- Price per person.
+- The Tusheti tour runs only from 15 June to 15 September; the rest of the year the road is closed.
+
 ## Kutaisi, caves and canyons tour: Prometheus, Martvili, Okatse
 
 URL: https://besttraveler.ge/en/tours/kutaisi-caves-canyons-tour/
@@ -3500,6 +3585,60 @@ Stops: Sataplia Nature Reserve — dinosaur footprints and a karst cave; Kutaisi
 
 Notes:
 - Price, dates and the exact programme are agreed individually — call or message us on WhatsApp.
+
+## Svaneti and Ushguli — 5-Day Tour of Georgia with Airport Pickup
+
+URL: https://besttraveler.ge/en/tours/georgia-5-day-tour-svaneti-ushguli/
+
+- Type: By bus
+- Countries: Georgia
+- Duration: 5 days
+- Price: 1,400 EUR per person
+- Departure: From Tbilisi
+- Dates: on request
+
+A 5-day group tour for visitors to Georgia. Airport pickup, three days in Svaneti — Mestia and Ushguli — and Martvili Canyon on the way back to Tbilisi.
+
+**Day 1:** Airport pickup; Drive to Svaneti; Enguri Dam; Waterfall on the way to Mestia
+**Day 2:** Koruldi Lakes (2,850 m above sea level); Mestia Ethnographic Museum; Betkili mineral water spring; Heshkili tourist centre; Hatsvali resort
+**Day 3:** Tower of Love; Ushguli (2,200 m above sea level)
+**Day 4:** Martvili Canyon; Return to Tbilisi
+**Day 5:** Transfer to the airport
+
+Included:
+- Transport for the whole tour
+- Accommodation with two meals a day (breakfast and dinner)
+- Entrance tickets to all sites visited
+
+Notes:
+- Price per person.
+
+## Tbilisi and Surroundings — 5-Day Tour of Georgia with Airport Pickup
+
+URL: https://besttraveler.ge/en/tours/georgia-5-day-tour-tbilisi-mtskheta-kazbegi/
+
+- Type: By bus
+- Countries: Georgia
+- Duration: 5 days
+- Price: 1,300 EUR per person
+- Departure: From Tbilisi
+- Dates: on request
+
+A 5-day group tour for visitors to Georgia. Airport pickup, Old Tbilisi, Mtskheta and its monasteries, Uplistsikhe and a day in the Kazbegi mountains.
+
+**Day 1:** Airport pickup; Tbilisi tour — Georgia's capital and one of the oldest cities in the Caucasus, founded in the 5th century; Narikala Fortress — a main historic symbol of Tbilisi; its oldest parts date back to the 4th century; Abanotubani — the sulphur bath district, linked to the legend of Tbilisi's founding, with domed baths and Eastern-style buildings; Metekhi Church — on a rocky bank of the Mtkvari, with the statue of King Vakhtang Gorgasali in front; one of the best photo spots of Old Tbilisi; Bridge of Peace — a modern glass and steel bridge over the Mtkvari; Old Tbilisi — houses with balconies, colourful streets, old courtyards and small cafés; Trip along the Mtkvari River
+**Day 2:** Mtskheta — one of Georgia's oldest cities and capital of the Kingdom of Kartli; Old Mtskheta; Jvari Monastery (late 6th – early 7th century) — on a mountaintop with a view of the Mtkvari and Aragvi confluence and Mtskheta; Shiomgvime Monastery — a 6th-century monastery built into the rock; Zedazeni Monastery — in the forest on a mountain top
+**Day 3:** Koroghli Fortress (11th century); Didgori Battle Memorial — a monumental complex for the Battle of Didgori in 1121; Uplistsikhe — an ancient rock-cut city
+**Day 4:** Gveleti big waterfall (walk 1.2 km one way, moderate); Gveleti small waterfall (walk 500 m, easy); Gergeti Trinity Church; Sno Fortress (16th century); Gudauri Panorama
+**Day 5:** Transfer to the airport
+
+Included:
+- Transport for the whole tour
+- Accommodation with two meals a day (breakfast and dinner)
+- Entrance tickets to all sites visited
+
+Notes:
+- Price per person.
 
 ## Batumi city tour and Botanical Garden
 

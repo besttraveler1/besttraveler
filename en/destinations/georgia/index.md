@@ -8,9 +8,9 @@ URL: https://besttraveler.ge/en/destinations/georgia/
 
 One-day tours from Tbilisi by minibus: Kakheti, Kazbegi, Truso, David Gareja, Javakheti, Lagodekhi and more.
 
-- 56 tours
+- 61 tours
 - from 60 ₾
-- 1–3 days
+- 1–5 days
 - Next: 21 Nov 2026
 
 ## Day tours in Georgia
@@ -509,6 +509,30 @@ View tour
 
 By bus
 
+### [5-Day Adjara Tour for Visitors: Batumi, Gonio, Makhuntseti](https://besttraveler.ge/en/tours/georgia-5-day-tour-batumi-adjara/)
+
+5 daysGeorgia
+
+Batumi Boulevard, Gonio-Apsaros, mountain waterfalls, the Botanical Garden, Petra Fortress and the dolphinarium — 5 days.
+
+per person1,400 EUR
+
+View tour 
+
+By bus
+
+### [5-Day Samtskhe-Javakheti Tour for Visitors: Vardzia, Paravani, Borjomi](https://besttraveler.ge/en/tours/georgia-5-day-tour-vardzia-javakheti/)
+
+5 daysGeorgia
+
+Monasteries, the Javakheti lakes, Vardzia and Khertvisi, Borjomi Park and Bakuriani — 5 days with hotel and two meals a day.
+
+per person1,300 EUR
+
+View tour 
+
+By bus
+
 ### [Batumi and Adjara summer tour](https://besttraveler.ge/en/tours/batumi-adjara-summer-tour/)
 
 By busGeorgia
@@ -533,6 +557,18 @@ View tour
 
 By bus
 
+### [Kakheti and Tusheti — 5-Day Tour of Georgia with Airport Pickup](https://besttraveler.ge/en/tours/georgia-5-day-tour-kakheti-tusheti/)
+
+5 daysGeorgia
+
+Kakheti wine and palaces, then the mountain villages of Tusheti: Dartlo, Parsma, Bochorna and the towers of Omalo.
+
+per person1,000 EUR
+
+View tour 
+
+By bus
+
 ### [Kutaisi, caves and canyons tour: Prometheus, Martvili, Okatse](https://besttraveler.ge/en/tours/kutaisi-caves-canyons-tour/)
 
 By busGeorgia
@@ -540,6 +576,30 @@ By busGeorgia
 Sataplia, Kutaisi with Gelati and Bagrati, Prometheus Cave, the Martvili and Okatse canyons and Kinchkha waterfall.
 
 Price on request
+
+View tour 
+
+By bus
+
+### [Svaneti and Ushguli — 5-Day Tour of Georgia with Airport Pickup](https://besttraveler.ge/en/tours/georgia-5-day-tour-svaneti-ushguli/)
+
+5 daysGeorgia
+
+Mestia, the Koruldi Lakes and Ushguli, with the Enguri Dam on the way in and Martvili Canyon on the way back.
+
+per person1,400 EUR
+
+View tour 
+
+By bus
+
+### [Tbilisi and Surroundings — 5-Day Tour of Georgia with Airport Pickup](https://besttraveler.ge/en/tours/georgia-5-day-tour-tbilisi-mtskheta-kazbegi/)
+
+5 daysGeorgia
+
+Old Tbilisi, Mtskheta and Jvari, Didgori and Uplistsikhe, then the Gveleti waterfalls and Gergeti Trinity in Kazbegi.
+
+per person1,300 EUR
 
 View tour 
 

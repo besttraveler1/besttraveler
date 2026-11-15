@@ -17,7 +17,7 @@ Photo: [Pierre Blaché from Paris, France](https://commons.wikimedia.org/w/index
 
 Duration5 days
 
-Next departure10–14 Nov 2026 +11
+Next departure22–26 Dec 2026 +10
 
 DepartureKutaisi (KUT)
 
@@ -105,7 +105,7 @@ The tour costs 2,500 GEL per person. The deposit to book is 1,000 GEL.
 
 **When does the tour leave?**
 
-Next dates: 10–14 Nov 2026, 22–26 Dec 2026, 12–16 Jan 2027, 16–20 Feb 2027, 2–6 Mar 2027, 5–9 Apr 2027. Please check free places by phone or WhatsApp.
+Next dates: 22–26 Dec 2026, 12–16 Jan 2027, 16–20 Feb 2027, 2–6 Mar 2027, 5–9 Apr 2027, 10–14 May 2027. Please check free places by phone or WhatsApp.
 
 **What is included in the price?**
 
@@ -123,7 +123,6 @@ Deposit to book: 1,000 GEL
 
 Dates
 
-- 10–14 Nov 2026
 - 22–26 Dec 2026
 - 12–16 Jan 2027
 - 16–20 Feb 2027

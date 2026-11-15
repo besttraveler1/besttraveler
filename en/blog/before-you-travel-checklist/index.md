@@ -137,7 +137,7 @@ By plane
 
 ### [Paris, France — 5-Day Group Tour](https://besttraveler.ge/en/tours/paris-france-group-tour/)
 
-5 days10–14 Nov 2026
+5 days22–26 Dec 2026
 
 5 days in Paris: Versailles, the Louvre, Montmartre, the Champs-Élysées and Notre-Dame.
 

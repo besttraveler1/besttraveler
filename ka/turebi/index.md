@@ -36,18 +36,6 @@ besttraveler-ის ყველა ტური ერთ გვერდზე
 
 ავიატური
 
-### [პარიზი, საფრანგეთი — 5-დღიანი ჯგუფური ტური](https://besttraveler.ge/ka/turebi/parizi-saprangeti-jgupuri-turi/)
-
-5 დღე10–14 ნოემბერი 2026
-
-5 დღე პარიზში: ვერსალი, ლუვრი, მონმარტრი, შანზ-ელიზე და ნოტრ-დამი.
-
-ერთ ადამიანზე2 500 ლარი
-
-ტურის ნახვა 
-
-ავიატური
-
 ### [მაროკოს ჯგუფური ტური რომის გავლით](https://besttraveler.ge/ka/turebi/maroko-jgupuri-turi-romis-gavlit/)
 
 10 დღე / 9 ღამე13–22 ნოემბერი 2026
@@ -211,6 +199,18 @@ besttraveler-ის ყველა ტური ერთ გვერდზე
 საახალწლო ელზასი და გერმანია: სტრასბურგი, კოლმარი, ელზასის სოფლები, ფრაიბურგი, ჰაიდელბერგი, როთენბურგი და ლუქსემბურგი.
 
 ერთ ადამიანზე4 200 ლარი
+
+ტურის ნახვა 
+
+ავიატური
+
+### [პარიზი, საფრანგეთი — 5-დღიანი ჯგუფური ტური](https://besttraveler.ge/ka/turebi/parizi-saprangeti-jgupuri-turi/)
+
+5 დღე22–26 დეკემბერი 2026
+
+5 დღე პარიზში: ვერსალი, ლუვრი, მონმარტრი, შანზ-ელიზე და ნოტრ-დამი.
+
+ერთ ადამიანზე2 500 ლარი
 
 ტურის ნახვა 
 
@@ -1296,6 +1296,30 @@ besttraveler-ის ყველა ტური ერთ გვერდზე
 
 ავტობუსით
 
+### [აჭარის 5-დღიანი ტური სტუმრებისთვის: ბათუმი, გონიო, მახუნცეთი](https://besttraveler.ge/ka/turebi/ajara-batumi-5-dghiani-turi/)
+
+5 დღესაქართველო
+
+ბათუმის ბულვარი, გონიო-აფსაროსი, მთის ჩანჩქერები, ბოტანიკური ბაღი, პეტრას ციხე და დელფინარიუმი — 5 დღე.
+
+ერთ ადამიანზე1 400 ევრო
+
+ტურის ნახვა 
+
+ავტობუსით
+
+### [სამცხე-ჯავახეთის 5-დღიანი ტური სტუმრებისთვის: ვარძია, ფარავანი, ბორჯომი](https://besttraveler.ge/ka/turebi/samtskhe-javakheti-5-dghiani-turi-vardzia/)
+
+5 დღესაქართველო
+
+მონასტრები, ჯავახეთის ტბები, ვარძია და ხერთვისი, ბორჯომის პარკი და ბაკურიანი — 5 დღე, სასტუმრო და ორჯერადი კვება.
+
+ერთ ადამიანზე1 300 ევრო
+
+ტურის ნახვა 
+
+ავტობუსით
+
 ### [ბათუმი და აჭარა — საზაფხულო ტური](https://besttraveler.ge/ka/turebi/batumi-achara-sazapkhulo-turi/)
 
 ავტობუსითსაქართველო
@@ -1320,6 +1344,18 @@ besttraveler-ის ყველა ტური ერთ გვერდზე
 
 ავტობუსით
 
+### [კახეთი და თუშეთი — 5-დღიანი ტური საქართველოში, აეროპორტიდან დახვედრით](https://besttraveler.ge/ka/turebi/kakheti-tusheti-5-dghiani-turi/)
+
+5 დღესაქართველო
+
+კახეთის ღვინო და სასახლეები, შემდეგ თუშეთის მთის სოფლები: დართლო, ფარსმა, ბოჭორნა და ომალოს ციხეები.
+
+ერთ ადამიანზე1 000 ევრო
+
+ტურის ნახვა 
+
+ავტობუსით
+
 ### [ქუთაისი, მღვიმეები და კანიონები: პრომეთე, მარტვილი, ოკაცე](https://besttraveler.ge/ka/turebi/kutaisi-mghvimeebi-kanionebi-turi/)
 
 ავტობუსითსაქართველო
@@ -1327,6 +1363,30 @@ besttraveler-ის ყველა ტური ერთ გვერდზე
 სათაფლია, ქუთაისი, გელათი და ბაგრატი, პრომეთეს მღვიმე, მარტვილისა და ოკაცის კანიონები, კინჩხას ჩანჩქერი.
 
 ფასი — მოთხოვნით
+
+ტურის ნახვა 
+
+ავტობუსით
+
+### [სვანეთი და უშგული — 5-დღიანი ტური საქართველოში, აეროპორტიდან დახვედრით](https://besttraveler.ge/ka/turebi/svaneti-5-dghiani-turi-ushguli/)
+
+5 დღესაქართველო
+
+მესტია, ქორულდის ტბები და უშგული, გზად ენგურჰესი და ჩანჩქერი, უკან დაბრუნებისას მარტვილის კანიონი.
+
+ერთ ადამიანზე1 400 ევრო
+
+ტურის ნახვა 
+
+ავტობუსით
+
+### [თბილისი და შემოგარენი — 5-დღიანი ტური საქართველოში, აეროპორტიდან დახვედრით](https://besttraveler.ge/ka/turebi/tbilisi-mtskheta-kazbegi-5-dghiani-turi/)
+
+5 დღესაქართველო
+
+ძველი თბილისი, მცხეთა და ჯვარი, დიდგორი და უფლისციხე, ყაზბეგში გველეთის ჩანჩქერები და გერგეტის სამება.
+
+ერთ ადამიანზე1 300 ევრო
 
 ტურის ნახვა 
 
@@ -1480,4 +1540,4 @@ besttraveler-ის ყველა ტური ერთ გვერდზე
 
 [დაგეგმილი ტურები](https://besttraveler.ge/ka/dagegmili-turebi/)
 
-[ნოემბერში 2026 12](https://besttraveler.ge/ka/turebi/noemberi-2026/)[დეკემბერში 2026 11](https://besttraveler.ge/ka/turebi/dekemberi-2026/)[იანვარში 2027 14](https://besttraveler.ge/ka/turebi/ianvari-2027/)[თებერვალში 2027 13](https://besttraveler.ge/ka/turebi/tebervali-2027/)[მარტში 2027 26](https://besttraveler.ge/ka/turebi/marti-2027/)[აპრილში 2027 41](https://besttraveler.ge/ka/turebi/aprili-2027/)[მაისში 2027 60](https://besttraveler.ge/ka/turebi/maisi-2027/)[ივნისში 2027 52](https://besttraveler.ge/ka/turebi/ivnisi-2027/)[ივლისში 2027 36](https://besttraveler.ge/ka/turebi/ivlisi-2027/)[აგვისტოში 2027 30](https://besttraveler.ge/ka/turebi/agvisto-2027/)[სექტემბერში 2027 35](https://besttraveler.ge/ka/turebi/seqtemberi-2027/)[ოქტომბერში 2027 21](https://besttraveler.ge/ka/turebi/oqtomberi-2027/)[საახალწლო ტურები 2027 12](https://besttraveler.ge/ka/turebi/saakhaltslo-turebi-2027/)
+[ნოემბერში 2026 11](https://besttraveler.ge/ka/turebi/noemberi-2026/)[დეკემბერში 2026 11](https://besttraveler.ge/ka/turebi/dekemberi-2026/)[იანვარში 2027 14](https://besttraveler.ge/ka/turebi/ianvari-2027/)[თებერვალში 2027 13](https://besttraveler.ge/ka/turebi/tebervali-2027/)[მარტში 2027 26](https://besttraveler.ge/ka/turebi/marti-2027/)[აპრილში 2027 41](https://besttraveler.ge/ka/turebi/aprili-2027/)[მაისში 2027 60](https://besttraveler.ge/ka/turebi/maisi-2027/)[ივნისში 2027 52](https://besttraveler.ge/ka/turebi/ivnisi-2027/)[ივლისში 2027 36](https://besttraveler.ge/ka/turebi/ivlisi-2027/)[აგვისტოში 2027 30](https://besttraveler.ge/ka/turebi/agvisto-2027/)[სექტემბერში 2027 35](https://besttraveler.ge/ka/turebi/seqtemberi-2027/)[ოქტომბერში 2027 21](https://besttraveler.ge/ka/turebi/oqtomberi-2027/)[საახალწლო ტურები 2027 12](https://besttraveler.ge/ka/turebi/saakhaltslo-turebi-2027/)

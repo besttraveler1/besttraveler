@@ -37,7 +37,6 @@ URL: https://besttraveler.ge/ka/saitis-ruka/
 
 - [ნილოსის კრუიზი: ლუქსორი, ასუანი, აბუ-სიმბელი, ჰურგადა და ელ-გუნა](https://besttraveler.ge/ka/turebi/nilosis-kruizi-luksori-asuani-hurgada/)
 - [ჰურგადა, ლუქსორი, პორტ-საიდი და სუეცის არხი — 7 დღე](https://besttraveler.ge/ka/turebi/egvipte-hurgada-luksori-suetsis-arkhi/)
-- [პარიზი, საფრანგეთი — 5-დღიანი ჯგუფური ტური](https://besttraveler.ge/ka/turebi/parizi-saprangeti-jgupuri-turi/)
 - [მაროკოს ჯგუფური ტური რომის გავლით](https://besttraveler.ge/ka/turebi/maroko-jgupuri-turi-romis-gavlit/)
 - [საფრანგეთი: ელზასი და პარიზი — ჯგუფური ტური ქუთაისიდან](https://besttraveler.ge/ka/turebi/saprangeti-elzasi-parizi-turi/)
 - [ნილოსის კრუიზი: კაირო, ლუქსორი, ასუანი, აბუ-სიმბელი, ალექსანდრია](https://besttraveler.ge/ka/turebi/nilosis-kruizi-kairo-luksori-aleksandria/)
@@ -45,6 +44,7 @@ URL: https://besttraveler.ge/ka/saitis-ruka/
 - [ბარი და აპულია, იტალია — საახალწლო ჯგუფური ტური ერევნიდან](https://besttraveler.ge/ka/turebi/italia-bari-apulia-saakhaltslo-turi/)
 - [ნასერის ტბის კრუიზი, კაირო და ლუქსორი — ჯგუფური ტური](https://besttraveler.ge/ka/turebi/egvipte-naseris-tbis-kruizi/)
 - [საახალწლო ტური: ელზასი, გერმანია და ლუქსემბურგი — 15–22 დეკემბერი](https://besttraveler.ge/ka/turebi/saakhaltslo-turi-elzasi-germania-luksemburgi/)
+- [პარიზი, საფრანგეთი — 5-დღიანი ჯგუფური ტური](https://besttraveler.ge/ka/turebi/parizi-saprangeti-jgupuri-turi/)
 - [შრი-ლანკა: სიგირია, კანდი, ელა, მირისა და კოლომბო](https://besttraveler.ge/ka/turebi/shri-lanka-kandi-ela-mirisa-turi/)
 - [შრი-ლანკა და მალდივები — ჯგუფური ტური](https://besttraveler.ge/ka/turebi/shri-lanka-maldivebi-jgupuri-turi/)
 - [ვენეციის კარნავალი 2027 — 4-დღიანი ტური იტალიაში](https://besttraveler.ge/ka/turebi/venetsiis-karnavali-turi/)
@@ -107,9 +107,14 @@ URL: https://besttraveler.ge/ka/saitis-ruka/
 - [თურქეთი და საბერძნეთი — 14-დღიანი ტური ავტობუსით](https://besttraveler.ge/ka/turebi/turketi-saberdzneti-14-dghiani-turi/)
 - [ზემო აჭარის 2-დღიანი ტური: გოდერძი, შუამთის ტბები, ზარზმა](https://besttraveler.ge/ka/turebi/zemo-acharis-ordghiani-turi-goderdzi/)
 - [თუშეთის 3-დღიანი ტური: აბანოს უღელტეხილი, დართლო, ომალო](https://besttraveler.ge/ka/turebi/tushetis-samdghiani-turi-omalo-dartlo/)
+- [აჭარის 5-დღიანი ტური სტუმრებისთვის: ბათუმი, გონიო, მახუნცეთი](https://besttraveler.ge/ka/turebi/ajara-batumi-5-dghiani-turi/)
+- [სამცხე-ჯავახეთის 5-დღიანი ტური სტუმრებისთვის: ვარძია, ფარავანი, ბორჯომი](https://besttraveler.ge/ka/turebi/samtskhe-javakheti-5-dghiani-turi-vardzia/)
 - [ბათუმი და აჭარა — საზაფხულო ტური](https://besttraveler.ge/ka/turebi/batumi-achara-sazapkhulo-turi/)
 - [ბორჯომი და ბაკურიანი — ტური „კუკუშკით“](https://besttraveler.ge/ka/turebi/borjomi-bakuriani-turi/)
+- [კახეთი და თუშეთი — 5-დღიანი ტური საქართველოში, აეროპორტიდან დახვედრით](https://besttraveler.ge/ka/turebi/kakheti-tusheti-5-dghiani-turi/)
 - [ქუთაისი, მღვიმეები და კანიონები: პრომეთე, მარტვილი, ოკაცე](https://besttraveler.ge/ka/turebi/kutaisi-mghvimeebi-kanionebi-turi/)
+- [სვანეთი და უშგული — 5-დღიანი ტური საქართველოში, აეროპორტიდან დახვედრით](https://besttraveler.ge/ka/turebi/svaneti-5-dghiani-turi-ushguli/)
+- [თბილისი და შემოგარენი — 5-დღიანი ტური საქართველოში, აეროპორტიდან დახვედრით](https://besttraveler.ge/ka/turebi/tbilisi-mtskheta-kazbegi-5-dghiani-turi/)
 
 ## ერთდღიანი ტურები
 

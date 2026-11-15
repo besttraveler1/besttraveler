@@ -36,18 +36,6 @@ View tour
 
 By plane
 
-### [Paris, France — 5-Day Group Tour](https://besttraveler.ge/en/tours/paris-france-group-tour/)
-
-5 days10–14 Nov 2026
-
-5 days in Paris: Versailles, the Louvre, Montmartre, the Champs-Élysées and Notre-Dame.
-
-per person2,500 GEL
-
-View tour 
-
-By plane
-
 ### [Morocco Group Tour with a Stop in Rome](https://besttraveler.ge/en/tours/morocco-group-tour-via-rome/)
 
 10 days / 9 nights13–22 Nov 2026
@@ -211,6 +199,18 @@ By plane
 Alsace and Germany at New Year: Strasbourg, Colmar, Alsace villages, Freiburg, Heidelberg, Rothenburg and Luxembourg.
 
 per person4,200 GEL
+
+View tour 
+
+By plane
+
+### [Paris, France — 5-Day Group Tour](https://besttraveler.ge/en/tours/paris-france-group-tour/)
+
+5 days22–26 Dec 2026
+
+5 days in Paris: Versailles, the Louvre, Montmartre, the Champs-Élysées and Notre-Dame.
+
+per person2,500 GEL
 
 View tour 
 
@@ -1296,6 +1296,30 @@ View tour
 
 By bus
 
+### [5-Day Adjara Tour for Visitors: Batumi, Gonio, Makhuntseti](https://besttraveler.ge/en/tours/georgia-5-day-tour-batumi-adjara/)
+
+5 daysGeorgia
+
+Batumi Boulevard, Gonio-Apsaros, mountain waterfalls, the Botanical Garden, Petra Fortress and the dolphinarium — 5 days.
+
+per person1,400 EUR
+
+View tour 
+
+By bus
+
+### [5-Day Samtskhe-Javakheti Tour for Visitors: Vardzia, Paravani, Borjomi](https://besttraveler.ge/en/tours/georgia-5-day-tour-vardzia-javakheti/)
+
+5 daysGeorgia
+
+Monasteries, the Javakheti lakes, Vardzia and Khertvisi, Borjomi Park and Bakuriani — 5 days with hotel and two meals a day.
+
+per person1,300 EUR
+
+View tour 
+
+By bus
+
 ### [Batumi and Adjara summer tour](https://besttraveler.ge/en/tours/batumi-adjara-summer-tour/)
 
 By busGeorgia
@@ -1320,6 +1344,18 @@ View tour
 
 By bus
 
+### [Kakheti and Tusheti — 5-Day Tour of Georgia with Airport Pickup](https://besttraveler.ge/en/tours/georgia-5-day-tour-kakheti-tusheti/)
+
+5 daysGeorgia
+
+Kakheti wine and palaces, then the mountain villages of Tusheti: Dartlo, Parsma, Bochorna and the towers of Omalo.
+
+per person1,000 EUR
+
+View tour 
+
+By bus
+
 ### [Kutaisi, caves and canyons tour: Prometheus, Martvili, Okatse](https://besttraveler.ge/en/tours/kutaisi-caves-canyons-tour/)
 
 By busGeorgia
@@ -1327,6 +1363,30 @@ By busGeorgia
 Sataplia, Kutaisi with Gelati and Bagrati, Prometheus Cave, the Martvili and Okatse canyons and Kinchkha waterfall.
 
 Price on request
+
+View tour 
+
+By bus
+
+### [Svaneti and Ushguli — 5-Day Tour of Georgia with Airport Pickup](https://besttraveler.ge/en/tours/georgia-5-day-tour-svaneti-ushguli/)
+
+5 daysGeorgia
+
+Mestia, the Koruldi Lakes and Ushguli, with the Enguri Dam on the way in and Martvili Canyon on the way back.
+
+per person1,400 EUR
+
+View tour 
+
+By bus
+
+### [Tbilisi and Surroundings — 5-Day Tour of Georgia with Airport Pickup](https://besttraveler.ge/en/tours/georgia-5-day-tour-tbilisi-mtskheta-kazbegi/)
+
+5 daysGeorgia
+
+Old Tbilisi, Mtskheta and Jvari, Didgori and Uplistsikhe, then the Gveleti waterfalls and Gergeti Trinity in Kazbegi.
+
+per person1,300 EUR
 
 View tour 
 
@@ -1480,4 +1540,4 @@ Nothing found
 
 [Tour calendar](https://besttraveler.ge/en/tour-calendar/)
 
-[November 2026 12](https://besttraveler.ge/en/tours/november-2026/)[December 2026 11](https://besttraveler.ge/en/tours/december-2026/)[January 2027 14](https://besttraveler.ge/en/tours/january-2027/)[February 2027 13](https://besttraveler.ge/en/tours/february-2027/)[March 2027 26](https://besttraveler.ge/en/tours/march-2027/)[April 2027 41](https://besttraveler.ge/en/tours/april-2027/)[May 2027 60](https://besttraveler.ge/en/tours/may-2027/)[June 2027 52](https://besttraveler.ge/en/tours/june-2027/)[July 2027 36](https://besttraveler.ge/en/tours/july-2027/)[August 2027 30](https://besttraveler.ge/en/tours/august-2027/)[September 2027 35](https://besttraveler.ge/en/tours/september-2027/)[October 2027 21](https://besttraveler.ge/en/tours/october-2027/)[New Year tours 2027 12](https://besttraveler.ge/en/tours/new-year-tours-2027/)
+[November 2026 11](https://besttraveler.ge/en/tours/november-2026/)[December 2026 11](https://besttraveler.ge/en/tours/december-2026/)[January 2027 14](https://besttraveler.ge/en/tours/january-2027/)[February 2027 13](https://besttraveler.ge/en/tours/february-2027/)[March 2027 26](https://besttraveler.ge/en/tours/march-2027/)[April 2027 41](https://besttraveler.ge/en/tours/april-2027/)[May 2027 60](https://besttraveler.ge/en/tours/may-2027/)[June 2027 52](https://besttraveler.ge/en/tours/june-2027/)[July 2027 36](https://besttraveler.ge/en/tours/july-2027/)[August 2027 30](https://besttraveler.ge/en/tours/august-2027/)[September 2027 35](https://besttraveler.ge/en/tours/september-2027/)[October 2027 21](https://besttraveler.ge/en/tours/october-2027/)[New Year tours 2027 12](https://besttraveler.ge/en/tours/new-year-tours-2027/)

@@ -8,11 +8,10 @@ URL: https://besttraveler.ge/en/tour-calendar/
 
 All upcoming tours by date. Pick a day, open the programme and book your seat on WhatsApp or by phone.
 
-## November 2026 12 departures
+## November 2026 11 departures
 
 - [Nile Cruise: Luxor, Aswan, Abu Simbel, Hurghada and El Gouna 8–15 Nov, Sunday By plane 8 days 4,500 GEL](https://besttraveler.ge/en/tours/nile-cruise-luxor-aswan-hurghada/)
 - [Hurghada, Luxor, Port Said and the Suez Canal — 7 Days 9–15 Nov, Monday By plane 7 days / 6 nights 6,100 GEL](https://besttraveler.ge/en/tours/egypt-hurghada-luxor-suez-canal-tour/)
-- [Paris, France — 5-Day Group Tour 10–14 Nov, Tuesday By plane 5 days 2,500 GEL](https://besttraveler.ge/en/tours/paris-france-group-tour/)
 - [Morocco Group Tour with a Stop in Rome 13–22 Nov, Friday By plane 10 days / 9 nights 2,200 EUR](https://besttraveler.ge/en/tours/morocco-group-tour-via-rome/)
 - [France: Alsace and Paris — Group Tour from Kutaisi 19–26 Nov, Thursday By plane 8 days / 7 nights 4,200 GEL](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
 - [Kakheti and Sighnaghi Tour: Ninotsminda, Manavi, Bodbe 21 Nov, Saturday Day tour 60 GEL](https://besttraveler.ge/en/tours/sighnaghi-bodbe-kakheti-day-trip/)

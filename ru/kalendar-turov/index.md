@@ -8,11 +8,10 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 
 Все ближайшие туры по датам. Выберите день, откройте программу и забронируйте место в WhatsApp или по телефону.
 
-## Ноябрь 2026 12 выездов
+## Ноябрь 2026 11 выездов
 
 - [Круиз по Нилу: Луксор, Асуан, Абу-Симбел, Хургада и Эль-Гуна 8–15 ноября, воскресенье Авиатур 8 дней 4 500 лари](https://besttraveler.ge/ru/tury/kruiz-po-nilu-luksor-asuan-khurgada/)
 - [Хургада, Луксор, Порт-Саид и Суэцкий канал — 7 дней 9–15 ноября, понедельник Авиатур 7 дней / 6 ночей 6 100 лари](https://besttraveler.ge/ru/tury/egipet-khurgada-luksor-suetskiy-kanal/)
-- [Париж, Франция — групповой тур на 5 дней 10–14 ноября, вторник Авиатур 5 дней 2 500 лари](https://besttraveler.ge/ru/tury/parizh-frantsiya-gruppovoy-tur/)
 - [Групповой тур в Марокко с остановкой в Риме 13–22 ноября, пятница Авиатур 10 дней / 9 ночей 2 200 евро](https://besttraveler.ge/ru/tury/marokko-gruppovoy-tur-cherez-rim/)
 - [Франция: Эльзас и Париж — групповой тур из Кутаиси 19–26 ноября, четверг Авиатур 8 дней / 7 ночей 4 200 лари](https://besttraveler.ge/ru/tury/frantsiya-elzas-parizh-tur/)
 - [Тур Кахетия – Сигнахи: Ниноцминда, Манави, Бодбе 21 ноября, суббота Однодневный 60 лари](https://besttraveler.ge/ru/tury/kakhetiya-signakhi-bodbe-tur/)

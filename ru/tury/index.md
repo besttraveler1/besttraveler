@@ -36,18 +36,6 @@ URL: https://besttraveler.ge/ru/tury/
 
 Авиатур
 
-### [Париж, Франция — групповой тур на 5 дней](https://besttraveler.ge/ru/tury/parizh-frantsiya-gruppovoy-tur/)
-
-5 дней10–14 ноября 2026
-
-5 дней в Париже: Версаль, Лувр, Монмартр, Елисейские Поля и Нотр-Дам.
-
-за человека2 500 лари
-
-Смотреть тур 
-
-Авиатур
-
 ### [Групповой тур в Марокко с остановкой в Риме](https://besttraveler.ge/ru/tury/marokko-gruppovoy-tur-cherez-rim/)
 
 10 дней / 9 ночей13–22 ноября 2026
@@ -211,6 +199,18 @@ URL: https://besttraveler.ge/ru/tury/
 Новогодний Эльзас и Германия: Страсбург, Кольмар, деревни Эльзаса, Фрайбург, Гейдельберг, Ротенбург и Люксембург.
 
 за человека4 200 лари
+
+Смотреть тур 
+
+Авиатур
+
+### [Париж, Франция — групповой тур на 5 дней](https://besttraveler.ge/ru/tury/parizh-frantsiya-gruppovoy-tur/)
+
+5 дней22–26 декабря 2026
+
+5 дней в Париже: Версаль, Лувр, Монмартр, Елисейские Поля и Нотр-Дам.
+
+за человека2 500 лари
 
 Смотреть тур 
 
@@ -1296,6 +1296,30 @@ URL: https://besttraveler.ge/ru/tury/
 
 На автобусе
 
+### [5-дневный тур по Аджарии для гостей Грузии: Батуми, Гонио, Махунцети](https://besttraveler.ge/ru/tury/tur-po-gruzii-5-dney-batumi-adzhariya/)
+
+5 днейГрузия
+
+Батумский бульвар, Гонио-Апсарос, горные водопады, Ботанический сад, крепость Петра и дельфинарий — 5 дней.
+
+за человека1 400 евро
+
+Смотреть тур 
+
+На автобусе
+
+### [5-дневный тур по Самцхе-Джавахети для гостей Грузии: Вардзия, Паравани, Боржоми](https://besttraveler.ge/ru/tury/tur-po-gruzii-5-dney-vardziya-dzhavakheti/)
+
+5 днейГрузия
+
+Монастыри, озёра Джавахети, Вардзия и Хертвиси, парк Боржоми и Бакуриани — 5 дней, отель и двухразовое питание.
+
+за человека1 300 евро
+
+Смотреть тур 
+
+На автобусе
+
 ### [Батуми и Аджария — летний тур](https://besttraveler.ge/ru/tury/batumi-adzhariya-letniy-tur/)
 
 На автобусеГрузия
@@ -1320,6 +1344,18 @@ URL: https://besttraveler.ge/ru/tury/
 
 На автобусе
 
+### [Кахетия и Тушетия — 5-дневный тур по Грузии со встречей в аэропорту](https://besttraveler.ge/ru/tury/tur-po-gruzii-5-dney-kakhetiya-tusheti/)
+
+5 днейГрузия
+
+Вино и дворцы Кахетии, затем горные сёла Тушетии: Дартло, Парсма, Бочорна и башни Омало.
+
+за человека1 000 евро
+
+Смотреть тур 
+
+На автобусе
+
 ### [Кутаиси, пещеры и каньоны: Прометей, Мартвили, Окаце](https://besttraveler.ge/ru/tury/kutaisi-peshchery-kanony-tur/)
 
 На автобусеГрузия
@@ -1327,6 +1363,30 @@ URL: https://besttraveler.ge/ru/tury/
 Сатаплия, Кутаиси с Гелати и Баграти, пещера Прометея, каньоны Мартвили и Окаце и водопад Кинчха.
 
 Цена по запросу
+
+Смотреть тур 
+
+На автобусе
+
+### [Сванетия и Ушгули — 5-дневный тур по Грузии со встречей в аэропорту](https://besttraveler.ge/ru/tury/tur-po-gruzii-5-dney-svanetiya/)
+
+5 днейГрузия
+
+Местиа, озёра Корулди и Ушгули, по пути Ингури ГЭС, а на обратном пути каньон Мартвили.
+
+за человека1 400 евро
+
+Смотреть тур 
+
+На автобусе
+
+### [Тбилиси и окрестности — 5-дневный тур по Грузии со встречей в аэропорту](https://besttraveler.ge/ru/tury/tur-po-gruzii-5-dney-tbilisi-mtskheta-kazbegi/)
+
+5 днейГрузия
+
+Старый Тбилиси, Мцхета и Джвари, Дидгори и Уплисцихе, затем водопады Гвелети и Гергетская Троица в Казбеги.
+
+за человека1 300 евро
 
 Смотреть тур 
 
@@ -1480,4 +1540,4 @@ URL: https://besttraveler.ge/ru/tury/
 
 [Календарь туров](https://besttraveler.ge/ru/kalendar-turov/)
 
-[В ноябре 2026 12](https://besttraveler.ge/ru/tury/noyabr-2026/)[В декабре 2026 11](https://besttraveler.ge/ru/tury/dekabr-2026/)[В январе 2027 14](https://besttraveler.ge/ru/tury/yanvar-2027/)[В феврале 2027 13](https://besttraveler.ge/ru/tury/fevral-2027/)[В марте 2027 26](https://besttraveler.ge/ru/tury/mart-2027/)[В апреле 2027 41](https://besttraveler.ge/ru/tury/aprel-2027/)[В мае 2027 60](https://besttraveler.ge/ru/tury/may-2027/)[В июне 2027 52](https://besttraveler.ge/ru/tury/iyun-2027/)[В июле 2027 36](https://besttraveler.ge/ru/tury/iyul-2027/)[В августе 2027 30](https://besttraveler.ge/ru/tury/avgust-2027/)[В сентябре 2027 35](https://besttraveler.ge/ru/tury/sentyabr-2027/)[В октябре 2027 21](https://besttraveler.ge/ru/tury/oktyabr-2027/)[Новогодние туры 2027 12](https://besttraveler.ge/ru/tury/novogodnie-tury-2027/)
+[В ноябре 2026 11](https://besttraveler.ge/ru/tury/noyabr-2026/)[В декабре 2026 11](https://besttraveler.ge/ru/tury/dekabr-2026/)[В январе 2027 14](https://besttraveler.ge/ru/tury/yanvar-2027/)[В феврале 2027 13](https://besttraveler.ge/ru/tury/fevral-2027/)[В марте 2027 26](https://besttraveler.ge/ru/tury/mart-2027/)[В апреле 2027 41](https://besttraveler.ge/ru/tury/aprel-2027/)[В мае 2027 60](https://besttraveler.ge/ru/tury/may-2027/)[В июне 2027 52](https://besttraveler.ge/ru/tury/iyun-2027/)[В июле 2027 36](https://besttraveler.ge/ru/tury/iyul-2027/)[В августе 2027 30](https://besttraveler.ge/ru/tury/avgust-2027/)[В сентябре 2027 35](https://besttraveler.ge/ru/tury/sentyabr-2027/)[В октябре 2027 21](https://besttraveler.ge/ru/tury/oktyabr-2027/)[Новогодние туры 2027 12](https://besttraveler.ge/ru/tury/novogodnie-tury-2027/)
