@@ -202,11 +202,11 @@ View tour
 
 By plane
 
-### [Northern Spain Tour: Basque Country, Asturias, Galicia — 9–16 March](https://besttraveler.ge/en/tours/northern-spain-tour-basque-country-galicia/)
+### [Andalusia and Toledo: Madrid, Seville, Ronda, Córdoba — 6–13 March](https://besttraveler.ge/en/tours/andalusia-tour-madrid-seville-toledo/)
 
-8 days / 7 nights9–16 Mar 2027
+8 days / 7 nights6–13 Mar 2027
 
-North from Madrid: the Basque Country, Cantabria, Asturias and Galicia, Santiago de Compostela and the Alcázar of Segovia.
+From Madrid to Andalusia by car: Cáceres, Seville, white villages, Ronda, Córdoba, the La Mancha windmills and Toledo.
 
 per person4,500 GEL
 

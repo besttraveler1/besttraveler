@@ -8,17 +8,9 @@ URL: https://besttraveler.ge/ka/dagegmili-turebi/
 
 ყველა უახლოესი ტური თარიღების მიხედვით. აირჩიეთ დღე, გახსენით პროგრამა და დაჯავშნეთ ადგილი WhatsApp-ით ან ზარით.
 
-## ნოემბერი 2026 11 გასვლა
+## ნოემბერი 2026 3 გასვლა
 
-- [ნილოსის კრუიზი: ლუქსორი, ასუანი, აბუ-სიმბელი, ჰურგადა და ელ-გუნა 8–15 ნოემბერი, კვირა ავიატური 8 დღე 4 500 ლარი](https://besttraveler.ge/ka/turebi/nilosis-kruizi-luksori-asuani-hurgada/)
-- [ჰურგადა, ლუქსორი, პორტ-საიდი და სუეცის არხი — 7 დღე 9–15 ნოემბერი, ორშაბათი ავიატური 7 დღე / 6 ღამე 6 100 ლარი](https://besttraveler.ge/ka/turebi/egvipte-hurgada-luksori-suetsis-arkhi/)
-- [მაროკოს ჯგუფური ტური რომის გავლით 13–22 ნოემბერი, პარასკევი ავიატური 10 დღე / 9 ღამე 2 200 ევრო](https://besttraveler.ge/ka/turebi/maroko-jgupuri-turi-romis-gavlit/)
-- [საფრანგეთი: ელზასი და პარიზი — ჯგუფური ტური ქუთაისიდან 19–26 ნოემბერი, ხუთშაბათი ავიატური 8 დღე / 7 ღამე 4 200 ლარი](https://besttraveler.ge/ka/turebi/saprangeti-elzasi-parizi-turi/)
-- [კახეთისა და სიღნაღის ტური: ნინოწმინდა, მანავი, ბოდბე, სიღნაღი 21 ნოემბერი, შაბათი ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/kakheti-sighnaghi-bodbe-turi/)
-- [სამცხე-ჯავახეთის ტური: ზარზმა, ჭულე, ახალციხე, საფარა 21 ნოემბერი, შაბათი ერთდღიანი 65 ლარი](https://besttraveler.ge/ka/turebi/samtskhe-javakheti-akhaltsikhe-sapara-turi/)
-- [შიდა ქართლის ტური: გორის ციხე, გორიჯვარი, უფლისციხე, ატენის სიონი 21 ნოემბერი, შაბათი ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/gori-uplistsikhe-ateni-turi/)
 - [ნილოსის კრუიზი: კაირო, ლუქსორი, ასუანი, აბუ-სიმბელი, ალექსანდრია 22–30 ნოემბერი, კვირა ავიატური 9 დღე 6 550 ლარი](https://besttraveler.ge/ka/turebi/nilosis-kruizi-kairo-luksori-aleksandria/)
-- [კოჯორისა და მანგლისის ერთდღიანი ტური 22 ნოემბერი, კვირა ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/kojori-manglisi-ertdghiani-turi/)
 - [ეგვიპტის ტური: კაირო და ალექსანდრია, 5 დღე 26–30 ნოემბერი, ხუთშაბათი ავიატური 5 დღე / 4 ღამე 2 500 ლარი](https://besttraveler.ge/ka/turebi/egvipte-kairo-aleksandria-turi/)
 - [ერევნის ტური 3 დღე: სევანი, გარნი, გეღარდი, ეჩმიაძინი 27–29 ნოემბერი, პარასკევი ავტობუსით 3 დღე / 2 ღამე 450 ლარი](https://besttraveler.ge/ka/turebi/erevani-garni-gheghardi-turi/)
 
@@ -77,7 +69,7 @@ URL: https://besttraveler.ge/ka/dagegmili-turebi/
 - [ჯავახეთის ტბების ტური: ფარავანი, ფოკა, საღამო, გორელოვკა 20 თებერვალი, შაბათი ერთდღიანი 65 ლარი](https://besttraveler.ge/ka/turebi/javakhetis-tbebi-paravani-turi/)
 - [ნილოსის კრუიზი: ლუქსორი, ასუანი, აბუ-სიმბელი, ჰურგადა და ელ-გუნა 21–28 თებერვალი, კვირა ავიატური 8 დღე 4 500 ლარი](https://besttraveler.ge/ka/turebi/nilosis-kruizi-luksori-asuani-hurgada/)
 
-## მარტი 2027 28 გასვლა
+## მარტი 2027 29 გასვლა
 
 - [ინდოეთი: რაჯასთანის ჯგუფური ტური — დელი, ჯაისალმერი, უდაიპური 1–9 მარტი, ორშაბათი ავიატური 9 დღე / 8 ღამე 4 800 ლარი](https://besttraveler.ge/ka/turebi/indoeti-rajastani-jgupuri-turi/)
 - [ბურგუნდია და ფრანშ-კონტე: კლიუნი, დიჟონი, ბონი 2–9 მარტი, სამშაბათი ავიატური 8 დღე / 7 ღამე 4 500 ლარი](https://besttraveler.ge/ka/turebi/burgundia-franshe-konte-turi/)
@@ -85,6 +77,7 @@ URL: https://besttraveler.ge/ka/dagegmili-turebi/
 - [პარიზი, საფრანგეთი — 5-დღიანი ჯგუფური ტური 2–6 მარტი, სამშაბათი ავიატური 5 დღე 2 500 ლარი](https://besttraveler.ge/ka/turebi/parizi-saprangeti-jgupuri-turi/)
 - [სტამბოლი — 6-დღიანი ტური თბილისიდან ან ბათუმიდან 3–8 მარტი, ოთხშაბათი ავიატური 6 დღე 3 600 ლარი](https://besttraveler.ge/ka/turebi/stamboli-turi-tbilisidan/)
 - [ნასერის ტბის კრუიზი, კაირო და ლუქსორი — ჯგუფური ტური 5–15 მარტი, პარასკევი ავიატური 11 დღე 6 650 ლარი](https://besttraveler.ge/ka/turebi/egvipte-naseris-tbis-kruizi/)
+- [ანდალუსია და ტოლედო: მადრიდი, სევილია, რონდა, კორდობა — 6–13 მარტი 6–13 მარტი, შაბათი ავიატური 8 დღე / 7 ღამე 4 500 ლარი](https://besttraveler.ge/ka/turebi/andalusia-madridi-sevilia-toledo/)
 - [ყარსი, ანისი და ვანი — 3-დღიანი ტური თურქეთში 6–8 მარტი, შაბათი ავტობუსით 3 დღე / 2 ღამე 450 ლარი](https://besttraveler.ge/ka/turebi/turketi-karsi-anisi-vani-turi/)
 - [ნილოსის კრუიზი: კაირო, ლუქსორი, ასუანი, აბუ-სიმბელი, ალექსანდრია 7–15 მარტი, კვირა ავიატური 9 დღე 6 550 ლარი](https://besttraveler.ge/ka/turebi/nilosis-kruizi-kairo-luksori-aleksandria/)
 - [ბარი და აპულია, იტალია — ჯგუფური ტური ერევნიდან, 2027 9–13 მარტი, სამშაბათი ავიატური 5 დღე 2 400 ლარი](https://besttraveler.ge/ka/turebi/bari-apulia-leche-ostuni-turi/)

@@ -19,7 +19,7 @@ Photo: [reesorts.com](https://commons.wikimedia.org/w/index.php?curid=91890158),
 
 Duration7 days / 6 nights
 
-Next departure9–15 Nov 2026 +6
+Next departure14–20 Dec 2026 +5
 
 DepartureTbilisi (TBS)
 
@@ -137,7 +137,7 @@ The tour costs 6,100 GEL per person. The deposit to book is 1,500 GEL. The price
 
 **When does the tour leave?**
 
-Next dates: 9–15 Nov 2026, 14–20 Dec 2026, 18–24 Jan 2027, 15–21 Feb 2027, 15–21 Mar 2027, 19–25 Apr 2027. Please check free places by phone or WhatsApp.
+Next dates: 14–20 Dec 2026, 18–24 Jan 2027, 15–21 Feb 2027, 15–21 Mar 2027, 19–25 Apr 2027, 24–30 May 2027. Please check free places by phone or WhatsApp.
 
 **What is included in the price?**
 
@@ -157,7 +157,6 @@ The price can change with air fares — please confirm it before booking.
 
 Dates
 
-- 9–15 Nov 2026
 - 14–20 Dec 2026
 - 18–24 Jan 2027
 - 15–21 Feb 2027
@@ -175,18 +174,6 @@ Dates
 ## Similar tours
 
 [See all tours](https://besttraveler.ge/en/tours/)
-
-By plane
-
-### [Nile Cruise: Luxor, Aswan, Abu Simbel, Hurghada and El Gouna](https://besttraveler.ge/en/tours/nile-cruise-luxor-aswan-hurghada/)
-
-8 days8–15 Nov 2026
-
-8 days in Egypt: a Nile cruise from Luxor to Aswan, plus Hurghada and El Gouna.
-
-per person4,500 GEL
-
-View tour 
 
 By plane
 
@@ -209,5 +196,17 @@ By plane
 5 days in Egypt: the Giza pyramids, Saqqara and Alexandria. Three meals a day, 2500 GEL.
 
 per person2,500 GEL
+
+View tour 
+
+By plane
+
+### [Nile Cruise: Luxor, Aswan, Abu Simbel, Hurghada and El Gouna](https://besttraveler.ge/en/tours/nile-cruise-luxor-aswan-hurghada/)
+
+8 days6–13 Dec 2026
+
+8 days in Egypt: a Nile cruise from Luxor to Aswan, plus Hurghada and El Gouna.
+
+per person4,500 GEL
 
 View tour

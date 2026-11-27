@@ -181,7 +181,7 @@ By plane
 
 ### [France: Alsace and Paris — Group Tour from Kutaisi](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
 
-8 days / 7 nights19–26 Nov 2026
+8 days / 7 nights1–8 Dec 2026
 
 8 days: Reims, Metz, Strasbourg, Alsace villages, Colmar and Paris.
 

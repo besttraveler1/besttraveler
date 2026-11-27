@@ -121,7 +121,7 @@ URL: https://besttraveler.ge/ru/blog/viza-v-egipet-dlya-grazhdan-gruzii/
 
 ### [Хургада, Луксор, Порт-Саид и Суэцкий канал — 7 дней](https://besttraveler.ge/ru/tury/egipet-khurgada-luksor-suetskiy-kanal/)
 
-7 дней / 6 ночей9–15 ноября 2026
+7 дней / 6 ночей14–20 декабря 2026
 
 7 дней в Хургаде: Суэцкий канал и Порт-Саид, остров Хула-Хула, Луксор и монастыри.
 
@@ -145,7 +145,7 @@ URL: https://besttraveler.ge/ru/blog/viza-v-egipet-dlya-grazhdan-gruzii/
 
 ### [Круиз по Нилу: Луксор, Асуан, Абу-Симбел, Хургада и Эль-Гуна](https://besttraveler.ge/ru/tury/kruiz-po-nilu-luksor-asuan-khurgada/)
 
-8 дней8–15 ноября 2026
+8 дней6–13 декабря 2026
 
 8 дней в Египте: круиз по Нилу от Луксора до Асуана, Хургада и Эль-Гуна.
 

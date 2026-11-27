@@ -13,7 +13,7 @@ Group trips from Tbilisi and Kutaisi to Egypt, Italy, Spain, Turkey and 24 more 
 [See tours](https://besttraveler.ge/en/tours/)
 [Message us on WhatsApp](https://wa.me/995579575636?text=Hello%21%20I%20am%20interested%20in%20the%20tour)
 
-- 127tours
+- 128tours
 - 28countries
 - 50day tours
 - from 60 ₾day tours
@@ -26,7 +26,7 @@ Group trips from Tbilisi and Kutaisi to Egypt, Italy, Spain, Turkey and 24 more 
 
 ## Choose a type of tour
 
-[54 tours 
+[55 tours 
 
 ### Tours abroad
 
@@ -46,37 +46,37 @@ Kakheti, Kazbegi, Truso, Gareja and more — out in the morning, back at night.]
 
 By plane
 
-### [Nile Cruise: Luxor, Aswan, Abu Simbel, Hurghada and El Gouna](https://besttraveler.ge/en/tours/nile-cruise-luxor-aswan-hurghada/)
+### [Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria](https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/)
 
-8 days8–15 Nov 2026
+9 days22–30 Nov 2026
 
-8 days in Egypt: a Nile cruise from Luxor to Aswan, plus Hurghada and El Gouna.
+9 days in Egypt: a Nile cruise, Abu Simbel, the Giza pyramids and Alexandria.
 
-per person4,500 GEL
-
-View tour 
-
-By plane
-
-### [Hurghada, Luxor, Port Said and the Suez Canal — 7 Days](https://besttraveler.ge/en/tours/egypt-hurghada-luxor-suez-canal-tour/)
-
-7 days / 6 nights9–15 Nov 2026
-
-7 days in Hurghada: the Suez Canal and Port Said, Hula Hula island, Luxor and the monasteries.
-
-per person6,100 GEL
+per person6,550 GEL
 
 View tour 
 
 By plane
 
-### [Morocco Group Tour with a Stop in Rome](https://besttraveler.ge/en/tours/morocco-group-tour-via-rome/)
+### [Egypt Tour: Cairo and Alexandria, 5 Days](https://besttraveler.ge/en/tours/egypt-cairo-alexandria-tour/)
 
-10 days / 9 nights13–22 Nov 2026
+5 days / 4 nights26–30 Nov 2026
 
-10 days: Rome, Marrakesh, Ait Ben Haddou, Rabat, Chefchaouen, Fes and Casablanca. Morocco visa included.
+5 days in Egypt: the Giza pyramids, Saqqara and Alexandria. Three meals a day, 2500 GEL.
 
-per person2,200 EUR
+per person2,500 GEL
+
+View tour 
+
+By bus
+
+### [Yerevan in 3 Days: Sevan, Garni, Geghard, Etchmiadzin](https://besttraveler.ge/en/tours/yerevan-garni-geghard-tour/)
+
+3 days / 2 nights27–29 Nov 2026
+
+Three days in Armenia: Sevan, Yerevan, Khor Virap, Garni, Geghard, Zvartnots and Etchmiadzin.
+
+per person450 GEL
 
 View tour 
 
@@ -84,7 +84,7 @@ By plane
 
 ### [France: Alsace and Paris — Group Tour from Kutaisi](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
 
-8 days / 7 nights19–26 Nov 2026
+8 days / 7 nights1–8 Dec 2026
 
 8 days: Reims, Metz, Strasbourg, Alsace villages, Colmar and Paris.
 
@@ -92,25 +92,25 @@ per person4,200 GEL
 
 View tour 
 
-Day tour
+By plane
 
-### [Kakheti and Sighnaghi Tour: Ninotsminda, Manavi, Bodbe](https://besttraveler.ge/en/tours/sighnaghi-bodbe-kakheti-day-trip/)
+### [Nile Cruise: Luxor, Aswan, Abu Simbel, Hurghada and El Gouna](https://besttraveler.ge/en/tours/nile-cruise-luxor-aswan-hurghada/)
 
-1 day21 Nov 2026
+8 days6–13 Dec 2026
 
-Ninotsminda monastery complex, Manavi Fortress, Bodbe and Sighnaghi in one day.
+8 days in Egypt: a Nile cruise from Luxor to Aswan, plus Hurghada and El Gouna.
 
-per person60 GEL
+per person4,500 GEL
 
 View tour 
 
 Day tour
 
-### [Samtskhe-Javakheti Tour: Zarzma, Chule, Akhaltsikhe, Sapara](https://besttraveler.ge/en/tours/samtskhe-javakheti-akhaltsikhe-sapara-tour/)
+### [Javakheti Lakes Tour: Paravani, Poka, Saghamo, Gorelovka](https://besttraveler.ge/en/tours/javakheti-lakes-paravani-tour/)
 
-1 day21 Nov 2026
+1 day6 Dec 2026
 
-Zarzma, Chule monastery and waterfall, Rabati in Akhaltsikhe and Sapara, with a guide.
+Paravani and Saghamo lakes, the Poka monasteries, Gorelovka and the Madatapa reserve.
 
 per person65 GEL
 
@@ -120,7 +120,7 @@ View tour
 
 [Destinations](https://besttraveler.ge/en/destinations/)
 
-[Egypt 6 tours](https://besttraveler.ge/en/destinations/egypt/)[Italy 15 tours](https://besttraveler.ge/en/destinations/italy/)[Turkey 8 tours](https://besttraveler.ge/en/destinations/turkey/)[Spain 6 tours](https://besttraveler.ge/en/destinations/spain/)[France 14 tours](https://besttraveler.ge/en/destinations/france/)[Bulgaria 2 tours](https://besttraveler.ge/en/destinations/bulgaria/)[Greece 3 tours](https://besttraveler.ge/en/destinations/greece/)[Armenia 5 tours](https://besttraveler.ge/en/destinations/armenia/)[Netherlands 2 tours](https://besttraveler.ge/en/destinations/netherlands/)[Sri Lanka 2 tours](https://besttraveler.ge/en/destinations/sri-lanka/)[Georgia 61 tours](https://besttraveler.ge/en/destinations/georgia/)
+[Egypt 6 tours](https://besttraveler.ge/en/destinations/egypt/)[Italy 15 tours](https://besttraveler.ge/en/destinations/italy/)[Turkey 8 tours](https://besttraveler.ge/en/destinations/turkey/)[Spain 7 tours](https://besttraveler.ge/en/destinations/spain/)[France 14 tours](https://besttraveler.ge/en/destinations/france/)[Bulgaria 2 tours](https://besttraveler.ge/en/destinations/bulgaria/)[Greece 3 tours](https://besttraveler.ge/en/destinations/greece/)[Armenia 5 tours](https://besttraveler.ge/en/destinations/armenia/)[Netherlands 2 tours](https://besttraveler.ge/en/destinations/netherlands/)[Sri Lanka 2 tours](https://besttraveler.ge/en/destinations/sri-lanka/)[Georgia 61 tours](https://besttraveler.ge/en/destinations/georgia/)
 
 ## Why besttraveler
 

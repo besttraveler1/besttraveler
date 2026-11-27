@@ -13,7 +13,7 @@ URL: https://besttraveler.ge/ru/
 [Смотреть туры](https://besttraveler.ge/ru/tury/)
 [Написать в WhatsApp](https://wa.me/995579575636?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9C%D0%B5%D0%BD%D1%8F%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%82%D1%83%D1%80)
 
-- 127туров
+- 128туров
 - 28стран
 - 50однодневных туров
 - от 60 ₾однодневные туры
@@ -26,7 +26,7 @@ URL: https://besttraveler.ge/ru/
 
 ## Выберите тип тура
 
-[54 туров 
+[55 туров 
 
 ### Туры за границу
 
@@ -46,37 +46,37 @@ URL: https://besttraveler.ge/ru/
 
 Авиатур
 
-### [Круиз по Нилу: Луксор, Асуан, Абу-Симбел, Хургада и Эль-Гуна](https://besttraveler.ge/ru/tury/kruiz-po-nilu-luksor-asuan-khurgada/)
+### [Круиз по Нилу: Каир, Луксор, Асуан, Абу-Симбел и Александрия](https://besttraveler.ge/ru/tury/kruiz-po-nilu-kair-luksor-aleksandriya/)
 
-8 дней8–15 ноября 2026
+9 дней22–30 ноября 2026
 
-8 дней в Египте: круиз по Нилу от Луксора до Асуана, Хургада и Эль-Гуна.
+9 дней в Египте: круиз по Нилу, Абу-Симбел, пирамиды Гизы и Александрия.
 
-за человека4 500 лари
-
-Смотреть тур 
-
-Авиатур
-
-### [Хургада, Луксор, Порт-Саид и Суэцкий канал — 7 дней](https://besttraveler.ge/ru/tury/egipet-khurgada-luksor-suetskiy-kanal/)
-
-7 дней / 6 ночей9–15 ноября 2026
-
-7 дней в Хургаде: Суэцкий канал и Порт-Саид, остров Хула-Хула, Луксор и монастыри.
-
-за человека6 100 лари
+за человека6 550 лари
 
 Смотреть тур 
 
 Авиатур
 
-### [Групповой тур в Марокко с остановкой в Риме](https://besttraveler.ge/ru/tury/marokko-gruppovoy-tur-cherez-rim/)
+### [Тур в Египет: Каир и Александрия, 5 дней](https://besttraveler.ge/ru/tury/egipet-kair-aleksandriya-tur/)
 
-10 дней / 9 ночей13–22 ноября 2026
+5 дней / 4 ночи26–30 ноября 2026
 
-10 дней: Рим, Марракеш, Аит-Бен-Хадду, Рабат, Шефшауэн, Фес и Касабланка. Виза в Марокко включена.
+5 дней в Египте: пирамиды Гизы, Саккара и Александрия. Трёхразовое питание, 2500 лари.
 
-за человека2 200 евро
+за человека2 500 лари
+
+Смотреть тур 
+
+На автобусе
+
+### [Ереван за 3 дня: Севан, Гарни, Гегард, Эчмиадзин](https://besttraveler.ge/ru/tury/erevan-garni-gegard-tur/)
+
+3 дня / 2 ночи27–29 ноября 2026
+
+Три дня в Армении: Севан, Ереван, Хор Вирап, Гарни, Гегард, Звартноц и Эчмиадзин.
+
+за человека450 лари
 
 Смотреть тур 
 
@@ -84,7 +84,7 @@ URL: https://besttraveler.ge/ru/
 
 ### [Франция: Эльзас и Париж — групповой тур из Кутаиси](https://besttraveler.ge/ru/tury/frantsiya-elzas-parizh-tur/)
 
-8 дней / 7 ночей19–26 ноября 2026
+8 дней / 7 ночей1–8 декабря 2026
 
 8 дней: Реймс, Мец, Страсбург, деревни Эльзаса, Кольмар и Париж.
 
@@ -92,25 +92,25 @@ URL: https://besttraveler.ge/ru/
 
 Смотреть тур 
 
-Однодневный
+Авиатур
 
-### [Тур Кахетия – Сигнахи: Ниноцминда, Манави, Бодбе](https://besttraveler.ge/ru/tury/kakhetiya-signakhi-bodbe-tur/)
+### [Круиз по Нилу: Луксор, Асуан, Абу-Симбел, Хургада и Эль-Гуна](https://besttraveler.ge/ru/tury/kruiz-po-nilu-luksor-asuan-khurgada/)
 
-1 день21 ноября 2026
+8 дней6–13 декабря 2026
 
-Монастырский комплекс Ниноцминда, крепость Манави, Бодбе и Сигнахи за один день.
+8 дней в Египте: круиз по Нилу от Луксора до Асуана, Хургада и Эль-Гуна.
 
-за человека60 лари
+за человека4 500 лари
 
 Смотреть тур 
 
 Однодневный
 
-### [Тур по Самцхе-Джавахети: Зарзма, Чуле, Ахалцихе, Сапара](https://besttraveler.ge/ru/tury/samtskhe-dzhavakheti-akhaltsikhe-sapara-tur/)
+### [Тур по озёрам Джавахети: Паравани, Пока, Сагамо, Гореловка](https://besttraveler.ge/ru/tury/ozera-dzhavakheti-paravani-tur/)
 
-1 день21 ноября 2026
+1 день6 декабря 2026
 
-Зарзма, монастырь и водопад Чуле, Рабат в Ахалцихе и Сапара, с гидом.
+Озёра Паравани и Сагамо, монастыри Пока, Гореловка и заказник Мадатапа.
 
 за человека65 лари
 
@@ -120,7 +120,7 @@ URL: https://besttraveler.ge/ru/
 
 [Направления](https://besttraveler.ge/ru/napravleniya/)
 
-[Египет 6 туров](https://besttraveler.ge/ru/napravleniya/egipet/)[Италия 15 туров](https://besttraveler.ge/ru/napravleniya/italiya/)[Турция 8 туров](https://besttraveler.ge/ru/napravleniya/turtsiya/)[Испания 6 туров](https://besttraveler.ge/ru/napravleniya/ispaniya/)[Франция 14 туров](https://besttraveler.ge/ru/napravleniya/frantsiya/)[Болгария 2 туров](https://besttraveler.ge/ru/napravleniya/bolgariya/)[Греция 3 туров](https://besttraveler.ge/ru/napravleniya/gretsiya/)[Армения 5 туров](https://besttraveler.ge/ru/napravleniya/armeniya/)[Нидерланды 2 туров](https://besttraveler.ge/ru/napravleniya/niderlandy/)[Шри-Ланка 2 туров](https://besttraveler.ge/ru/napravleniya/shri-lanka/)[Грузия 61 туров](https://besttraveler.ge/ru/napravleniya/gruziya/)
+[Египет 6 туров](https://besttraveler.ge/ru/napravleniya/egipet/)[Италия 15 туров](https://besttraveler.ge/ru/napravleniya/italiya/)[Турция 8 туров](https://besttraveler.ge/ru/napravleniya/turtsiya/)[Испания 7 туров](https://besttraveler.ge/ru/napravleniya/ispaniya/)[Франция 14 туров](https://besttraveler.ge/ru/napravleniya/frantsiya/)[Болгария 2 туров](https://besttraveler.ge/ru/napravleniya/bolgariya/)[Греция 3 туров](https://besttraveler.ge/ru/napravleniya/gretsiya/)[Армения 5 туров](https://besttraveler.ge/ru/napravleniya/armeniya/)[Нидерланды 2 туров](https://besttraveler.ge/ru/napravleniya/niderlandy/)[Шри-Ланка 2 туров](https://besttraveler.ge/ru/napravleniya/shri-lanka/)[Грузия 61 туров](https://besttraveler.ge/ru/napravleniya/gruziya/)
 
 ## Почему besttraveler
 

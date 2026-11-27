@@ -203,24 +203,24 @@ View tour
 
 By plane
 
-### [Nile Cruise: Luxor, Aswan, Abu Simbel, Hurghada and El Gouna](https://besttraveler.ge/en/tours/nile-cruise-luxor-aswan-hurghada/)
+### [Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria](https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/)
 
-8 days8–15 Nov 2026
+9 days22–30 Nov 2026
 
-8 days in Egypt: a Nile cruise from Luxor to Aswan, plus Hurghada and El Gouna.
+9 days in Egypt: a Nile cruise, Abu Simbel, the Giza pyramids and Alexandria.
 
-per person4,500 GEL
+per person6,550 GEL
 
 View tour 
 
 By plane
 
-### [Hurghada, Luxor, Port Said and the Suez Canal — 7 Days](https://besttraveler.ge/en/tours/egypt-hurghada-luxor-suez-canal-tour/)
+### [Egypt Tour: Cairo and Alexandria, 5 Days](https://besttraveler.ge/en/tours/egypt-cairo-alexandria-tour/)
 
-7 days / 6 nights9–15 Nov 2026
+5 days / 4 nights26–30 Nov 2026
 
-7 days in Hurghada: the Suez Canal and Port Said, Hula Hula island, Luxor and the monasteries.
+5 days in Egypt: the Giza pyramids, Saqqara and Alexandria. Three meals a day, 2500 GEL.
 
-per person6,100 GEL
+per person2,500 GEL
 
 View tour

@@ -146,7 +146,7 @@ URL: https://besttraveler.ge/ka/blogi/sakartveloshi-shemosvla-viza-dazghveva-202
 
 ### [კახეთისა და სიღნაღის ტური: ნინოწმინდა, მანავი, ბოდბე, სიღნაღი](https://besttraveler.ge/ka/turebi/kakheti-sighnaghi-bodbe-turi/)
 
-1 დღე21 ნოემბერი 2026
+1 დღე11 აპრილი 2027
 
 ნინოწმინდის სამონასტრო კომპლექსი, მანავის ციხე, ბოდბე და სიღნაღი ერთ დღეში.
 

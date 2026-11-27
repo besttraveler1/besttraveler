@@ -8,17 +8,9 @@ URL: https://besttraveler.ge/en/tour-calendar/
 
 All upcoming tours by date. Pick a day, open the programme and book your seat on WhatsApp or by phone.
 
-## November 2026 11 departures
+## November 2026 3 departures
 
-- [Nile Cruise: Luxor, Aswan, Abu Simbel, Hurghada and El Gouna 8–15 Nov, Sunday By plane 8 days 4,500 GEL](https://besttraveler.ge/en/tours/nile-cruise-luxor-aswan-hurghada/)
-- [Hurghada, Luxor, Port Said and the Suez Canal — 7 Days 9–15 Nov, Monday By plane 7 days / 6 nights 6,100 GEL](https://besttraveler.ge/en/tours/egypt-hurghada-luxor-suez-canal-tour/)
-- [Morocco Group Tour with a Stop in Rome 13–22 Nov, Friday By plane 10 days / 9 nights 2,200 EUR](https://besttraveler.ge/en/tours/morocco-group-tour-via-rome/)
-- [France: Alsace and Paris — Group Tour from Kutaisi 19–26 Nov, Thursday By plane 8 days / 7 nights 4,200 GEL](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
-- [Kakheti and Sighnaghi Tour: Ninotsminda, Manavi, Bodbe 21 Nov, Saturday Day tour 60 GEL](https://besttraveler.ge/en/tours/sighnaghi-bodbe-kakheti-day-trip/)
-- [Samtskhe-Javakheti Tour: Zarzma, Chule, Akhaltsikhe, Sapara 21 Nov, Saturday Day tour 65 GEL](https://besttraveler.ge/en/tours/samtskhe-javakheti-akhaltsikhe-sapara-tour/)
-- [Shida Kartli Tour: Gori Fortress, Gorijvari, Uplistsikhe, Ateni Sioni 21 Nov, Saturday Day tour 60 GEL](https://besttraveler.ge/en/tours/gori-uplistsikhe-ateni-day-tour/)
 - [Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria 22–30 Nov, Sunday By plane 9 days 6,550 GEL](https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/)
-- [Kojori and Manglisi Day Tour 22 Nov, Sunday Day tour 60 GEL](https://besttraveler.ge/en/tours/kojori-manglisi-day-trip/)
 - [Egypt Tour: Cairo and Alexandria, 5 Days 26–30 Nov, Thursday By plane 5 days / 4 nights 2,500 GEL](https://besttraveler.ge/en/tours/egypt-cairo-alexandria-tour/)
 - [Yerevan in 3 Days: Sevan, Garni, Geghard, Etchmiadzin 27–29 Nov, Friday By bus 3 days / 2 nights 450 GEL](https://besttraveler.ge/en/tours/yerevan-garni-geghard-tour/)
 
@@ -77,7 +69,7 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Javakheti Lakes Tour: Paravani, Poka, Saghamo, Gorelovka 20 Feb, Saturday Day tour 65 GEL](https://besttraveler.ge/en/tours/javakheti-lakes-paravani-tour/)
 - [Nile Cruise: Luxor, Aswan, Abu Simbel, Hurghada and El Gouna 21–28 Feb, Sunday By plane 8 days 4,500 GEL](https://besttraveler.ge/en/tours/nile-cruise-luxor-aswan-hurghada/)
 
-## March 2027 28 departures
+## March 2027 29 departures
 
 - [India Group Tour: Rajasthan, Delhi, Jaisalmer and Udaipur 1–9 Mar, Monday By plane 9 days / 8 nights 4,800 GEL](https://besttraveler.ge/en/tours/india-rajasthan-group-tour/)
 - [Burgundy and Franche-Comté: Cluny, Dijon and Beaune 2–9 Mar, Tuesday By plane 8 days / 7 nights 4,500 GEL](https://besttraveler.ge/en/tours/burgundy-franche-comte-group-tour/)
@@ -85,6 +77,7 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Paris, France — 5-Day Group Tour 2–6 Mar, Tuesday By plane 5 days 2,500 GEL](https://besttraveler.ge/en/tours/paris-france-group-tour/)
 - [Istanbul: 6-Day Tour with Flights from Tbilisi or Batumi 3–8 Mar, Wednesday By plane 6 days 3,600 GEL](https://besttraveler.ge/en/tours/istanbul-tour-from-tbilisi/)
 - [Lake Nasser Cruise, Cairo and Luxor — Group Tour 5–15 Mar, Friday By plane 11 days 6,650 GEL](https://besttraveler.ge/en/tours/egypt-lake-nasser-cruise-cairo-luxor/)
+- [Andalusia and Toledo: Madrid, Seville, Ronda, Córdoba — 6–13 March 6–13 Mar, Saturday By plane 8 days / 7 nights 4,500 GEL](https://besttraveler.ge/en/tours/andalusia-tour-madrid-seville-toledo/)
 - [Kars, Ani and Van: 3-Day Tour of Eastern Turkey 6–8 Mar, Saturday By bus 3 days / 2 nights 450 GEL](https://besttraveler.ge/en/tours/turkey-kars-ani-van-tour/)
 - [Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria 7–15 Mar, Sunday By plane 9 days 6,550 GEL](https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/)
 - [Bari and Puglia, Italy — Group Tour from Yerevan, 2027 9–13 Mar, Tuesday By plane 5 days 2,400 GEL](https://besttraveler.ge/en/tours/bari-puglia-lecce-ostuni-tour/)

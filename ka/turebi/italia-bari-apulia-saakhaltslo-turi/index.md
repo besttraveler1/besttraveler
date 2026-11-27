@@ -139,7 +139,7 @@ URL: https://besttraveler.ge/ka/turebi/italia-bari-apulia-saakhaltslo-turi/
 
 ### [მაროკოს ჯგუფური ტური რომის გავლით](https://besttraveler.ge/ka/turebi/maroko-jgupuri-turi-romis-gavlit/)
 
-10 დღე / 9 ღამე13–22 ნოემბერი 2026
+10 დღე / 9 ღამე8–17 იანვარი 2027
 
 10 დღე: რომი, მარაქეში, აიტ-ბენ-ჰადუ, რაბატი, შეფშაუენი, ფესი და კასაბლანკა. მაროკოს ვიზა შედის.
 

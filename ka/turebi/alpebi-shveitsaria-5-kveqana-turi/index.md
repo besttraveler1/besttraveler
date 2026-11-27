@@ -193,7 +193,7 @@ URL: https://besttraveler.ge/ka/turebi/alpebi-shveitsaria-5-kveqana-turi/
 
 ### [საფრანგეთი: ელზასი და პარიზი — ჯგუფური ტური ქუთაისიდან](https://besttraveler.ge/ka/turebi/saprangeti-elzasi-parizi-turi/)
 
-8 დღე / 7 ღამე19–26 ნოემბერი 2026
+8 დღე / 7 ღამე1–8 დეკემბერი 2026
 
 8 დღე: რეიმსი, მეცი, სტრასბურგი, ელზასის სოფლები, კოლმარი და პარიზი.
 

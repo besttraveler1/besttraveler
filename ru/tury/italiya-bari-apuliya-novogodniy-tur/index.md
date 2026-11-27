@@ -139,7 +139,7 @@ URL: https://besttraveler.ge/ru/tury/italiya-bari-apuliya-novogodniy-tur/
 
 ### [Групповой тур в Марокко с остановкой в Риме](https://besttraveler.ge/ru/tury/marokko-gruppovoy-tur-cherez-rim/)
 
-10 дней / 9 ночей13–22 ноября 2026
+10 дней / 9 ночей8–17 января 2027
 
 10 дней: Рим, Марракеш, Аит-Бен-Хадду, Рабат, Шефшауэн, Фес и Касабланка. Виза в Марокко включена.
 

@@ -149,7 +149,7 @@ URL: https://besttraveler.ge/ru/blog/vezd-v-gruziyu-strakhovka-viza-2026/
 
 ### [Тур Кахетия – Сигнахи: Ниноцминда, Манави, Бодбе](https://besttraveler.ge/ru/tury/kakhetiya-signakhi-bodbe-tur/)
 
-1 день21 ноября 2026
+1 день11 апреля 2027
 
 Монастырский комплекс Ниноцминда, крепость Манави, Бодбе и Сигнахи за один день.
 

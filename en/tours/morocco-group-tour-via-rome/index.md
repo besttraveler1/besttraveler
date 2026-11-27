@@ -26,7 +26,7 @@ Photo: [Jonny_Joka](https://commons.wikimedia.org/w/index.php?curid=73403558), C
 
 Duration10 days / 9 nights
 
-Next departure13–22 Nov 2026 +2
+Next departure8–17 Jan 2027 +1
 
 DepartureKutaisi (KUT)
 
@@ -151,7 +151,7 @@ The tour costs 2,200 EUR per person. The deposit to book is 500 EUR.
 
 **When does the tour leave?**
 
-Next dates: 13–22 Nov 2026, 8–17 Jan 2027, 5–14 Feb 2027. Please check free places by phone or WhatsApp.
+Next dates: 8–17 Jan 2027, 5–14 Feb 2027. Please check free places by phone or WhatsApp.
 
 **What is included in the price?**
 
@@ -169,7 +169,6 @@ Deposit to book: 500 EUR
 
 Dates
 
-- 13–22 Nov 2026
 - 8–17 Jan 2027
 - 5–14 Feb 2027
 

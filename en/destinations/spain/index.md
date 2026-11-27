@@ -8,7 +8,7 @@ URL: https://besttraveler.ge/en/destinations/spain/
 
 Group tours to Spain: Barcelona, Andalusia, the Madrid region, and trips that add Portugal or Andorra.
 
-- 6 tours
+- 7 tours
 - from 4500 ₾
 - 8–10 days
 - Next: 27 Jan – 3 Feb 2027
@@ -46,6 +46,18 @@ By plane
 8 days / 7 nights2–9 Mar 2027
 
 8 days by car: Segovia, Salamanca, Porto, Coimbra, Sintra, Lisbon and Toledo.
+
+per person4,500 GEL
+
+View tour 
+
+By plane
+
+### [Andalusia and Toledo: Madrid, Seville, Ronda, Córdoba — 6–13 March](https://besttraveler.ge/en/tours/andalusia-tour-madrid-seville-toledo/)
+
+8 days / 7 nights6–13 Mar 2027
+
+From Madrid to Andalusia by car: Cáceres, Seville, white villages, Ronda, Córdoba, the La Mancha windmills and Toledo.
 
 per person4,500 GEL
 

@@ -177,12 +177,12 @@ URL: https://besttraveler.ge/ka/turebi/saberdzneti-saloniki-meteora-ateni-turi/
 
 ავიატური
 
-### [ნილოსის კრუიზი: ლუქსორი, ასუანი, აბუ-სიმბელი, ჰურგადა და ელ-გუნა](https://besttraveler.ge/ka/turebi/nilosis-kruizi-luksori-asuani-hurgada/)
+### [ნილოსის კრუიზი: კაირო, ლუქსორი, ასუანი, აბუ-სიმბელი, ალექსანდრია](https://besttraveler.ge/ka/turebi/nilosis-kruizi-kairo-luksori-aleksandria/)
 
-8 დღე8–15 ნოემბერი 2026
+9 დღე22–30 ნოემბერი 2026
 
-8 დღე ეგვიპტეში: კრუიზი ნილოსზე ლუქსორიდან ასუანამდე, ჰურგადა და ელ-გუნა.
+9 დღე ეგვიპტეში: კრუიზი ნილოსზე, აბუ-სიმბელი, გიზას პირამიდები და ალექსანდრია.
 
-ერთ ადამიანზე4 500 ლარი
+ერთ ადამიანზე6 550 ლარი
 
 ტურის ნახვა

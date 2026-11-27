@@ -177,12 +177,12 @@ URL: https://besttraveler.ge/ru/tury/gretsiya-saloniki-meteory-afiny-tur/
 
 Авиатур
 
-### [Круиз по Нилу: Луксор, Асуан, Абу-Симбел, Хургада и Эль-Гуна](https://besttraveler.ge/ru/tury/kruiz-po-nilu-luksor-asuan-khurgada/)
+### [Круиз по Нилу: Каир, Луксор, Асуан, Абу-Симбел и Александрия](https://besttraveler.ge/ru/tury/kruiz-po-nilu-kair-luksor-aleksandriya/)
 
-8 дней8–15 ноября 2026
+9 дней22–30 ноября 2026
 
-8 дней в Египте: круиз по Нилу от Луксора до Асуана, Хургада и Эль-Гуна.
+9 дней в Египте: круиз по Нилу, Абу-Симбел, пирамиды Гизы и Александрия.
 
-за человека4 500 лари
+за человека6 550 лари
 
 Смотреть тур

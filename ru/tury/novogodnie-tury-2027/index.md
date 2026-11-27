@@ -12,42 +12,6 @@ URL: https://besttraveler.ge/ru/tury/novogodnie-tury-2027/
 
 Авиатур
 
-### [Хургада, Луксор, Порт-Саид и Суэцкий канал — 7 дней](https://besttraveler.ge/ru/tury/egipet-khurgada-luksor-suetskiy-kanal/)
-
-7 дней / 6 ночей9–15 ноября 2026
-
-7 дней в Хургаде: Суэцкий канал и Порт-Саид, остров Хула-Хула, Луксор и монастыри.
-
-за человека6 100 лари
-
-Смотреть тур 
-
-Авиатур
-
-### [Групповой тур в Марокко с остановкой в Риме](https://besttraveler.ge/ru/tury/marokko-gruppovoy-tur-cherez-rim/)
-
-10 дней / 9 ночей13–22 ноября 2026
-
-10 дней: Рим, Марракеш, Аит-Бен-Хадду, Рабат, Шефшауэн, Фес и Касабланка. Виза в Марокко включена.
-
-за человека2 200 евро
-
-Смотреть тур 
-
-Авиатур
-
-### [Франция: Эльзас и Париж — групповой тур из Кутаиси](https://besttraveler.ge/ru/tury/frantsiya-elzas-parizh-tur/)
-
-8 дней / 7 ночей19–26 ноября 2026
-
-8 дней: Реймс, Мец, Страсбург, деревни Эльзаса, Кольмар и Париж.
-
-за человека4 200 лари
-
-Смотреть тур 
-
-Авиатур
-
 ### [Круиз по Нилу: Каир, Луксор, Асуан, Абу-Симбел и Александрия](https://besttraveler.ge/ru/tury/kruiz-po-nilu-kair-luksor-aleksandriya/)
 
 9 дней22–30 ноября 2026
@@ -67,6 +31,18 @@ URL: https://besttraveler.ge/ru/tury/novogodnie-tury-2027/
 5 дней в Египте: пирамиды Гизы, Саккара и Александрия. Трёхразовое питание, 2500 лари.
 
 за человека2 500 лари
+
+Смотреть тур 
+
+Авиатур
+
+### [Франция: Эльзас и Париж — групповой тур из Кутаиси](https://besttraveler.ge/ru/tury/frantsiya-elzas-parizh-tur/)
+
+8 дней / 7 ночей1–8 декабря 2026
+
+8 дней: Реймс, Мец, Страсбург, деревни Эльзаса, Кольмар и Париж.
+
+за человека4 200 лари
 
 Смотреть тур 
 
@@ -91,6 +67,18 @@ URL: https://besttraveler.ge/ru/tury/novogodnie-tury-2027/
 Один день в Гудаури: свободное время на горнолыжном курорте, канатные дороги и снежные виды.
 
 за человека60 лари
+
+Смотреть тур 
+
+Авиатур
+
+### [Хургада, Луксор, Порт-Саид и Суэцкий канал — 7 дней](https://besttraveler.ge/ru/tury/egipet-khurgada-luksor-suetskiy-kanal/)
+
+7 дней / 6 ночей14–20 декабря 2026
+
+7 дней в Хургаде: Суэцкий канал и Порт-Саид, остров Хула-Хула, Луксор и монастыри.
+
+за человека6 100 лари
 
 Смотреть тур 
 
@@ -132,6 +120,18 @@ URL: https://besttraveler.ge/ru/tury/novogodnie-tury-2027/
 
 Авиатур
 
+### [Групповой тур в Марокко с остановкой в Риме](https://besttraveler.ge/ru/tury/marokko-gruppovoy-tur-cherez-rim/)
+
+10 дней / 9 ночей8–17 января 2027
+
+10 дней: Рим, Марракеш, Аит-Бен-Хадду, Рабат, Шефшауэн, Фес и Касабланка. Виза в Марокко включена.
+
+за человека2 200 евро
+
+Смотреть тур 
+
+Авиатур
+
 ### [Шри-Ланка: Сигирия, Канди, Элла, Мирисса и Коломбо](https://besttraveler.ge/ru/tury/shri-lanka-kandi-ella-mirissa-tur/)
 
 8 дней / 6 ночей9–16 января 2027
@@ -156,4 +156,4 @@ URL: https://besttraveler.ge/ru/tury/novogodnie-tury-2027/
 
 ## Туры по месяцам
 
-[В ноябре 2026 11](https://besttraveler.ge/ru/tury/noyabr-2026/)[В декабре 2026 11](https://besttraveler.ge/ru/tury/dekabr-2026/)[В январе 2027 14](https://besttraveler.ge/ru/tury/yanvar-2027/)[В феврале 2027 13](https://besttraveler.ge/ru/tury/fevral-2027/)[В марте 2027 26](https://besttraveler.ge/ru/tury/mart-2027/)[В апреле 2027 41](https://besttraveler.ge/ru/tury/aprel-2027/)[В мае 2027 60](https://besttraveler.ge/ru/tury/may-2027/)[В июне 2027 52](https://besttraveler.ge/ru/tury/iyun-2027/)[В июле 2027 36](https://besttraveler.ge/ru/tury/iyul-2027/)[В августе 2027 30](https://besttraveler.ge/ru/tury/avgust-2027/)[В сентябре 2027 35](https://besttraveler.ge/ru/tury/sentyabr-2027/)[В октябре 2027 21](https://besttraveler.ge/ru/tury/oktyabr-2027/)
+[В ноябре 2026 3](https://besttraveler.ge/ru/tury/noyabr-2026/)[В декабре 2026 11](https://besttraveler.ge/ru/tury/dekabr-2026/)[В январе 2027 14](https://besttraveler.ge/ru/tury/yanvar-2027/)[В феврале 2027 13](https://besttraveler.ge/ru/tury/fevral-2027/)[В марте 2027 27](https://besttraveler.ge/ru/tury/mart-2027/)[В апреле 2027 41](https://besttraveler.ge/ru/tury/aprel-2027/)[В мае 2027 60](https://besttraveler.ge/ru/tury/may-2027/)[В июне 2027 52](https://besttraveler.ge/ru/tury/iyun-2027/)[В июле 2027 36](https://besttraveler.ge/ru/tury/iyul-2027/)[В августе 2027 30](https://besttraveler.ge/ru/tury/avgust-2027/)[В сентябре 2027 35](https://besttraveler.ge/ru/tury/sentyabr-2027/)[В октябре 2027 21](https://besttraveler.ge/ru/tury/oktyabr-2027/)

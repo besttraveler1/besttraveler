@@ -125,7 +125,7 @@ By plane
 
 ### [Hurghada, Luxor, Port Said and the Suez Canal — 7 Days](https://besttraveler.ge/en/tours/egypt-hurghada-luxor-suez-canal-tour/)
 
-7 days / 6 nights9–15 Nov 2026
+7 days / 6 nights14–20 Dec 2026
 
 7 days in Hurghada: the Suez Canal and Port Said, Hula Hula island, Luxor and the monasteries.
 

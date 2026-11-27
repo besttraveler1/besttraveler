@@ -11,7 +11,7 @@ URL: https://besttraveler.ge/ru/napravleniya/frantsiya/
 - 14 туров
 - от 2500 ₾
 - 5–10 дней
-- Ближайший: 19–26 ноября 2026
+- Ближайший: 1–8 декабря 2026
 
 ## Туры во Францию
 
@@ -19,7 +19,7 @@ URL: https://besttraveler.ge/ru/napravleniya/frantsiya/
 
 ### [Франция: Эльзас и Париж — групповой тур из Кутаиси](https://besttraveler.ge/ru/tury/frantsiya-elzas-parizh-tur/)
 
-8 дней / 7 ночей19–26 ноября 2026
+8 дней / 7 ночей1–8 декабря 2026
 
 8 дней: Реймс, Мец, Страсбург, деревни Эльзаса, Кольмар и Париж.
 

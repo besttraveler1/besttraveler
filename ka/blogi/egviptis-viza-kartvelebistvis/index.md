@@ -121,7 +121,7 @@ URL: https://besttraveler.ge/ka/blogi/egviptis-viza-kartvelebistvis/
 
 ### [ჰურგადა, ლუქსორი, პორტ-საიდი და სუეცის არხი — 7 დღე](https://besttraveler.ge/ka/turebi/egvipte-hurgada-luksori-suetsis-arkhi/)
 
-7 დღე / 6 ღამე9–15 ნოემბერი 2026
+7 დღე / 6 ღამე14–20 დეკემბერი 2026
 
 7 დღე ჰურგადაში: სუეცის არხი და პორტ-საიდი, ჰულა-ჰულას კუნძული, ლუქსორი და მონასტრები.
 
@@ -145,7 +145,7 @@ URL: https://besttraveler.ge/ka/blogi/egviptis-viza-kartvelebistvis/
 
 ### [ნილოსის კრუიზი: ლუქსორი, ასუანი, აბუ-სიმბელი, ჰურგადა და ელ-გუნა](https://besttraveler.ge/ka/turebi/nilosis-kruizi-luksori-asuani-hurgada/)
 
-8 დღე8–15 ნოემბერი 2026
+8 დღე6–13 დეკემბერი 2026
 
 8 დღე ეგვიპტეში: კრუიზი ნილოსზე ლუქსორიდან ასუანამდე, ჰურგადა და ელ-გუნა.
 

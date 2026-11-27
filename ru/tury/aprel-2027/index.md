@@ -12,66 +12,6 @@ URL: https://besttraveler.ge/ru/tury/aprel-2027/
 
 Авиатур
 
-### [Круиз по Нилу: Луксор, Асуан, Абу-Симбел, Хургада и Эль-Гуна](https://besttraveler.ge/ru/tury/kruiz-po-nilu-luksor-asuan-khurgada/)
-
-8 дней8–15 ноября 2026
-
-8 дней в Египте: круиз по Нилу от Луксора до Асуана, Хургада и Эль-Гуна.
-
-за человека4 500 лари
-
-Смотреть тур 
-
-Авиатур
-
-### [Хургада, Луксор, Порт-Саид и Суэцкий канал — 7 дней](https://besttraveler.ge/ru/tury/egipet-khurgada-luksor-suetskiy-kanal/)
-
-7 дней / 6 ночей9–15 ноября 2026
-
-7 дней в Хургаде: Суэцкий канал и Порт-Саид, остров Хула-Хула, Луксор и монастыри.
-
-за человека6 100 лари
-
-Смотреть тур 
-
-Однодневный
-
-### [Тур Кахетия – Сигнахи: Ниноцминда, Манави, Бодбе](https://besttraveler.ge/ru/tury/kakhetiya-signakhi-bodbe-tur/)
-
-1 день21 ноября 2026
-
-Монастырский комплекс Ниноцминда, крепость Манави, Бодбе и Сигнахи за один день.
-
-за человека60 лари
-
-Смотреть тур 
-
-Однодневный
-
-### [Тур по Самцхе-Джавахети: Зарзма, Чуле, Ахалцихе, Сапара](https://besttraveler.ge/ru/tury/samtskhe-dzhavakheti-akhaltsikhe-sapara-tur/)
-
-1 день21 ноября 2026
-
-Зарзма, монастырь и водопад Чуле, Рабат в Ахалцихе и Сапара, с гидом.
-
-за человека65 лари
-
-Смотреть тур 
-
-Однодневный
-
-### [Тур по Шида Картли: крепость Гори, Горисджвари, Уплисцихе, Атенский Сиони](https://besttraveler.ge/ru/tury/gori-uplistsikhe-ateni-tur/)
-
-1 день21 ноября 2026
-
-Крепость Гори, Святой Георгий Горисджвари, Уплисцихе, церкви Атени и Церосхеви — по фиксированным датам.
-
-за человека60 лари
-
-Смотреть тур 
-
-Авиатур
-
 ### [Круиз по Нилу: Каир, Луксор, Асуан, Абу-Симбел и Александрия](https://besttraveler.ge/ru/tury/kruiz-po-nilu-kair-luksor-aleksandriya/)
 
 9 дней22–30 ноября 2026
@@ -79,18 +19,6 @@ URL: https://besttraveler.ge/ru/tury/aprel-2027/
 9 дней в Египте: круиз по Нилу, Абу-Симбел, пирамиды Гизы и Александрия.
 
 за человека6 550 лари
-
-Смотреть тур 
-
-Однодневный
-
-### [Однодневный тур Коджори – Манглиси](https://besttraveler.ge/ru/tury/kodzhori-manglisi-odnodnevnyy-tur/)
-
-1 день22 ноября 2026
-
-Крепость Корогли, монастырь Удзо, Манглисский Сиони, озеро Буратино и мемориал Дидгори.
-
-за человека60 лари
 
 Смотреть тур 
 
@@ -118,6 +46,18 @@ URL: https://besttraveler.ge/ru/tury/aprel-2027/
 
 Смотреть тур 
 
+Авиатур
+
+### [Круиз по Нилу: Луксор, Асуан, Абу-Симбел, Хургада и Эль-Гуна](https://besttraveler.ge/ru/tury/kruiz-po-nilu-luksor-asuan-khurgada/)
+
+8 дней6–13 декабря 2026
+
+8 дней в Египте: круиз по Нилу от Луксора до Асуана, Хургада и Эль-Гуна.
+
+за человека4 500 лари
+
+Смотреть тур 
+
 Однодневный
 
 ### [Тур по озёрам Джавахети: Паравани, Пока, Сагамо, Гореловка](https://besttraveler.ge/ru/tury/ozera-dzhavakheti-paravani-tur/)
@@ -127,6 +67,18 @@ URL: https://besttraveler.ge/ru/tury/aprel-2027/
 Озёра Паравани и Сагамо, монастыри Пока, Гореловка и заказник Мадатапа.
 
 за человека65 лари
+
+Смотреть тур 
+
+Авиатур
+
+### [Хургада, Луксор, Порт-Саид и Суэцкий канал — 7 дней](https://besttraveler.ge/ru/tury/egipet-khurgada-luksor-suetskiy-kanal/)
+
+7 дней / 6 ночей14–20 декабря 2026
+
+7 дней в Хургаде: Суэцкий канал и Порт-Саид, остров Хула-Хула, Луксор и монастыри.
+
+за человека6 100 лари
 
 Смотреть тур 
 
@@ -288,6 +240,18 @@ URL: https://besttraveler.ge/ru/tury/aprel-2027/
 
 Однодневный
 
+### [Однодневный тур Коджори – Манглиси](https://besttraveler.ge/ru/tury/kodzhori-manglisi-odnodnevnyy-tur/)
+
+1 день28 марта 2027
+
+Крепость Корогли, монастырь Удзо, Манглисский Сиони, озеро Буратино и мемориал Дидгори.
+
+за человека60 лари
+
+Смотреть тур 
+
+Однодневный
+
 ### [Однодневный тур в Тианети: Мамкода, Цхваричамия, Эрцо, озеро Сиони](https://besttraveler.ge/ru/tury/tianeti-odnodnevnyy-tur/)
 
 1 день28 марта 2027
@@ -360,6 +324,18 @@ URL: https://besttraveler.ge/ru/tury/aprel-2027/
 
 Однодневный
 
+### [Тур Кахетия – Сигнахи: Ниноцминда, Манави, Бодбе](https://besttraveler.ge/ru/tury/kakhetiya-signakhi-bodbe-tur/)
+
+1 день11 апреля 2027
+
+Монастырский комплекс Ниноцминда, крепость Манави, Бодбе и Сигнахи за один день.
+
+за человека60 лари
+
+Смотреть тур 
+
+Однодневный
+
 ### [Однодневный тур по Квемо Картли: Церакви, крепость Гаги, озёра Тамариси](https://besttraveler.ge/ru/tury/kvemo-kartli-odnodnevnyy-tur/)
 
 1 день11 апреля 2027
@@ -367,6 +343,30 @@ URL: https://besttraveler.ge/ru/tury/aprel-2027/
 Церакви, крепость Гаги, озёра Тамариси и монастырь Шавнабада за один день.
 
 за человека65 лари
+
+Смотреть тур 
+
+Однодневный
+
+### [Тур по Самцхе-Джавахети: Зарзма, Чуле, Ахалцихе, Сапара](https://besttraveler.ge/ru/tury/samtskhe-dzhavakheti-akhaltsikhe-sapara-tur/)
+
+1 день11 апреля 2027
+
+Зарзма, монастырь и водопад Чуле, Рабат в Ахалцихе и Сапара, с гидом.
+
+за человека65 лари
+
+Смотреть тур 
+
+Однодневный
+
+### [Тур по Шида Картли: крепость Гори, Горисджвари, Уплисцихе, Атенский Сиони](https://besttraveler.ge/ru/tury/gori-uplistsikhe-ateni-tur/)
+
+1 день11 апреля 2027
+
+Крепость Гори, Святой Георгий Горисджвари, Уплисцихе, церкви Атени и Церосхеви — по фиксированным датам.
+
+за человека60 лари
 
 Смотреть тур 
 
@@ -504,4 +504,4 @@ URL: https://besttraveler.ge/ru/tury/aprel-2027/
 
 ## Туры по месяцам
 
-[В ноябре 2026 11](https://besttraveler.ge/ru/tury/noyabr-2026/)[В декабре 2026 11](https://besttraveler.ge/ru/tury/dekabr-2026/)[В январе 2027 14](https://besttraveler.ge/ru/tury/yanvar-2027/)[В феврале 2027 13](https://besttraveler.ge/ru/tury/fevral-2027/)[В марте 2027 26](https://besttraveler.ge/ru/tury/mart-2027/)[В мае 2027 60](https://besttraveler.ge/ru/tury/may-2027/)[В июне 2027 52](https://besttraveler.ge/ru/tury/iyun-2027/)[В июле 2027 36](https://besttraveler.ge/ru/tury/iyul-2027/)[В августе 2027 30](https://besttraveler.ge/ru/tury/avgust-2027/)[В сентябре 2027 35](https://besttraveler.ge/ru/tury/sentyabr-2027/)[В октябре 2027 21](https://besttraveler.ge/ru/tury/oktyabr-2027/)[Новогодние туры 2027 12](https://besttraveler.ge/ru/tury/novogodnie-tury-2027/)
+[В ноябре 2026 3](https://besttraveler.ge/ru/tury/noyabr-2026/)[В декабре 2026 11](https://besttraveler.ge/ru/tury/dekabr-2026/)[В январе 2027 14](https://besttraveler.ge/ru/tury/yanvar-2027/)[В феврале 2027 13](https://besttraveler.ge/ru/tury/fevral-2027/)[В марте 2027 27](https://besttraveler.ge/ru/tury/mart-2027/)[В мае 2027 60](https://besttraveler.ge/ru/tury/may-2027/)[В июне 2027 52](https://besttraveler.ge/ru/tury/iyun-2027/)[В июле 2027 36](https://besttraveler.ge/ru/tury/iyul-2027/)[В августе 2027 30](https://besttraveler.ge/ru/tury/avgust-2027/)[В сентябре 2027 35](https://besttraveler.ge/ru/tury/sentyabr-2027/)[В октябре 2027 21](https://besttraveler.ge/ru/tury/oktyabr-2027/)[Новогодние туры 2027 12](https://besttraveler.ge/ru/tury/novogodnie-tury-2027/)

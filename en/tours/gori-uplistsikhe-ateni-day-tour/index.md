@@ -19,7 +19,7 @@ Photo: [Supanut Arunoprayote](https://commons.wikimedia.org/wiki/File:Middle_age
 
 Duration1 day
 
-Next departure21 Nov 2026 +9
+Next departure11 Apr 2027 +8
 
 DepartureTbilisi, 08:00
 
@@ -66,7 +66,7 @@ The tour costs 60 GEL per person.
 
 **When does the tour leave?**
 
-Next dates: 21 Nov 2026, 11 Apr 2027, 25 Apr 2027, 15 May 2027, 23 May 2027, 12 Jun 2027. Please check free places by phone or WhatsApp.
+Next dates: 11 Apr 2027, 25 Apr 2027, 15 May 2027, 23 May 2027, 12 Jun 2027, 17 Sep 2027. Please check free places by phone or WhatsApp.
 
 **What is included in the price?**
 
@@ -82,7 +82,6 @@ Price: 60 GELper person:
 
 Dates
 
-- 21 Nov 2026
 - 11 Apr 2027
 - 25 Apr 2027
 - 15 May 2027
@@ -105,23 +104,11 @@ Dates
 
 Day tour
 
-### [Kakheti and Sighnaghi Tour: Ninotsminda, Manavi, Bodbe](https://besttraveler.ge/en/tours/sighnaghi-bodbe-kakheti-day-trip/)
+### [Javakheti Lakes Tour: Paravani, Poka, Saghamo, Gorelovka](https://besttraveler.ge/en/tours/javakheti-lakes-paravani-tour/)
 
-1 day21 Nov 2026
+1 day6 Dec 2026
 
-Ninotsminda monastery complex, Manavi Fortress, Bodbe and Sighnaghi in one day.
-
-per person60 GEL
-
-View tour 
-
-Day tour
-
-### [Samtskhe-Javakheti Tour: Zarzma, Chule, Akhaltsikhe, Sapara](https://besttraveler.ge/en/tours/samtskhe-javakheti-akhaltsikhe-sapara-tour/)
-
-1 day21 Nov 2026
-
-Zarzma, Chule monastery and waterfall, Rabati in Akhaltsikhe and Sapara, with a guide.
+Paravani and Saghamo lakes, the Poka monasteries, Gorelovka and the Madatapa reserve.
 
 per person65 GEL
 
@@ -129,11 +116,23 @@ View tour
 
 Day tour
 
-### [Kojori and Manglisi Day Tour](https://besttraveler.ge/en/tours/kojori-manglisi-day-trip/)
+### [Gudauri Day Trip: Free Time at the Ski Resort](https://besttraveler.ge/en/tours/gudauri-ski-day-trip-from-tbilisi/)
 
-1 day22 Nov 2026
+1 day12 Dec 2026
 
-Koroghli Fortress, Udzo monastery, Manglisi Sioni, Buratino Lake and the Didgori memorial.
+A day in Gudauri: free time at the ski resort for skiing, cable cars and snowy views.
+
+per person60 GEL
+
+View tour 
+
+Day tour
+
+### [Colorful Desert and David Gareja: Dodo's Rka, Mravaltskaro](https://besttraveler.ge/en/tours/david-gareja-colorful-mountains-day-trip/)
+
+1 day13 Mar 2027
+
+Dodo's Rka, David Gareja monastery, the colorful mountains and Mravaltskaro reservoir.
 
 per person60 GEL
 

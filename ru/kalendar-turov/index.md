@@ -8,17 +8,9 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 
 Все ближайшие туры по датам. Выберите день, откройте программу и забронируйте место в WhatsApp или по телефону.
 
-## Ноябрь 2026 11 выездов
+## Ноябрь 2026 3 выезда
 
-- [Круиз по Нилу: Луксор, Асуан, Абу-Симбел, Хургада и Эль-Гуна 8–15 ноября, воскресенье Авиатур 8 дней 4 500 лари](https://besttraveler.ge/ru/tury/kruiz-po-nilu-luksor-asuan-khurgada/)
-- [Хургада, Луксор, Порт-Саид и Суэцкий канал — 7 дней 9–15 ноября, понедельник Авиатур 7 дней / 6 ночей 6 100 лари](https://besttraveler.ge/ru/tury/egipet-khurgada-luksor-suetskiy-kanal/)
-- [Групповой тур в Марокко с остановкой в Риме 13–22 ноября, пятница Авиатур 10 дней / 9 ночей 2 200 евро](https://besttraveler.ge/ru/tury/marokko-gruppovoy-tur-cherez-rim/)
-- [Франция: Эльзас и Париж — групповой тур из Кутаиси 19–26 ноября, четверг Авиатур 8 дней / 7 ночей 4 200 лари](https://besttraveler.ge/ru/tury/frantsiya-elzas-parizh-tur/)
-- [Тур Кахетия – Сигнахи: Ниноцминда, Манави, Бодбе 21 ноября, суббота Однодневный 60 лари](https://besttraveler.ge/ru/tury/kakhetiya-signakhi-bodbe-tur/)
-- [Тур по Самцхе-Джавахети: Зарзма, Чуле, Ахалцихе, Сапара 21 ноября, суббота Однодневный 65 лари](https://besttraveler.ge/ru/tury/samtskhe-dzhavakheti-akhaltsikhe-sapara-tur/)
-- [Тур по Шида Картли: крепость Гори, Горисджвари, Уплисцихе, Атенский Сиони 21 ноября, суббота Однодневный 60 лари](https://besttraveler.ge/ru/tury/gori-uplistsikhe-ateni-tur/)
 - [Круиз по Нилу: Каир, Луксор, Асуан, Абу-Симбел и Александрия 22–30 ноября, воскресенье Авиатур 9 дней 6 550 лари](https://besttraveler.ge/ru/tury/kruiz-po-nilu-kair-luksor-aleksandriya/)
-- [Однодневный тур Коджори – Манглиси 22 ноября, воскресенье Однодневный 60 лари](https://besttraveler.ge/ru/tury/kodzhori-manglisi-odnodnevnyy-tur/)
 - [Тур в Египет: Каир и Александрия, 5 дней 26–30 ноября, четверг Авиатур 5 дней / 4 ночи 2 500 лари](https://besttraveler.ge/ru/tury/egipet-kair-aleksandriya-tur/)
 - [Ереван за 3 дня: Севан, Гарни, Гегард, Эчмиадзин 27–29 ноября, пятница На автобусе 3 дня / 2 ночи 450 лари](https://besttraveler.ge/ru/tury/erevan-garni-gegard-tur/)
 
@@ -77,7 +69,7 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Тур по озёрам Джавахети: Паравани, Пока, Сагамо, Гореловка 20 февраля, суббота Однодневный 65 лари](https://besttraveler.ge/ru/tury/ozera-dzhavakheti-paravani-tur/)
 - [Круиз по Нилу: Луксор, Асуан, Абу-Симбел, Хургада и Эль-Гуна 21–28 февраля, воскресенье Авиатур 8 дней 4 500 лари](https://besttraveler.ge/ru/tury/kruiz-po-nilu-luksor-asuan-khurgada/)
 
-## Март 2027 28 выездов
+## Март 2027 29 выездов
 
 - [Индия: групповой тур по Раджастхану — Дели, Джайсалмер, Удайпур 1–9 марта, понедельник Авиатур 9 дней / 8 ночей 4 800 лари](https://besttraveler.ge/ru/tury/indiya-radzhastkhan-gruppovoy-tur/)
 - [Бургундия и Франш-Конте: Клюни, Дижон и Бон 2–9 марта, вторник Авиатур 8 дней / 7 ночей 4 500 лари](https://besttraveler.ge/ru/tury/burgundiya-fransh-konte-tur/)
@@ -85,6 +77,7 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Париж, Франция — групповой тур на 5 дней 2–6 марта, вторник Авиатур 5 дней 2 500 лари](https://besttraveler.ge/ru/tury/parizh-frantsiya-gruppovoy-tur/)
 - [Стамбул — тур на 6 дней с вылетом из Тбилиси или Батуми 3–8 марта, среда Авиатур 6 дней 3 600 лари](https://besttraveler.ge/ru/tury/stambul-tur-iz-tbilisi/)
 - [Круиз по озеру Насер, Каир и Луксор — групповой тур 5–15 марта, пятница Авиатур 11 дней 6 650 лари](https://besttraveler.ge/ru/tury/egipet-kruiz-po-ozeru-naser/)
+- [Андалусия и Толедо: Мадрид, Севилья, Ронда, Кордова — 6–13 марта 6–13 марта, суббота Авиатур 8 дней / 7 ночей 4 500 лари](https://besttraveler.ge/ru/tury/tur-andalusiya-madrid-sevilya-toledo/)
 - [Карс, Ани и Ван — тур по Турции на 3 дня 6–8 марта, суббота На автобусе 3 дня / 2 ночи 450 лари](https://besttraveler.ge/ru/tury/turtsiya-kars-ani-van-tur/)
 - [Круиз по Нилу: Каир, Луксор, Асуан, Абу-Симбел и Александрия 7–15 марта, воскресенье Авиатур 9 дней 6 550 лари](https://besttraveler.ge/ru/tury/kruiz-po-nilu-kair-luksor-aleksandriya/)
 - [Бари и Апулия, Италия — групповой тур из Еревана, 2027 9–13 марта, вторник Авиатур 5 дней 2 400 лари](https://besttraveler.ge/ru/tury/bari-apuliya-lechche-ostuni-tur/)

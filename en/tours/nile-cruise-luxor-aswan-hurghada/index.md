@@ -21,7 +21,7 @@ Photo: [Warren LeMay from Cullowhee, NC, United States](https://commons.wikimedi
 
 Duration8 days
 
-Next departure8–15 Nov 2026 +6
+Next departure6–13 Dec 2026 +5
 
 DepartureTbilisi (TBS)
 
@@ -137,7 +137,7 @@ The tour costs 4,500 GEL per person. The deposit to book is 1,500 GEL. The price
 
 **When does the tour leave?**
 
-Next dates: 8–15 Nov 2026, 6–13 Dec 2026, 24–31 Jan 2027, 21–28 Feb 2027, 21–28 Mar 2027, 18–25 Apr 2027. Please check free places by phone or WhatsApp.
+Next dates: 6–13 Dec 2026, 24–31 Jan 2027, 21–28 Feb 2027, 21–28 Mar 2027, 18–25 Apr 2027, 23–30 May 2027. Please check free places by phone or WhatsApp.
 
 **What is included in the price?**
 
@@ -157,7 +157,6 @@ The price can change with air fares — please confirm it before booking.
 
 Dates
 
-- 8–15 Nov 2026
 - 6–13 Dec 2026
 - 24–31 Jan 2027
 - 21–28 Feb 2027
@@ -175,18 +174,6 @@ Dates
 ## Similar tours
 
 [See all tours](https://besttraveler.ge/en/tours/)
-
-By plane
-
-### [Hurghada, Luxor, Port Said and the Suez Canal — 7 Days](https://besttraveler.ge/en/tours/egypt-hurghada-luxor-suez-canal-tour/)
-
-7 days / 6 nights9–15 Nov 2026
-
-7 days in Hurghada: the Suez Canal and Port Said, Hula Hula island, Luxor and the monasteries.
-
-per person6,100 GEL
-
-View tour 
 
 By plane
 
@@ -209,5 +196,17 @@ By plane
 5 days in Egypt: the Giza pyramids, Saqqara and Alexandria. Three meals a day, 2500 GEL.
 
 per person2,500 GEL
+
+View tour 
+
+By plane
+
+### [Hurghada, Luxor, Port Said and the Suez Canal — 7 Days](https://besttraveler.ge/en/tours/egypt-hurghada-luxor-suez-canal-tour/)
+
+7 days / 6 nights14–20 Dec 2026
+
+7 days in Hurghada: the Suez Canal and Port Said, Hula Hula island, Luxor and the monasteries.
+
+per person6,100 GEL
 
 View tour

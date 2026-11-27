@@ -139,7 +139,7 @@ By plane
 
 ### [Morocco Group Tour with a Stop in Rome](https://besttraveler.ge/en/tours/morocco-group-tour-via-rome/)
 
-10 days / 9 nights13–22 Nov 2026
+10 days / 9 nights8–17 Jan 2027
 
 10 days: Rome, Marrakesh, Ait Ben Haddou, Rabat, Chefchaouen, Fes and Casablanca. Morocco visa included.
 

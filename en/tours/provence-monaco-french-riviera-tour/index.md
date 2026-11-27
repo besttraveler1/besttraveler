@@ -171,21 +171,9 @@ Dates
 
 By plane
 
-### [Morocco Group Tour with a Stop in Rome](https://besttraveler.ge/en/tours/morocco-group-tour-via-rome/)
-
-10 days / 9 nights13–22 Nov 2026
-
-10 days: Rome, Marrakesh, Ait Ben Haddou, Rabat, Chefchaouen, Fes and Casablanca. Morocco visa included.
-
-per person2,200 EUR
-
-View tour 
-
-By plane
-
 ### [France: Alsace and Paris — Group Tour from Kutaisi](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
 
-8 days / 7 nights19–26 Nov 2026
+8 days / 7 nights1–8 Dec 2026
 
 8 days: Reims, Metz, Strasbourg, Alsace villages, Colmar and Paris.
 
@@ -202,5 +190,17 @@ By plane
 5 days in Puglia: Bari, Monopoli, Polignano a Mare, Alberobello and Matera. Flight from Yerevan.
 
 per person2,600 GEL
+
+View tour 
+
+By plane
+
+### [New Year Tour: Alsace, Germany and Luxembourg — 15–22 December](https://besttraveler.ge/en/tours/new-year-tour-alsace-germany-luxembourg/)
+
+8 days / 7 nights15–22 Dec 2026
+
+Alsace and Germany at New Year: Strasbourg, Colmar, Alsace villages, Freiburg, Heidelberg, Rothenburg and Luxembourg.
+
+per person4,200 GEL
 
 View tour

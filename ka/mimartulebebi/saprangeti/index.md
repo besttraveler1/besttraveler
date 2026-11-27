@@ -11,7 +11,7 @@ URL: https://besttraveler.ge/ka/mimartulebebi/saprangeti/
 - 14 ტური
 - 2500 ₾-დან
 - 5–10 დღე
-- უახლოესი: 19–26 ნოემბერი 2026
+- უახლოესი: 1–8 დეკემბერი 2026
 
 ## ტურები საფრანგეთში
 
@@ -19,7 +19,7 @@ URL: https://besttraveler.ge/ka/mimartulebebi/saprangeti/
 
 ### [საფრანგეთი: ელზასი და პარიზი — ჯგუფური ტური ქუთაისიდან](https://besttraveler.ge/ka/turebi/saprangeti-elzasi-parizi-turi/)
 
-8 დღე / 7 ღამე19–26 ნოემბერი 2026
+8 დღე / 7 ღამე1–8 დეკემბერი 2026
 
 8 დღე: რეიმსი, მეცი, სტრასბურგი, ელზასის სოფლები, კოლმარი და პარიზი.
 

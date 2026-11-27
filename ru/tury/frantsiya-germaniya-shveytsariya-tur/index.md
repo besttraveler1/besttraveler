@@ -173,7 +173,7 @@ URL: https://besttraveler.ge/ru/tury/frantsiya-germaniya-shveytsariya-tur/
 
 ### [Франция: Эльзас и Париж — групповой тур из Кутаиси](https://besttraveler.ge/ru/tury/frantsiya-elzas-parizh-tur/)
 
-8 дней / 7 ночей19–26 ноября 2026
+8 дней / 7 ночей1–8 декабря 2026
 
 8 дней: Реймс, Мец, Страсбург, деревни Эльзаса, Кольмар и Париж.
 
