@@ -112,7 +112,7 @@ URL: https://besttraveler.ge/ru/blog/gruppovoy-tur-dokumenty-chto-vzyat/
 
 ### [Вильнюс, Литва — тур на 5 дней из Кутаиси](https://besttraveler.ge/ru/tury/vilnyus-litva-tur-iz-kutaisi/)
 
-5 дней / 4 ночиЛитва
+5 дней / 4 ночи7–11 июня 2027
 
 5 дней в Вильнюсе: старый город, кафедральный собор, университет и Тракайский островной замок.
 
@@ -124,7 +124,7 @@ URL: https://besttraveler.ge/ru/blog/gruppovoy-tur-dokumenty-chto-vzyat/
 
 ### [Братислава, Словакия — тур с экскурсией в Вену](https://besttraveler.ge/ru/tury/bratislava-slovakiya-vena-tur/)
 
-6 дней / 5 ночейСловакия, Австрия
+6 дней / 5 ночей1–6 июня 2027
 
 6 дней в Братиславе: старый город, град, Голубая церковь, Бойнице и экскурсия в Вену.
 
@@ -136,7 +136,7 @@ URL: https://besttraveler.ge/ru/blog/gruppovoy-tur-dokumenty-chto-vzyat/
 
 ### [Бельгия и Нидерланды — групповой тур на 8 дней](https://besttraveler.ge/ru/tury/belgiya-niderlandy-gruppovoy-tur/)
 
-8 днейБельгия, Нидерланды
+8 дней10–17 апреля 2027
 
 Брюссель, Амстердам, голландские деревни, Кёкенхоф, Гент и Брюгге — 8 дней.
 

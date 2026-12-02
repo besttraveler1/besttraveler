@@ -112,7 +112,7 @@ URL: https://besttraveler.ge/ka/blogi/jgupuri-turi-dokumentebi-bargi/
 
 ### [ვილნიუსი, ლიტვა — 5-დღიანი ტური ქუთაისიდან](https://besttraveler.ge/ka/turebi/vilniusi-litva-turi-kutaisidan/)
 
-5 დღე / 4 ღამელიტვა
+5 დღე / 4 ღამე7–11 ივნისი 2027
 
 5 დღე ვილნიუსში: ძველი ქალაქი, საკათედრო ტაძარი, უნივერსიტეტი და ტრაკაის კუნძულის ციხე.
 
@@ -124,7 +124,7 @@ URL: https://besttraveler.ge/ka/blogi/jgupuri-turi-dokumentebi-bargi/
 
 ### [ბრატისლავა, სლოვაკეთი — ტური ვენაში ექსკურსიით](https://besttraveler.ge/ka/turebi/bratislava-slovakia-vena-turi/)
 
-6 დღე / 5 ღამესლოვაკეთი, ავსტრია
+6 დღე / 5 ღამე1–6 ივნისი 2027
 
 6 დღე ბრატისლავაში: ძველი ქალაქი, ციხე, ლურჯი ეკლესია, ბოინიცე და ექსკურსია ვენაში.
 
@@ -136,7 +136,7 @@ URL: https://besttraveler.ge/ka/blogi/jgupuri-turi-dokumentebi-bargi/
 
 ### [ბელგია და ნიდერლანდები — 8-დღიანი ჯგუფური ტური](https://besttraveler.ge/ka/turebi/belgia-niderlandebi-jgupuri-turi/)
 
-8 დღებელგია, ნიდერლანდები
+8 დღე10–17 აპრილი 2027
 
 ბრიუსელი, ამსტერდამი, ჰოლანდიური სოფლები, კეუკენჰოფი, გენტი და ბრიუგე — 8 დღე.
 

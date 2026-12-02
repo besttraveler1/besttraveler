@@ -136,18 +136,6 @@ URL: https://besttraveler.ge/ka/turebi/somkheti-tatevi-jermuki-noravanki-turi/
 
 ავტობუსით
 
-### [ერევნის ტური 3 დღე: სევანი, გარნი, გეღარდი, ეჩმიაძინი](https://besttraveler.ge/ka/turebi/erevani-garni-gheghardi-turi/)
-
-3 დღე / 2 ღამე27–29 ნოემბერი 2026
-
-სამი დღე სომხეთში: სევანი, ერევანი, ხორ ვირაპი, გარნი, გეღარდი, ზვართნოცი და ეჩმიაძინი.
-
-ერთ ადამიანზე450 ლარი
-
-ტურის ნახვა 
-
-ავტობუსით
-
 ### [ერევანი 2 დღეში: სევანი, ეჩმიაძინი, გარნი და გეღარდი](https://besttraveler.ge/ka/turebi/erevnis-ordghiani-turi-garni-geghardi/)
 
 2 დღე20–21 მარტი 2027
@@ -167,5 +155,17 @@ URL: https://besttraveler.ge/ka/turebi/somkheti-tatevi-jermuki-noravanki-turi/
 დილიჯანი, ჰაღარცინისა და გოშავანკის მონასტრები და პარზის ტბა ერთ დღეში.
 
 ერთ ადამიანზე120 ლარი
+
+ტურის ნახვა 
+
+ავტობუსით
+
+### [ერევნის ტური 3 დღე: სევანი, გარნი, გეღარდი, ეჩმიაძინი](https://besttraveler.ge/ka/turebi/erevani-garni-gheghardi-turi/)
+
+3 დღე / 2 ღამე9–11 აპრილი 2027
+
+სამი დღე სომხეთში: სევანი, ერევანი, ხორ ვირაპი, გარნი, გეღარდი, ზვართნოცი და ეჩმიაძინი.
+
+ერთ ადამიანზე450 ლარი
 
 ტურის ნახვა

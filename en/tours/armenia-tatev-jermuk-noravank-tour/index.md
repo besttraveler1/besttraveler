@@ -136,18 +136,6 @@ Dates
 
 By bus
 
-### [Yerevan in 3 Days: Sevan, Garni, Geghard, Etchmiadzin](https://besttraveler.ge/en/tours/yerevan-garni-geghard-tour/)
-
-3 days / 2 nights27–29 Nov 2026
-
-Three days in Armenia: Sevan, Yerevan, Khor Virap, Garni, Geghard, Zvartnots and Etchmiadzin.
-
-per person450 GEL
-
-View tour 
-
-By bus
-
 ### [Yerevan in 2 Days: Sevan, Etchmiadzin, Garni and Geghard](https://besttraveler.ge/en/tours/yerevan-2-day-tour-garni-geghard/)
 
 2 days20–21 Mar 2027
@@ -167,5 +155,17 @@ Day tour
 Dilijan, the Haghartsin and Goshavank monasteries and Lake Parz in one day.
 
 per person120 GEL
+
+View tour 
+
+By bus
+
+### [Yerevan in 3 Days: Sevan, Garni, Geghard, Etchmiadzin](https://besttraveler.ge/en/tours/yerevan-garni-geghard-tour/)
+
+3 days / 2 nights9–11 Apr 2027
+
+Three days in Armenia: Sevan, Yerevan, Khor Virap, Garni, Geghard, Zvartnots and Etchmiadzin.
+
+per person450 GEL
 
 View tour

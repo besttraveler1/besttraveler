@@ -1,12 +1,12 @@
 # Туры в марте 2027 — цены и даты
 
-> 27 туров с началом в марте 2027: авиатуры, автобусные и однодневные туры из Грузии. Цены, даты и подробная программа по дням.
+> 28 туров с началом в марте 2027: авиатуры, автобусные и однодневные туры из Грузии. Цены, даты и подробная программа по дням.
 
 URL: https://besttraveler.ge/ru/tury/mart-2027/
 
 # Туры в марте 2027
 
-Все наши туры, которые начинаются в марте 2027: 27 туров за границу и по Грузии, с ценами и программой.
+Все наши туры, которые начинаются в марте 2027: 28 туров за границу и по Грузии, с ценами и программой.
 
 ## Туры в марте 2027
 
@@ -14,23 +14,11 @@ URL: https://besttraveler.ge/ru/tury/mart-2027/
 
 ### [Круиз по Нилу: Каир, Луксор, Асуан, Абу-Симбел и Александрия](https://besttraveler.ge/ru/tury/kruiz-po-nilu-kair-luksor-aleksandriya/)
 
-9 дней22–30 ноября 2026
+9 дней6–14 декабря 2026
 
 9 дней в Египте: круиз по Нилу, Абу-Симбел, пирамиды Гизы и Александрия.
 
 за человека6 550 лари
-
-Смотреть тур 
-
-Авиатур
-
-### [Тур в Египет: Каир и Александрия, 5 дней](https://besttraveler.ge/ru/tury/egipet-kair-aleksandriya-tur/)
-
-5 дней / 4 ночи26–30 ноября 2026
-
-5 дней в Египте: пирамиды Гизы, Саккара и Александрия. Трёхразовое питание, 2500 лари.
-
-за человека2 500 лари
 
 Смотреть тур 
 
@@ -77,6 +65,18 @@ URL: https://besttraveler.ge/ru/tury/mart-2027/
 5 дней22–26 декабря 2026
 
 5 дней в Париже: Версаль, Лувр, Монмартр, Елисейские Поля и Нотр-Дам.
+
+за человека2 500 лари
+
+Смотреть тур 
+
+Авиатур
+
+### [Тур в Египет: Каир и Александрия, 5 дней](https://besttraveler.ge/ru/tury/egipet-kair-aleksandriya-tur/)
+
+5 дней / 4 ночи24–28 декабря 2026
+
+5 дней в Египте: пирамиды Гизы, Саккара и Александрия. Трёхразовое питание, 2500 лари.
 
 за человека2 500 лари
 
@@ -240,6 +240,18 @@ URL: https://besttraveler.ge/ru/tury/mart-2027/
 
 Авиатур
 
+### [Нидерланды и Германия: фестиваль тюльпанов — тур на 8 дней](https://besttraveler.ge/ru/tury/niderlandy-festival-tyulpanov-tur/)
+
+8 дней18–25 марта 2027
+
+Фестиваль тюльпанов, голландские замки, мельницы и Амстердам — 8 дней.
+
+за человека4 100 лари
+
+Смотреть тур 
+
+Авиатур
+
 ### [Корсика, Франция — групповой тур на 10 дней с Парижем](https://besttraveler.ge/ru/tury/korsika-gruppovoy-tur/)
 
 10 дней / 9 ночей19–28 марта 2027
@@ -336,4 +348,4 @@ URL: https://besttraveler.ge/ru/tury/mart-2027/
 
 ## Туры по месяцам
 
-[В ноябре 2026 3](https://besttraveler.ge/ru/tury/noyabr-2026/)[В декабре 2026 11](https://besttraveler.ge/ru/tury/dekabr-2026/)[В январе 2027 14](https://besttraveler.ge/ru/tury/yanvar-2027/)[В феврале 2027 13](https://besttraveler.ge/ru/tury/fevral-2027/)[В апреле 2027 41](https://besttraveler.ge/ru/tury/aprel-2027/)[В мае 2027 60](https://besttraveler.ge/ru/tury/may-2027/)[В июне 2027 52](https://besttraveler.ge/ru/tury/iyun-2027/)[В июле 2027 36](https://besttraveler.ge/ru/tury/iyul-2027/)[В августе 2027 30](https://besttraveler.ge/ru/tury/avgust-2027/)[В сентябре 2027 35](https://besttraveler.ge/ru/tury/sentyabr-2027/)[В октябре 2027 21](https://besttraveler.ge/ru/tury/oktyabr-2027/)[Новогодние туры 2027 12](https://besttraveler.ge/ru/tury/novogodnie-tury-2027/)
+[В декабре 2026 11](https://besttraveler.ge/ru/tury/dekabr-2026/)[В январе 2027 14](https://besttraveler.ge/ru/tury/yanvar-2027/)[В феврале 2027 13](https://besttraveler.ge/ru/tury/fevral-2027/)[В апреле 2027 43](https://besttraveler.ge/ru/tury/aprel-2027/)[В мае 2027 61](https://besttraveler.ge/ru/tury/may-2027/)[В июне 2027 56](https://besttraveler.ge/ru/tury/iyun-2027/)[В июле 2027 42](https://besttraveler.ge/ru/tury/iyul-2027/)[В августе 2027 31](https://besttraveler.ge/ru/tury/avgust-2027/)[В сентябре 2027 36](https://besttraveler.ge/ru/tury/sentyabr-2027/)[В октябре 2027 21](https://besttraveler.ge/ru/tury/oktyabr-2027/)[Новогодние туры 2027 12](https://besttraveler.ge/ru/tury/novogodnie-tury-2027/)

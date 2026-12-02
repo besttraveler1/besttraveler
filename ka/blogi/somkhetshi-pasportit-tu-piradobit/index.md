@@ -128,7 +128,7 @@ URL: https://besttraveler.ge/ka/blogi/somkhetshi-pasportit-tu-piradobit/
 
 ### [ერევნის ტური 3 დღე: სევანი, გარნი, გეღარდი, ეჩმიაძინი](https://besttraveler.ge/ka/turebi/erevani-garni-gheghardi-turi/)
 
-3 დღე / 2 ღამე27–29 ნოემბერი 2026
+3 დღე / 2 ღამე9–11 აპრილი 2027
 
 სამი დღე სომხეთში: სევანი, ერევანი, ხორ ვირაპი, გარნი, გეღარდი, ზვართნოცი და ეჩმიაძინი.
 

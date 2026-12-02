@@ -28,7 +28,7 @@ Photo: [Roy Tanck](https://wordpress.org/photos/photo/4766269971/), CC0
 
 Duration8 days
 
-DatesOn request
+Next departure18–25 Mar 2027 +2
 
 DepartureTbilisi (TBS)
 
@@ -114,6 +114,11 @@ Map: OpenFreeMap, © OpenMapTiles, © OpenStreetMap contributors
 - Photography
 - Travel insurance
 
+## Not included
+
+- Entry fees to sites
+- Meals other than breakfast
+
 ## Good to know
 
 - Documents: International passport valid for at least 6 months
@@ -124,11 +129,11 @@ You pay a deposit to book and the rest 15 days before the tour. [Booking and pay
 
 **How much does the “Netherlands and Germany: Tulip Festival — 8-Day Tour” tour cost?**
 
-The tour costs 4,100 GEL per person.
+The tour costs 4,100 GEL per person. The deposit to book is 1,100 GEL.
 
 **When does the tour leave?**
 
-We will tell you the dates and free places by phone or WhatsApp.
+Next dates: 18–25 Mar 2027, 20–27 Apr 2027, 4–11 May 2027. Please check free places by phone or WhatsApp.
 
 **What is included in the price?**
 
@@ -140,11 +145,15 @@ Call or message us on WhatsApp at +995 579 57 56 36. We confirm the place and pr
 
 Price: 4,100 GELper person: 
 
+Deposit to book: 1,100 GEL
+
 ## Dates
 
 Dates
 
-Dates on request
+- 18–25 Mar 2027
+- 20–27 Apr 2027
+- 4–11 May 2027
 
 - Flights Tbilisi–Istanbul–Düsseldorf–Istanbul–Tbilisi
 - Baggage 20 kg
@@ -171,6 +180,18 @@ View tour
 
 By plane
 
+### [Belgium and the Netherlands — 8-Day Group Tour](https://besttraveler.ge/en/tours/belgium-netherlands-group-tour/)
+
+8 days10–17 Apr 2027
+
+Brussels, Amsterdam, Dutch villages, Keukenhof, Ghent and Bruges — 8 days.
+
+per person4,300 GEL
+
+View tour 
+
+By plane
+
 ### [4 Countries in 10 Days: France, Luxembourg, Germany, Belgium — Flights from Tbilisi](https://besttraveler.ge/en/tours/france-luxembourg-germany-belgium-tour/)
 
 10 days / 9 nights3–12 May 2027
@@ -178,17 +199,5 @@ By plane
 4 countries in 10 days: Cologne, Normandy, Mont-Saint-Michel, La Rochelle, the Loire châteaux, Champagne and Luxembourg.
 
 per person4,600 GEL
-
-View tour 
-
-By plane
-
-### [France, Germany and Switzerland: Alsace, the Black Forest and Basel](https://besttraveler.ge/en/tours/france-germany-switzerland-tour/)
-
-8 days / 7 nights24–31 May 2027
-
-Alsace villages, Colmar, Strasbourg, the Black Forest, Freiburg and small Swiss towns in 8 days.
-
-per person4,500 GEL
 
 View tour

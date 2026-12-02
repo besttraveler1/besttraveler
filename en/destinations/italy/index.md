@@ -8,7 +8,7 @@ URL: https://besttraveler.ge/en/destinations/italy/
 
 Group tours to Italy: Rome, Venice, Tuscany, Sicily, the Amalfi Coast and southern Italy.
 
-- 15 tours
+- 17 tours
 - from 1500 ₾
 - 4–10 days
 - Next: 8–12 Dec 2026
@@ -192,6 +192,30 @@ By plane
 The Alpine Dolomites: cable cars, Lakes Carezza and Braies, Bolzano, Ortisei and Venetian villas.
 
 per person4,500 GEL
+
+View tour 
+
+By plane
+
+### [Italy and Slovenia: Udine, Trieste, Ljubljana, Bled — 13–20 July](https://besttraveler.ge/en/tours/italy-slovenia-tour-trieste-ljubljana-bled/)
+
+8 days / 7 nights13–20 Jul 2027
+
+Friuli and Slovenia by car: Udine, Miramare Castle, Trieste, Predjama, Ljubljana, Lake Bled and the Trenta valley.
+
+per person4,500 GEL
+
+View tour 
+
+By plane
+
+### [Italy: Venice, Padua, Verona and Milan — 20–25 July](https://besttraveler.ge/en/tours/italy-tour-venice-padua-verona-milan/)
+
+6 days / 5 nights20–25 Jul 2027
+
+Four cities of northern Italy by train: Venice, Padua, Verona and Milan.
+
+per person2,500 GEL
 
 View tour 
 

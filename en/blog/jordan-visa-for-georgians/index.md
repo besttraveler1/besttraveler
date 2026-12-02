@@ -113,7 +113,7 @@ By plane
 
 ### [Egypt Tour: Cairo and Alexandria, 5 Days](https://besttraveler.ge/en/tours/egypt-cairo-alexandria-tour/)
 
-5 days / 4 nights26–30 Nov 2026
+5 days / 4 nights24–28 Dec 2026
 
 5 days in Egypt: the Giza pyramids, Saqqara and Alexandria. Three meals a day, 2500 GEL.
 

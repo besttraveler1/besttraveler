@@ -1,12 +1,12 @@
 # Tours in July 2027 — prices and dates
 
-> 36 tours that start in July 2027: flight tours, bus tours and day tours from Georgia. Prices, dates and full day-by-day programmes.
+> 42 tours that start in July 2027: flight tours, bus tours and day tours from Georgia. Prices, dates and full day-by-day programmes.
 
 URL: https://besttraveler.ge/en/tours/july-2027/
 
 # Tours in July 2027
 
-All our tours that start in July 2027: 36 tours abroad and in Georgia, with prices and full programmes.
+All our tours that start in July 2027: 42 tours abroad and in Georgia, with prices and full programmes.
 
 ## Tours in July 2027
 
@@ -274,6 +274,18 @@ per person70 GEL
 
 View tour 
 
+By plane
+
+### [Vilnius, Lithuania — 5-Day Tour from Kutaisi](https://besttraveler.ge/en/tours/vilnius-lithuania-tour-from-kutaisi/)
+
+5 days / 4 nights7–11 Jun 2027
+
+5 days in Vilnius: the old town, the cathedral, the university and Trakai Island Castle.
+
+per person1,500 GEL
+
+View tour 
+
 Day tour
 
 ### [Truso Gorge Day Tour: Travertines, Bottomless Lake, Zakagori](https://besttraveler.ge/en/tours/truso-gorge-day-trip/)
@@ -408,6 +420,18 @@ View tour
 
 By plane
 
+### [Italy and Slovenia: Udine, Trieste, Ljubljana, Bled — 13–20 July](https://besttraveler.ge/en/tours/italy-slovenia-tour-trieste-ljubljana-bled/)
+
+8 days / 7 nights13–20 Jul 2027
+
+Friuli and Slovenia by car: Udine, Miramare Castle, Trieste, Predjama, Ljubljana, Lake Bled and the Trenta valley.
+
+per person4,500 GEL
+
+View tour 
+
+By plane
+
 ### [Bulgaria in 8 Days: Nessebar, Plovdiv, Rila, Sofia and Varna](https://besttraveler.ge/en/tours/bulgaria-tour-nessebar-plovdiv-rila-sofia/)
 
 8 days / 7 nights15–22 Jul 2027
@@ -415,6 +439,18 @@ By plane
 Nessebar, Sozopol, Plovdiv, Bachkovo Monastery, Rila, Sofia, Belogradchik and Veliko Tarnovo.
 
 per person3,500 GEL
+
+View tour 
+
+By plane
+
+### [Norway: Oslo, Stavanger, Bergen and Waterfalls — 16–23 July](https://besttraveler.ge/en/tours/norway-tour-oslo-bergen-fjords/)
+
+8 days / 7 nights16–23 Jul 2027
+
+Southern and western Norway: Kristiansand, Preikestolen, Bergen, waterfalls, Ålesund, Lillehammer and Oslo.
+
+per person4,600 GEL
 
 View tour 
 
@@ -430,6 +466,30 @@ per person200 GEL
 
 View tour 
 
+By plane
+
+### [Italy: Venice, Padua, Verona and Milan — 20–25 July](https://besttraveler.ge/en/tours/italy-tour-venice-padua-verona-milan/)
+
+6 days / 5 nights20–25 Jul 2027
+
+Four cities of northern Italy by train: Venice, Padua, Verona and Milan.
+
+per person2,500 GEL
+
+View tour 
+
+By plane
+
+### [Poland: Warsaw, Gdańsk, Toruń and Kraków — 20–27 July](https://besttraveler.ge/en/tours/poland-tour-warsaw-gdansk-krakow/)
+
+8 days / 7 nights20–27 Jul 2027
+
+Poland end to end: Warsaw palaces, Masuria, Malbork, Gdańsk, Toruń, Kraków and the Wieliczka Salt Mine.
+
+per person3,800 GEL
+
+View tour 
+
 By bus
 
 ### [Tusheti 3-Day Tour: Abano Pass, Dartlo, Bochorna, Omalo](https://besttraveler.ge/en/tours/tusheti-3-day-tour-omalo-dartlo/)
@@ -442,6 +502,18 @@ per person450 GEL
 
 View tour 
 
+By plane
+
+### [Oslo, Norway — 5-Day Tour, 24–28 July](https://besttraveler.ge/en/tours/oslo-norway-5-day-tour/)
+
+5 days / 4 nights24–28 Jul 2027
+
+Oslo in 5 days: the Opera House, Akershus Fortress, the Royal Palace, Vigeland Park and the Fram Museum.
+
+per person2,900 GEL
+
+View tour 
+
 ## Tours by month
 
-[November 2026 3](https://besttraveler.ge/en/tours/november-2026/)[December 2026 11](https://besttraveler.ge/en/tours/december-2026/)[January 2027 14](https://besttraveler.ge/en/tours/january-2027/)[February 2027 13](https://besttraveler.ge/en/tours/february-2027/)[March 2027 27](https://besttraveler.ge/en/tours/march-2027/)[April 2027 41](https://besttraveler.ge/en/tours/april-2027/)[May 2027 60](https://besttraveler.ge/en/tours/may-2027/)[June 2027 52](https://besttraveler.ge/en/tours/june-2027/)[August 2027 30](https://besttraveler.ge/en/tours/august-2027/)[September 2027 35](https://besttraveler.ge/en/tours/september-2027/)[October 2027 21](https://besttraveler.ge/en/tours/october-2027/)[New Year tours 2027 12](https://besttraveler.ge/en/tours/new-year-tours-2027/)
+[December 2026 11](https://besttraveler.ge/en/tours/december-2026/)[January 2027 14](https://besttraveler.ge/en/tours/january-2027/)[February 2027 13](https://besttraveler.ge/en/tours/february-2027/)[March 2027 28](https://besttraveler.ge/en/tours/march-2027/)[April 2027 43](https://besttraveler.ge/en/tours/april-2027/)[May 2027 61](https://besttraveler.ge/en/tours/may-2027/)[June 2027 56](https://besttraveler.ge/en/tours/june-2027/)[August 2027 31](https://besttraveler.ge/en/tours/august-2027/)[September 2027 36](https://besttraveler.ge/en/tours/september-2027/)[October 2027 21](https://besttraveler.ge/en/tours/october-2027/)[New Year tours 2027 12](https://besttraveler.ge/en/tours/new-year-tours-2027/)

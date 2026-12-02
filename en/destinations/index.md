@@ -8,7 +8,7 @@ URL: https://besttraveler.ge/en/destinations/
 
 Countries where besttraveler runs tours: Egypt, Italy, Spain, France, Turkey, Armenia, Greece and more, with prices and dates.
 
-[Egypt 6 tours](https://besttraveler.ge/en/destinations/egypt/)[Italy 15 tours](https://besttraveler.ge/en/destinations/italy/)[Turkey 8 tours](https://besttraveler.ge/en/destinations/turkey/)[Spain 7 tours](https://besttraveler.ge/en/destinations/spain/)[France 14 tours](https://besttraveler.ge/en/destinations/france/)[Bulgaria 2 tours](https://besttraveler.ge/en/destinations/bulgaria/)[Greece 3 tours](https://besttraveler.ge/en/destinations/greece/)[Armenia 5 tours](https://besttraveler.ge/en/destinations/armenia/)[Netherlands 2 tours](https://besttraveler.ge/en/destinations/netherlands/)[Sri Lanka 2 tours](https://besttraveler.ge/en/destinations/sri-lanka/)[Georgia 61 tours](https://besttraveler.ge/en/destinations/georgia/)
+[Egypt 6 tours](https://besttraveler.ge/en/destinations/egypt/)[Italy 17 tours](https://besttraveler.ge/en/destinations/italy/)[Turkey 8 tours](https://besttraveler.ge/en/destinations/turkey/)[Spain 7 tours](https://besttraveler.ge/en/destinations/spain/)[France 14 tours](https://besttraveler.ge/en/destinations/france/)[Bulgaria 2 tours](https://besttraveler.ge/en/destinations/bulgaria/)[Greece 3 tours](https://besttraveler.ge/en/destinations/greece/)[Armenia 5 tours](https://besttraveler.ge/en/destinations/armenia/)[Netherlands 2 tours](https://besttraveler.ge/en/destinations/netherlands/)[Sri Lanka 2 tours](https://besttraveler.ge/en/destinations/sri-lanka/)[Georgia 61 tours](https://besttraveler.ge/en/destinations/georgia/)
 
 ## More countries in our tours
 
@@ -52,12 +52,13 @@ Countries where besttraveler runs tours: Egypt, Italy, Spain, France, Turkey, Ar
 
 ### Germany
 
-5 tours: 
+6 tours: 
 
 - [5 Countries in One Tour by Car: France, Switzerland, Germany, Austria, Liechtenstein 8 days / 7 nights · 4,500 GEL](https://besttraveler.ge/en/tours/alps-switzerland-5-countries-tour/)
 - [Netherlands and Germany: Tulip Festival — 8-Day Tour 8 days · 4,100 GEL](https://besttraveler.ge/en/tours/netherlands-tulip-festival-tour/)
 - [4 Countries in 10 Days: France, Luxembourg, Germany, Belgium — Flights from Tbilisi 10 days / 9 nights · 4,600 GEL](https://besttraveler.ge/en/tours/france-luxembourg-germany-belgium-tour/)
 - [New Year Tour: Alsace, Germany and Luxembourg — 15–22 December 8 days / 7 nights · 4,200 GEL](https://besttraveler.ge/en/tours/new-year-tour-alsace-germany-luxembourg/)
+- [Germany: Baden-Württemberg and Lake Constance — 23–30 June 8 days / 7 nights · 4,500 GEL](https://besttraveler.ge/en/tours/germany-tour-baden-wurttemberg-lake-constance/)
 - [France, Germany and Switzerland: Alsace, the Black Forest and Basel 8 days / 7 nights · 4,500 GEL](https://besttraveler.ge/en/tours/france-germany-switzerland-tour/)
 
 ### Austria
@@ -91,6 +92,49 @@ Countries where besttraveler runs tours: Egypt, Italy, Spain, France, Turkey, Ar
 
 - [4 Countries in 10 Days: France, Luxembourg, Germany, Belgium — Flights from Tbilisi 10 days / 9 nights · 4,600 GEL](https://besttraveler.ge/en/tours/france-luxembourg-germany-belgium-tour/)
 - [New Year Tour: Alsace, Germany and Luxembourg — 15–22 December 8 days / 7 nights · 4,200 GEL](https://besttraveler.ge/en/tours/new-year-tour-alsace-germany-luxembourg/)
+
+### Poland
+
+1 tours: 
+
+- [Poland: Warsaw, Gdańsk, Toruń and Kraków — 20–27 July 8 days / 7 nights · 3,800 GEL](https://besttraveler.ge/en/tours/poland-tour-warsaw-gdansk-krakow/)
+
+### Norway
+
+2 tours: 
+
+- [Norway: Oslo, Stavanger, Bergen and Waterfalls — 16–23 July 8 days / 7 nights · 4,600 GEL](https://besttraveler.ge/en/tours/norway-tour-oslo-bergen-fjords/)
+- [Oslo, Norway — 5-Day Tour, 24–28 July 5 days / 4 nights · 2,900 GEL](https://besttraveler.ge/en/tours/oslo-norway-5-day-tour/)
+
+### Croatia
+
+1 tours: 
+
+- [Croatia, Montenegro, Bosnia and Hungary — 6–12 June 7 days / 6 nights · 3,000 GEL](https://besttraveler.ge/en/tours/croatia-montenegro-bosnia-budapest-tour/)
+
+### Montenegro
+
+1 tours: 
+
+- [Croatia, Montenegro, Bosnia and Hungary — 6–12 June 7 days / 6 nights · 3,000 GEL](https://besttraveler.ge/en/tours/croatia-montenegro-bosnia-budapest-tour/)
+
+### Bosnia and Herzegovina
+
+1 tours: 
+
+- [Croatia, Montenegro, Bosnia and Hungary — 6–12 June 7 days / 6 nights · 3,000 GEL](https://besttraveler.ge/en/tours/croatia-montenegro-bosnia-budapest-tour/)
+
+### Hungary
+
+1 tours: 
+
+- [Croatia, Montenegro, Bosnia and Hungary — 6–12 June 7 days / 6 nights · 3,000 GEL](https://besttraveler.ge/en/tours/croatia-montenegro-bosnia-budapest-tour/)
+
+### Slovenia
+
+1 tours: 
+
+- [Italy and Slovenia: Udine, Trieste, Ljubljana, Bled — 13–20 July 8 days / 7 nights · 4,500 GEL](https://besttraveler.ge/en/tours/italy-slovenia-tour-trieste-ljubljana-bled/)
 
 ### Belgium
 

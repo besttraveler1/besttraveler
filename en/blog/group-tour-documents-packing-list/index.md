@@ -112,7 +112,7 @@ By plane
 
 ### [Vilnius, Lithuania — 5-Day Tour from Kutaisi](https://besttraveler.ge/en/tours/vilnius-lithuania-tour-from-kutaisi/)
 
-5 days / 4 nightsLithuania
+5 days / 4 nights7–11 Jun 2027
 
 5 days in Vilnius: the old town, the cathedral, the university and Trakai Island Castle.
 
@@ -124,7 +124,7 @@ By plane
 
 ### [Bratislava, Slovakia — Tour with a Day Trip to Vienna](https://besttraveler.ge/en/tours/bratislava-slovakia-vienna-tour/)
 
-6 days / 5 nightsSlovakia, Austria
+6 days / 5 nights1–6 Jun 2027
 
 6 days in Bratislava: old town, castle, Blue Church, Bojnice and a day trip to Vienna.
 
@@ -136,7 +136,7 @@ By plane
 
 ### [Belgium and the Netherlands — 8-Day Group Tour](https://besttraveler.ge/en/tours/belgium-netherlands-group-tour/)
 
-8 daysBelgium, Netherlands
+8 days10–17 Apr 2027
 
 Brussels, Amsterdam, Dutch villages, Keukenhof, Ghent and Bruges — 8 days.
 

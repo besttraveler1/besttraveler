@@ -1,12 +1,12 @@
 # ტურები 2027 წლის აპრილში — ფასები
 
-> 41 ტური, რომელიც 2027 წლის აპრილში იწყება: ავიატურები, ავტობუსით ტურები და ერთდღიანი ტურები. ფასი, თარიღები და პროგრამა.
+> 43 ტური, რომელიც 2027 წლის აპრილში იწყება: ავიატურები, ავტობუსით ტურები და ერთდღიანი ტურები. ფასი, თარიღები და პროგრამა.
 
 URL: https://besttraveler.ge/ka/turebi/aprili-2027/
 
 # ტურები 2027 წლის აპრილში
 
-ყველა ჩვენი ტური, რომელიც 2027 წლის აპრილში იწყება: 41 ტური საზღვარგარეთ და საქართველოში, ფასებითა და პროგრამით.
+ყველა ჩვენი ტური, რომელიც 2027 წლის აპრილში იწყება: 43 ტური საზღვარგარეთ და საქართველოში, ფასებითა და პროგრამით.
 
 ## ტურები 2027 წლის აპრილში
 
@@ -14,35 +14,11 @@ URL: https://besttraveler.ge/ka/turebi/aprili-2027/
 
 ### [ნილოსის კრუიზი: კაირო, ლუქსორი, ასუანი, აბუ-სიმბელი, ალექსანდრია](https://besttraveler.ge/ka/turebi/nilosis-kruizi-kairo-luksori-aleksandria/)
 
-9 დღე22–30 ნოემბერი 2026
+9 დღე6–14 დეკემბერი 2026
 
 9 დღე ეგვიპტეში: კრუიზი ნილოსზე, აბუ-სიმბელი, გიზას პირამიდები და ალექსანდრია.
 
 ერთ ადამიანზე6 550 ლარი
-
-ტურის ნახვა 
-
-ავიატური
-
-### [ეგვიპტის ტური: კაირო და ალექსანდრია, 5 დღე](https://besttraveler.ge/ka/turebi/egvipte-kairo-aleksandria-turi/)
-
-5 დღე / 4 ღამე26–30 ნოემბერი 2026
-
-5 დღე ეგვიპტეში: გიზას პირამიდები, საკარა და ალექსანდრია. 3-ჯერადი კვება, 2500 ლარი.
-
-ერთ ადამიანზე2 500 ლარი
-
-ტურის ნახვა 
-
-ავტობუსით
-
-### [ერევნის ტური 3 დღე: სევანი, გარნი, გეღარდი, ეჩმიაძინი](https://besttraveler.ge/ka/turebi/erevani-garni-gheghardi-turi/)
-
-3 დღე / 2 ღამე27–29 ნოემბერი 2026
-
-სამი დღე სომხეთში: სევანი, ერევანი, ხორ ვირაპი, გარნი, გეღარდი, ზვართნოცი და ეჩმიაძინი.
-
-ერთ ადამიანზე450 ლარი
 
 ტურის ნახვა 
 
@@ -101,6 +77,18 @@ URL: https://besttraveler.ge/ka/turebi/aprili-2027/
 5 დღე22–26 დეკემბერი 2026
 
 5 დღე პარიზში: ვერსალი, ლუვრი, მონმარტრი, შანზ-ელიზე და ნოტრ-დამი.
+
+ერთ ადამიანზე2 500 ლარი
+
+ტურის ნახვა 
+
+ავიატური
+
+### [ეგვიპტის ტური: კაირო და ალექსანდრია, 5 დღე](https://besttraveler.ge/ka/turebi/egvipte-kairo-aleksandria-turi/)
+
+5 დღე / 4 ღამე24–28 დეკემბერი 2026
+
+5 დღე ეგვიპტეში: გიზას პირამიდები, საკარა და ალექსანდრია. 3-ჯერადი კვება, 2500 ლარი.
 
 ერთ ადამიანზე2 500 ლარი
 
@@ -187,6 +175,18 @@ URL: https://besttraveler.ge/ka/turebi/aprili-2027/
 გარეჯის საბერეების კლდეში ნაკვეთი სამონასტრო კომპლექსი, IX–X საუკუნეები.
 
 ერთ ადამიანზე60 ლარი
+
+ტურის ნახვა 
+
+ავიატური
+
+### [ნიდერლანდები და გერმანია: ტიტების ფესტივალი — 8-დღიანი ტური](https://besttraveler.ge/ka/turebi/niderlandebi-titebis-festivali-turi/)
+
+8 დღე18–25 მარტი 2027
+
+ტიტების ფესტივალი, ჰოლანდიური ციხეები, ქარის წისქვილები და ამსტერდამი — 8 დღე.
+
+ერთ ადამიანზე4 100 ლარი
 
 ტურის ნახვა 
 
@@ -295,6 +295,30 @@ URL: https://besttraveler.ge/ka/turebi/aprili-2027/
 ქართული ტაძრები და ციხეები ისტორიულ ტაო-კლარჯეთში — ტბეთი, არტანუჯი, ოშკი, პარხალი, ბანა.
 
 ერთ ადამიანზე480 ლარი
+
+ტურის ნახვა 
+
+ავტობუსით
+
+### [ერევნის ტური 3 დღე: სევანი, გარნი, გეღარდი, ეჩმიაძინი](https://besttraveler.ge/ka/turebi/erevani-garni-gheghardi-turi/)
+
+3 დღე / 2 ღამე9–11 აპრილი 2027
+
+სამი დღე სომხეთში: სევანი, ერევანი, ხორ ვირაპი, გარნი, გეღარდი, ზვართნოცი და ეჩმიაძინი.
+
+ერთ ადამიანზე450 ლარი
+
+ტურის ნახვა 
+
+ავიატური
+
+### [ბელგია და ნიდერლანდები — 8-დღიანი ჯგუფური ტური](https://besttraveler.ge/ka/turebi/belgia-niderlandebi-jgupuri-turi/)
+
+8 დღე10–17 აპრილი 2027
+
+ბრიუსელი, ამსტერდამი, ჰოლანდიური სოფლები, კეუკენჰოფი, გენტი და ბრიუგე — 8 დღე.
+
+ერთ ადამიანზე4 300 ლარი
 
 ტურის ნახვა 
 
@@ -504,4 +528,4 @@ URL: https://besttraveler.ge/ka/turebi/aprili-2027/
 
 ## ტურები თვეების მიხედვით
 
-[ნოემბერში 2026 3](https://besttraveler.ge/ka/turebi/noemberi-2026/)[დეკემბერში 2026 11](https://besttraveler.ge/ka/turebi/dekemberi-2026/)[იანვარში 2027 14](https://besttraveler.ge/ka/turebi/ianvari-2027/)[თებერვალში 2027 13](https://besttraveler.ge/ka/turebi/tebervali-2027/)[მარტში 2027 27](https://besttraveler.ge/ka/turebi/marti-2027/)[მაისში 2027 60](https://besttraveler.ge/ka/turebi/maisi-2027/)[ივნისში 2027 52](https://besttraveler.ge/ka/turebi/ivnisi-2027/)[ივლისში 2027 36](https://besttraveler.ge/ka/turebi/ivlisi-2027/)[აგვისტოში 2027 30](https://besttraveler.ge/ka/turebi/agvisto-2027/)[სექტემბერში 2027 35](https://besttraveler.ge/ka/turebi/seqtemberi-2027/)[ოქტომბერში 2027 21](https://besttraveler.ge/ka/turebi/oqtomberi-2027/)[საახალწლო ტურები 2027 12](https://besttraveler.ge/ka/turebi/saakhaltslo-turebi-2027/)
+[დეკემბერში 2026 11](https://besttraveler.ge/ka/turebi/dekemberi-2026/)[იანვარში 2027 14](https://besttraveler.ge/ka/turebi/ianvari-2027/)[თებერვალში 2027 13](https://besttraveler.ge/ka/turebi/tebervali-2027/)[მარტში 2027 28](https://besttraveler.ge/ka/turebi/marti-2027/)[მაისში 2027 61](https://besttraveler.ge/ka/turebi/maisi-2027/)[ივნისში 2027 56](https://besttraveler.ge/ka/turebi/ivnisi-2027/)[ივლისში 2027 42](https://besttraveler.ge/ka/turebi/ivlisi-2027/)[აგვისტოში 2027 31](https://besttraveler.ge/ka/turebi/agvisto-2027/)[სექტემბერში 2027 36](https://besttraveler.ge/ka/turebi/seqtemberi-2027/)[ოქტომბერში 2027 21](https://besttraveler.ge/ka/turebi/oqtomberi-2027/)[საახალწლო ტურები 2027 12](https://besttraveler.ge/ka/turebi/saakhaltslo-turebi-2027/)

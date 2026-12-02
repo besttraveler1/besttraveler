@@ -128,7 +128,7 @@ By bus
 
 ### [Yerevan in 3 Days: Sevan, Garni, Geghard, Etchmiadzin](https://besttraveler.ge/en/tours/yerevan-garni-geghard-tour/)
 
-3 days / 2 nights27–29 Nov 2026
+3 days / 2 nights9–11 Apr 2027
 
 Three days in Armenia: Sevan, Yerevan, Khor Virap, Garni, Geghard, Zvartnots and Etchmiadzin.
 

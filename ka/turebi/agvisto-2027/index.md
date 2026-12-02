@@ -1,12 +1,12 @@
 # ტურები 2027 წლის აგვისტოში — ფასები
 
-> 30 ტური, რომელიც 2027 წლის აგვისტოში იწყება: ავიატურები, ავტობუსით ტურები და ერთდღიანი ტურები. ფასი, თარიღები და პროგრამა.
+> 31 ტური, რომელიც 2027 წლის აგვისტოში იწყება: ავიატურები, ავტობუსით ტურები და ერთდღიანი ტურები. ფასი, თარიღები და პროგრამა.
 
 URL: https://besttraveler.ge/ka/turebi/agvisto-2027/
 
 # ტურები 2027 წლის აგვისტოში
 
-ყველა ჩვენი ტური, რომელიც 2027 წლის აგვისტოში იწყება: 30 ტური საზღვარგარეთ და საქართველოში, ფასებითა და პროგრამით.
+ყველა ჩვენი ტური, რომელიც 2027 წლის აგვისტოში იწყება: 31 ტური საზღვარგარეთ და საქართველოში, ფასებითა და პროგრამით.
 
 ## ტურები 2027 წლის აგვისტოში
 
@@ -262,6 +262,18 @@ URL: https://besttraveler.ge/ka/turebi/agvisto-2027/
 
 ტურის ნახვა 
 
+ავიატური
+
+### [ვილნიუსი, ლიტვა — 5-დღიანი ტური ქუთაისიდან](https://besttraveler.ge/ka/turebi/vilniusi-litva-turi-kutaisidan/)
+
+5 დღე / 4 ღამე7–11 ივნისი 2027
+
+5 დღე ვილნიუსში: ძველი ქალაქი, საკათედრო ტაძარი, უნივერსიტეტი და ტრაკაის კუნძულის ციხე.
+
+ერთ ადამიანზე1 500 ლარი
+
+ტურის ნახვა 
+
 ერთდღიანი
 
 ### [თრუსოს ხეობის ტური: ტრავერტინები, უძირო ტბა, ზაქაგორი](https://besttraveler.ge/ka/turebi/trusos-kheoba-ertdghiani-turi/)
@@ -372,4 +384,4 @@ URL: https://besttraveler.ge/ka/turebi/agvisto-2027/
 
 ## ტურები თვეების მიხედვით
 
-[ნოემბერში 2026 3](https://besttraveler.ge/ka/turebi/noemberi-2026/)[დეკემბერში 2026 11](https://besttraveler.ge/ka/turebi/dekemberi-2026/)[იანვარში 2027 14](https://besttraveler.ge/ka/turebi/ianvari-2027/)[თებერვალში 2027 13](https://besttraveler.ge/ka/turebi/tebervali-2027/)[მარტში 2027 27](https://besttraveler.ge/ka/turebi/marti-2027/)[აპრილში 2027 41](https://besttraveler.ge/ka/turebi/aprili-2027/)[მაისში 2027 60](https://besttraveler.ge/ka/turebi/maisi-2027/)[ივნისში 2027 52](https://besttraveler.ge/ka/turebi/ivnisi-2027/)[ივლისში 2027 36](https://besttraveler.ge/ka/turebi/ivlisi-2027/)[სექტემბერში 2027 35](https://besttraveler.ge/ka/turebi/seqtemberi-2027/)[ოქტომბერში 2027 21](https://besttraveler.ge/ka/turebi/oqtomberi-2027/)[საახალწლო ტურები 2027 12](https://besttraveler.ge/ka/turebi/saakhaltslo-turebi-2027/)
+[დეკემბერში 2026 11](https://besttraveler.ge/ka/turebi/dekemberi-2026/)[იანვარში 2027 14](https://besttraveler.ge/ka/turebi/ianvari-2027/)[თებერვალში 2027 13](https://besttraveler.ge/ka/turebi/tebervali-2027/)[მარტში 2027 28](https://besttraveler.ge/ka/turebi/marti-2027/)[აპრილში 2027 43](https://besttraveler.ge/ka/turebi/aprili-2027/)[მაისში 2027 61](https://besttraveler.ge/ka/turebi/maisi-2027/)[ივნისში 2027 56](https://besttraveler.ge/ka/turebi/ivnisi-2027/)[ივლისში 2027 42](https://besttraveler.ge/ka/turebi/ivlisi-2027/)[სექტემბერში 2027 36](https://besttraveler.ge/ka/turebi/seqtemberi-2027/)[ოქტომბერში 2027 21](https://besttraveler.ge/ka/turebi/oqtomberi-2027/)[საახალწლო ტურები 2027 12](https://besttraveler.ge/ka/turebi/saakhaltslo-turebi-2027/)

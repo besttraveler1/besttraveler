@@ -128,7 +128,7 @@ URL: https://besttraveler.ge/ru/blog/armeniya-vezd-iz-gruzii-po-id-karte/
 
 ### [Ереван за 3 дня: Севан, Гарни, Гегард, Эчмиадзин](https://besttraveler.ge/ru/tury/erevan-garni-gegard-tur/)
 
-3 дня / 2 ночи27–29 ноября 2026
+3 дня / 2 ночи9–11 апреля 2027
 
 Три дня в Армении: Севан, Ереван, Хор Вирап, Гарни, Гегард, Звартноц и Эчмиадзин.
 

@@ -21,7 +21,7 @@ Photo: [Marion&Christoph Aistleitner](https://commons.wikimedia.org/w/index.php?
 
 Duration3 days / 2 nights
 
-Next departure27–29 Nov 2026 +3
+Next departure9–11 Apr 2027 +2
 
 DepartureTbilisi, 06:00
 
@@ -100,7 +100,7 @@ The tour costs 450 GEL per person. The deposit to book is 100 GEL.
 
 **When does the tour leave?**
 
-Next dates: 27–29 Nov 2026, 9–11 Apr 2027, 7–9 May 2027, 11–13 Jun 2027. Please check free places by phone or WhatsApp.
+Next dates: 9–11 Apr 2027, 7–9 May 2027, 11–13 Jun 2027. Please check free places by phone or WhatsApp.
 
 **What is included in the price?**
 
@@ -118,7 +118,6 @@ Deposit to book: 100 GEL
 
 Dates
 
-- 27–29 Nov 2026
 - 9–11 Apr 2027
 - 7–9 May 2027
 - 11–13 Jun 2027

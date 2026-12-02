@@ -1,26 +1,14 @@
 # Туры в июне 2027 — цены и даты
 
-> 52 туров с началом в июне 2027: авиатуры, автобусные и однодневные туры из Грузии. Цены, даты и подробная программа по дням.
+> 56 туров с началом в июне 2027: авиатуры, автобусные и однодневные туры из Грузии. Цены, даты и подробная программа по дням.
 
 URL: https://besttraveler.ge/ru/tury/iyun-2027/
 
 # Туры в июне 2027
 
-Все наши туры, которые начинаются в июне 2027: 52 туров за границу и по Грузии, с ценами и программой.
+Все наши туры, которые начинаются в июне 2027: 56 туров за границу и по Грузии, с ценами и программой.
 
 ## Туры в июне 2027
-
-На автобусе
-
-### [Ереван за 3 дня: Севан, Гарни, Гегард, Эчмиадзин](https://besttraveler.ge/ru/tury/erevan-garni-gegard-tur/)
-
-3 дня / 2 ночи27–29 ноября 2026
-
-Три дня в Армении: Севан, Ереван, Хор Вирап, Гарни, Гегард, Звартноц и Эчмиадзин.
-
-за человека450 лари
-
-Смотреть тур 
 
 Авиатур
 
@@ -115,6 +103,18 @@ URL: https://besttraveler.ge/ru/tury/iyun-2027/
 Грузинские монастыри и крепости исторического Тао-Кларджети: Тбети, Артануджи, Ошки, Пархали, Бана.
 
 за человека480 лари
+
+Смотреть тур 
+
+На автобусе
+
+### [Ереван за 3 дня: Севан, Гарни, Гегард, Эчмиадзин](https://besttraveler.ge/ru/tury/erevan-garni-gegard-tur/)
+
+3 дня / 2 ночи9–11 апреля 2027
+
+Три дня в Армении: Севан, Ереван, Хор Вирап, Гарни, Гегард, Звартноц и Эчмиадзин.
+
+за человека450 лари
 
 Смотреть тур 
 
@@ -468,6 +468,18 @@ URL: https://besttraveler.ge/ru/tury/iyun-2027/
 
 Авиатур
 
+### [Братислава, Словакия — тур с экскурсией в Вену](https://besttraveler.ge/ru/tury/bratislava-slovakiya-vena-tur/)
+
+6 дней / 5 ночей1–6 июня 2027
+
+6 дней в Братиславе: старый город, град, Голубая церковь, Бойнице и экскурсия в Вену.
+
+за человека1 700 лари
+
+Смотреть тур 
+
+Авиатур
+
 ### [Групповой тур по Италии: Милан, Генуя, Портофино, Пиза, Лукка](https://besttraveler.ge/ru/tury/milan-portofino-piza-lukka-genuya-tur/)
 
 10 дней / 9 ночей2–11 июня 2027
@@ -492,6 +504,18 @@ URL: https://besttraveler.ge/ru/tury/iyun-2027/
 
 Авиатур
 
+### [Хорватия, Черногория, Босния и Венгрия — 6–12 июня](https://besttraveler.ge/ru/tury/tur-khorvatiya-chernogoriya-bosniya-budapesht/)
+
+7 дней / 6 ночей6–12 июня 2027
+
+Будапешт и Дубровник, однодневные поездки в Черногорию и Боснию и Герцеговину, остров Локрум.
+
+за человека3 000 лари
+
+Смотреть тур 
+
+Авиатур
+
 ### [Тур по Северной Италии: Бергамо, озеро Изео, озеро Гарда, Верона](https://besttraveler.ge/ru/tury/severnaya-italiya-bergamo-garda-verona/)
 
 10 дней / 9 ночей7–16 июня 2027
@@ -499,6 +523,18 @@ URL: https://besttraveler.ge/ru/tury/iyun-2027/
 Из Милана в Бергамо, на озёра Изео и Гарда и в Верону: замки, виллы и города на берегу озёр.
 
 за человека4 500 лари
+
+Смотреть тур 
+
+Авиатур
+
+### [Вильнюс, Литва — тур на 5 дней из Кутаиси](https://besttraveler.ge/ru/tury/vilnyus-litva-tur-iz-kutaisi/)
+
+5 дней / 4 ночи7–11 июня 2027
+
+5 дней в Вильнюсе: старый город, кафедральный собор, университет и Тракайский островной замок.
+
+за человека1 500 лари
 
 Смотреть тур 
 
@@ -612,6 +648,18 @@ URL: https://besttraveler.ge/ru/tury/iyun-2027/
 
 Авиатур
 
+### [Германия: Баден-Вюртемберг и Боденское озеро — 23–30 июня](https://besttraveler.ge/ru/tury/tur-germaniya-baden-vyurtemberg-bodenskoe-ozero/)
+
+8 дней / 7 ночей23–30 июня 2027
+
+Юг Германии на машине: Мемминген, Боденское озеро, Линдау, замки Гогенцоллерн и Лихтенштайн, Тюбинген и Ульм.
+
+за человека4 500 лари
+
+Смотреть тур 
+
+Авиатур
+
 ### [Варна, Болгария — тур на 4 дня с вылетом из Еревана](https://besttraveler.ge/ru/tury/varna-bolgariya-tur-4-dnya/)
 
 4 дня / 3 ночи24–27 июня 2027
@@ -636,4 +684,4 @@ URL: https://besttraveler.ge/ru/tury/iyun-2027/
 
 ## Туры по месяцам
 
-[В ноябре 2026 3](https://besttraveler.ge/ru/tury/noyabr-2026/)[В декабре 2026 11](https://besttraveler.ge/ru/tury/dekabr-2026/)[В январе 2027 14](https://besttraveler.ge/ru/tury/yanvar-2027/)[В феврале 2027 13](https://besttraveler.ge/ru/tury/fevral-2027/)[В марте 2027 27](https://besttraveler.ge/ru/tury/mart-2027/)[В апреле 2027 41](https://besttraveler.ge/ru/tury/aprel-2027/)[В мае 2027 60](https://besttraveler.ge/ru/tury/may-2027/)[В июле 2027 36](https://besttraveler.ge/ru/tury/iyul-2027/)[В августе 2027 30](https://besttraveler.ge/ru/tury/avgust-2027/)[В сентябре 2027 35](https://besttraveler.ge/ru/tury/sentyabr-2027/)[В октябре 2027 21](https://besttraveler.ge/ru/tury/oktyabr-2027/)[Новогодние туры 2027 12](https://besttraveler.ge/ru/tury/novogodnie-tury-2027/)
+[В декабре 2026 11](https://besttraveler.ge/ru/tury/dekabr-2026/)[В январе 2027 14](https://besttraveler.ge/ru/tury/yanvar-2027/)[В феврале 2027 13](https://besttraveler.ge/ru/tury/fevral-2027/)[В марте 2027 28](https://besttraveler.ge/ru/tury/mart-2027/)[В апреле 2027 43](https://besttraveler.ge/ru/tury/aprel-2027/)[В мае 2027 61](https://besttraveler.ge/ru/tury/may-2027/)[В июле 2027 42](https://besttraveler.ge/ru/tury/iyul-2027/)[В августе 2027 31](https://besttraveler.ge/ru/tury/avgust-2027/)[В сентябре 2027 36](https://besttraveler.ge/ru/tury/sentyabr-2027/)[В октябре 2027 21](https://besttraveler.ge/ru/tury/oktyabr-2027/)[Новогодние туры 2027 12](https://besttraveler.ge/ru/tury/novogodnie-tury-2027/)

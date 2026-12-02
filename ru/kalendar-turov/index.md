@@ -8,12 +8,6 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 
 Все ближайшие туры по датам. Выберите день, откройте программу и забронируйте место в WhatsApp или по телефону.
 
-## Ноябрь 2026 3 выезда
-
-- [Круиз по Нилу: Каир, Луксор, Асуан, Абу-Симбел и Александрия 22–30 ноября, воскресенье Авиатур 9 дней 6 550 лари](https://besttraveler.ge/ru/tury/kruiz-po-nilu-kair-luksor-aleksandriya/)
-- [Тур в Египет: Каир и Александрия, 5 дней 26–30 ноября, четверг Авиатур 5 дней / 4 ночи 2 500 лари](https://besttraveler.ge/ru/tury/egipet-kair-aleksandriya-tur/)
-- [Ереван за 3 дня: Севан, Гарни, Гегард, Эчмиадзин 27–29 ноября, пятница На автобусе 3 дня / 2 ночи 450 лари](https://besttraveler.ge/ru/tury/erevan-garni-gegard-tur/)
-
 ## Декабрь 2026 16 выездов
 
 - [Франция: Эльзас и Париж — групповой тур из Кутаиси 1–8 декабря, вторник Авиатур 8 дней / 7 ночей 4 200 лари](https://besttraveler.ge/ru/tury/frantsiya-elzas-parizh-tur/)
@@ -69,7 +63,7 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Тур по озёрам Джавахети: Паравани, Пока, Сагамо, Гореловка 20 февраля, суббота Однодневный 65 лари](https://besttraveler.ge/ru/tury/ozera-dzhavakheti-paravani-tur/)
 - [Круиз по Нилу: Луксор, Асуан, Абу-Симбел, Хургада и Эль-Гуна 21–28 февраля, воскресенье Авиатур 8 дней 4 500 лари](https://besttraveler.ge/ru/tury/kruiz-po-nilu-luksor-asuan-khurgada/)
 
-## Март 2027 29 выездов
+## Март 2027 30 выездов
 
 - [Индия: групповой тур по Раджастхану — Дели, Джайсалмер, Удайпур 1–9 марта, понедельник Авиатур 9 дней / 8 ночей 4 800 лари](https://besttraveler.ge/ru/tury/indiya-radzhastkhan-gruppovoy-tur/)
 - [Бургундия и Франш-Конте: Клюни, Дижон и Бон 2–9 марта, вторник Авиатур 8 дней / 7 ночей 4 500 лари](https://besttraveler.ge/ru/tury/burgundiya-fransh-konte-tur/)
@@ -86,6 +80,7 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Ван и Мардин — тур по Восточной Турции на 7 дней 13–19 марта, суббота На автобусе 7 дней / 6 ночей 1 450 лари](https://besttraveler.ge/ru/tury/vostochnaya-turtsiya-van-mardin-tur/)
 - [Цветная пустыня и Давид Гареджи: Додос Рка, Мравалцкаро 13 марта, суббота Однодневный 60 лари](https://besttraveler.ge/ru/tury/tsvetnaya-pustynya-david-garedzhi/)
 - [Хургада, Луксор, Порт-Саид и Суэцкий канал — 7 дней 15–21 марта, понедельник Авиатур 7 дней / 6 ночей 6 100 лари](https://besttraveler.ge/ru/tury/egipet-khurgada-luksor-suetskiy-kanal/)
+- [Нидерланды и Германия: фестиваль тюльпанов — тур на 8 дней 18–25 марта, четверг Авиатур 8 дней 4 100 лари](https://besttraveler.ge/ru/tury/niderlandy-festival-tyulpanov-tur/)
 - [Корсика, Франция — групповой тур на 10 дней с Парижем 19–28 марта, пятница Авиатур 10 дней / 9 ночей 5 300 лари](https://besttraveler.ge/ru/tury/korsika-gruppovoy-tur/)
 - [Ереван за 2 дня: Севан, Эчмиадзин, Гарни и Гегард 20–21 марта, суббота На автобусе 2 дня 280 лари](https://besttraveler.ge/ru/tury/erevan-tur-na-2-dnya-garni-gegard/)
 - [Египет и Иордания: Шарм-эль-Шейх и Петра, 8 дней 21–28 марта, воскресенье Авиатур 8 дней 3 700 лари](https://besttraveler.ge/ru/tury/egipet-iordaniya-sharm-el-sheykh-petra/)
@@ -101,7 +96,7 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Однодневный тур в Тианети: Мамкода, Цхваричамия, Эрцо, озеро Сиони 28 марта, воскресенье Однодневный 60 лари](https://besttraveler.ge/ru/tury/tianeti-odnodnevnyy-tur/)
 - [Однодневный тур Коджори – Манглиси 28 марта, воскресенье Однодневный 60 лари](https://besttraveler.ge/ru/tury/kodzhori-manglisi-odnodnevnyy-tur/)
 
-## Апрель 2027 59 выездов
+## Апрель 2027 61 выезд
 
 - [Круиз по озеру Насер, Каир и Луксор — групповой тур 2–12 апреля, пятница Авиатур 11 дней 6 650 лари](https://besttraveler.ge/ru/tury/egipet-kruiz-po-ozeru-naser/)
 - [Трабзон и монастырь Сумела — тур на 3 дня 2–4 апреля, пятница На автобусе 3 дня / 2 ночи 480 лари](https://besttraveler.ge/ru/tury/trabzon-sumela-tur/)
@@ -114,6 +109,7 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Ереван за 3 дня: Севан, Гарни, Гегард, Эчмиадзин 9–11 апреля, пятница На автобусе 3 дня / 2 ночи 450 лари](https://besttraveler.ge/ru/tury/erevan-garni-gegard-tur/)
 - [Тур в Тао-Кларджети: Тбети, Артануджи, Ошки, Пархали, Бана 9–11 апреля, пятница На автобусе 3 дня 480 лари](https://besttraveler.ge/ru/tury/tao-klardzheti-tur/)
 - [Карс, Ани и Ван — тур по Турции на 3 дня 9–11 апреля, пятница На автобусе 3 дня / 2 ночи 450 лари](https://besttraveler.ge/ru/tury/turtsiya-kars-ani-van-tur/)
+- [Бельгия и Нидерланды — групповой тур на 8 дней 10–17 апреля, суббота Авиатур 8 дней 4 300 лари](https://besttraveler.ge/ru/tury/belgiya-niderlandy-gruppovoy-tur/)
 - [Однодневный тур в Дилижан, Армения: Агарцин, Гошаванк, озеро Парз 10 апреля, суббота Однодневный 120 лари](https://besttraveler.ge/ru/tury/armeniya-dilizhan-odnodnevnyy-tur/)
 - [Тур по Шида Картли: Схвило, Брети, Руиси, Самтависи, Урбниси 10 апреля, суббота Однодневный 60 лари](https://besttraveler.ge/ru/tury/samtavisi-ruisi-urbnisi-tur/)
 - [Тур в Вашловани: гора Элия, Город ласточек, Алесилеби 11 апреля, воскресенье Однодневный 70 лари](https://besttraveler.ge/ru/tury/vashlovani-tur-dedoplistskaro/)
@@ -141,6 +137,7 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Хургада, Луксор, Порт-Саид и Суэцкий канал — 7 дней 19–25 апреля, понедельник Авиатур 7 дней / 6 ночей 6 100 лари](https://besttraveler.ge/ru/tury/egipet-khurgada-luksor-suetskiy-kanal/)
 - [Ван и Мардин — тур по Восточной Турции на 7 дней 19–25 апреля, понедельник На автобусе 7 дней / 6 ночей 1 450 лари](https://besttraveler.ge/ru/tury/vostochnaya-turtsiya-van-mardin-tur/)
 - [Венеция и Падуя — групповой тур на 5 дней 20–24 апреля, вторник Авиатур 5 дней / 4 ночи 1 500 лари](https://besttraveler.ge/ru/tury/venetsiya-paduya-gruppovoy-tur/)
+- [Нидерланды и Германия: фестиваль тюльпанов — тур на 8 дней 20–27 апреля, вторник Авиатур 8 дней 4 100 лари](https://besttraveler.ge/ru/tury/niderlandy-festival-tyulpanov-tur/)
 - [Тур в Египет: Каир и Александрия, 5 дней 22–27 апреля, четверг Авиатур 5 дней / 4 ночи 2 500 лари](https://besttraveler.ge/ru/tury/egipet-kair-aleksandriya-tur/)
 - [Ризе и Узунгёль — тур по Турции на 3 дня 23–25 апреля, пятница На автобусе 3 дня / 2 ночи 470 лари](https://besttraveler.ge/ru/tury/rize-uzungol-tur-na-3-dnya/)
 - [Армения за 3 дня: Дилижан, Джермук, Татев, Нораванк, Севан 23–25 апреля, пятница На автобусе 3 дня / 2 ночи 480 лари](https://besttraveler.ge/ru/tury/armeniya-tatev-dzhermuk-noravank-tur/)
@@ -163,7 +160,7 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Тур по озёрам Джавахети: Паравани, Пока, Сагамо, Гореловка 25 апреля, воскресенье Однодневный 65 лари](https://besttraveler.ge/ru/tury/ozera-dzhavakheti-paravani-tur/)
 - [Тур в Тао-Кларджети: Тбети, Артануджи, Ошки, Пархали, Бана 30 апреля – 2 мая, пятница На автобусе 3 дня 480 лари](https://besttraveler.ge/ru/tury/tao-klardzheti-tur/)
 
-## Май 2027 94 выезда
+## Май 2027 95 выездов
 
 - [Тур в Вашловани: гора Элия, Город ласточек, Алесилеби 1 мая, суббота Однодневный 70 лари](https://besttraveler.ge/ru/tury/vashlovani-tur-dedoplistskaro/)
 - [Тур Кахетия – Сигнахи: Ниноцминда, Манави, Бодбе 1 мая, суббота Однодневный 60 лари](https://besttraveler.ge/ru/tury/kakhetiya-signakhi-bodbe-tur/)
@@ -187,6 +184,7 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Бургундия и Франш-Конте: Клюни, Дижон и Бон 3–10 мая, понедельник Авиатур 8 дней / 7 ночей 4 500 лари](https://besttraveler.ge/ru/tury/burgundiya-fransh-konte-tur/)
 - [Рим, Италия — тур на 8 дней из Кутаиси 3–10 мая, понедельник Авиатур 8 дней 2 500 лари](https://besttraveler.ge/ru/tury/rim-italiya-tur-iz-kutaisi/)
 - [Стамбул — тур на 6 дней с вылетом из Тбилиси или Батуми 3–8 мая, понедельник Авиатур 6 дней 3 600 лари](https://besttraveler.ge/ru/tury/stambul-tur-iz-tbilisi/)
+- [Нидерланды и Германия: фестиваль тюльпанов — тур на 8 дней 4–11 мая, вторник Авиатур 8 дней 4 100 лари](https://besttraveler.ge/ru/tury/niderlandy-festival-tyulpanov-tur/)
 - [Тур в Египет: Каир и Александрия, 5 дней 6–11 мая, четверг Авиатур 5 дней / 4 ночи 2 500 лари](https://besttraveler.ge/ru/tury/egipet-kair-aleksandriya-tur/)
 - [Круиз по озеру Насер, Каир и Луксор — групповой тур 7–17 мая, пятница Авиатур 11 дней 6 650 лари](https://besttraveler.ge/ru/tury/egipet-kruiz-po-ozeru-naser/)
 - [Рим, Италия — тур на 4 дня из Кутаиси 7–10 мая, пятница Авиатур 4 дня / 3 ночи 1 600 лари](https://besttraveler.ge/ru/tury/rim-tur-na-4-dnya/)
@@ -260,8 +258,9 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Тур по пещерам: Навенахеви, Тетра, Сатаплиа, Прометей 30 мая, воскресенье Однодневный 60 лари](https://besttraveler.ge/ru/tury/tur-v-peshchery-prometey-sataplia/)
 - [Однодневный тур в ущелье Дзама: Самцевриси, озеро Батети, Шуано 30 мая, воскресенье Однодневный 60 лари](https://besttraveler.ge/ru/tury/ushchele-dzama-odnodnevnyy-tur/)
 
-## Июнь 2027 71 выезд
+## Июнь 2027 75 выездов
 
+- [Братислава, Словакия — тур с экскурсией в Вену 1–6 июня, вторник Авиатур 6 дней / 5 ночей 1 700 лари](https://besttraveler.ge/ru/tury/bratislava-slovakiya-vena-tur/)
 - [Венеция и Падуя — групповой тур на 5 дней 1–5 июня, вторник Авиатур 5 дней / 4 ночи 1 500 лари](https://besttraveler.ge/ru/tury/venetsiya-paduya-gruppovoy-tur/)
 - [Групповой тур по Италии: Милан, Генуя, Портофино, Пиза, Лукка 2–11 июня, среда Авиатур 10 дней / 9 ночей 4 500 лари](https://besttraveler.ge/ru/tury/milan-portofino-piza-lukka-genuya-tur/)
 - [Стамбул — тур на 6 дней с вылетом из Тбилиси или Батуми 3–8 июня, четверг Авиатур 6 дней 3 600 лари](https://besttraveler.ge/ru/tury/stambul-tur-iz-tbilisi/)
@@ -270,7 +269,9 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Ереван за 2 дня: Севан, Эчмиадзин, Гарни и Гегард 5–6 июня, суббота На автобусе 2 дня 280 лари](https://besttraveler.ge/ru/tury/erevan-tur-na-2-dnya-garni-gegard/)
 - [Тур на озеро Табацкури: перевал Цхрацкаро, Тимотесубани 5 июня, суббота Однодневный 70 лари](https://besttraveler.ge/ru/tury/ozero-tabatskuri-tur/)
 - [Однодневный тур в Казбеги: Дариали, Гвелетские водопады, Гергети 5 июня, суббота Однодневный 60 лари](https://besttraveler.ge/ru/tury/kazbegi-gergeti-odnodnevnyy-tur/)
+- [Хорватия, Черногория, Босния и Венгрия — 6–12 июня 6–12 июня, воскресенье Авиатур 7 дней / 6 ночей 3 000 лари](https://besttraveler.ge/ru/tury/tur-khorvatiya-chernogoriya-bosniya-budapesht/)
 - [Тур на озеро Табацкури: перевал Цхрацкаро, Тимотесубани 6 июня, воскресенье Однодневный 70 лари](https://besttraveler.ge/ru/tury/ozero-tabatskuri-tur/)
+- [Вильнюс, Литва — тур на 5 дней из Кутаиси 7–11 июня, понедельник Авиатур 5 дней / 4 ночи 1 500 лари](https://besttraveler.ge/ru/tury/vilnyus-litva-tur-iz-kutaisi/)
 - [Париж, Франция — групповой тур на 5 дней 7–11 июня, понедельник Авиатур 5 дней 2 500 лари](https://besttraveler.ge/ru/tury/parizh-frantsiya-gruppovoy-tur/)
 - [Франция, Германия и Швейцария: Эльзас, Шварцвальд и Базель 7–14 июня, понедельник Авиатур 8 дней / 7 ночей 4 500 лари](https://besttraveler.ge/ru/tury/frantsiya-germaniya-shveytsariya-tur/)
 - [Франция, Италия, Монако: Прованс, Альпы и Лазурный берег 7–14 июня, понедельник Авиатур 8 дней 4 500 лари](https://besttraveler.ge/ru/tury/provans-monako-lazurnyy-bereg-tur/)
@@ -325,6 +326,7 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Нормандия, Бретань и долина Луары — тур по Франции на 8 дней 21–28 июня, понедельник Авиатур 8 дней / 7 ночей 4 100 лари](https://besttraveler.ge/ru/tury/normandiya-bretan-luara-tur/)
 - [Окситания и Новая Аквитания: Рокамадур, Бордо, Каркассон 21–28 июня, понедельник Авиатур 8 дней / 7 ночей 4 500 лари](https://besttraveler.ge/ru/tury/frantsiya-oksitaniya-akvitaniya-tur/)
 - [Франция: Эльзас и Париж — групповой тур из Кутаиси 21–28 июня, понедельник Авиатур 8 дней / 7 ночей 4 200 лари](https://besttraveler.ge/ru/tury/frantsiya-elzas-parizh-tur/)
+- [Германия: Баден-Вюртемберг и Боденское озеро — 23–30 июня 23–30 июня, среда Авиатур 8 дней / 7 ночей 4 500 лари](https://besttraveler.ge/ru/tury/tur-germaniya-baden-vyurtemberg-bodenskoe-ozero/)
 - [Варна, Болгария — тур на 4 дня с вылетом из Еревана 24–27 июня, четверг Авиатур 4 дня / 3 ночи 1 500 лари](https://besttraveler.ge/ru/tury/varna-bolgariya-tur-4-dnya/)
 - [Лагодехский заповедник: водопад Ниносхеви (Гургениани) 26 июня, суббота Однодневный 60 лари](https://besttraveler.ge/ru/tury/lagodekhi-vodopad-ninoskhevi/)
 - [Двухдневный тур в Рачу: Цхраджвари, Шаори, Никорцминда, Уцера, Геби 26–27 июня, суббота На автобусе 2 дня / 1 ночь 150 лари](https://besttraveler.ge/ru/tury/racha-shaori-nikortsminda-tur/)
@@ -334,7 +336,7 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Поход к озёрам Абуделаури: Рошка, цветные озёра, Чаухи 27 июня, воскресенье Однодневный 60 лари](https://besttraveler.ge/ru/tury/abudelaurskie-ozera-pokhod/)
 - [Тур в Трусовское ущелье: травертины, «бездонное» озеро, Закагори 27 июня, воскресенье Однодневный 60 лари](https://besttraveler.ge/ru/tury/trusovskoe-ushchele-tur/)
 
-## Июль 2027 75 выездов
+## Июль 2027 81 выезд
 
 - [Поход к озёрам Абуделаури: Рошка, цветные озёра, Чаухи 3 июля, суббота Однодневный 60 лари](https://besttraveler.ge/ru/tury/abudelaurskie-ozera-pokhod/)
 - [Тур по Кахетии: Некреси, озеро Ильи, Греми, Телави 3 июля, суббота Однодневный 60 лари](https://besttraveler.ge/ru/tury/kakhetiya-nekresi-gremi-telavi-tur/)
@@ -377,7 +379,9 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Тур по озёрам Джавахети: Паравани, Пока, Сагамо, Гореловка 11 июля, воскресенье Однодневный 65 лари](https://besttraveler.ge/ru/tury/ozera-dzhavakheti-paravani-tur/)
 - [Окситания и Новая Аквитания: Рокамадур, Бордо, Каркассон 12–19 июля, понедельник Авиатур 8 дней / 7 ночей 4 500 лари](https://besttraveler.ge/ru/tury/frantsiya-oksitaniya-akvitaniya-tur/)
 - [Париж, Франция — групповой тур на 5 дней 12–16 июля, понедельник Авиатур 5 дней 2 500 лари](https://besttraveler.ge/ru/tury/parizh-frantsiya-gruppovoy-tur/)
+- [Италия и Словения: Удине, Триест, Любляна, Блед — 13–20 июля 13–20 июля, вторник Авиатур 8 дней / 7 ночей 4 500 лари](https://besttraveler.ge/ru/tury/tur-italiya-sloveniya-triest-lyublyana-bled/)
 - [Болгария за 8 дней: Несебр, Пловдив, Рила, София и Варна 15–22 июля, четверг Авиатур 8 дней / 7 ночей 3 500 лари](https://besttraveler.ge/ru/tury/tur-po-bolgarii-nesebr-plovdiv-sofiya/)
+- [Норвегия: Осло, Ставангер, Берген и водопады — 16–23 июля 16–23 июля, пятница Авиатур 8 дней / 7 ночей 4 600 лари](https://besttraveler.ge/ru/tury/tur-norvegiya-oslo-bergen-fyordy/)
 - [Тур в Верхнюю Аджарию на 2 дня: Годердзи, озёра Шуамта, Зарзма 17–18 июля, суббота На автобусе 2 дня / 1 ночь 200 лари](https://besttraveler.ge/ru/tury/verkhnyaya-adzhariya-tur-na-2-dnya/)
 - [Тур на озеро Табацкури: перевал Цхрацкаро, Тимотесубани 17 июля, суббота Однодневный 70 лари](https://besttraveler.ge/ru/tury/ozero-tabatskuri-tur/)
 - [Тур в Трусовское ущелье: травертины, «бездонное» озеро, Закагори 18 июля, воскресенье Однодневный 60 лари](https://besttraveler.ge/ru/tury/trusovskoe-ushchele-tur/)
@@ -390,7 +394,10 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Однодневный тур в Казбеги: Дариали, Гвелетские водопады, Гергети 18 июля, воскресенье Однодневный 60 лари](https://besttraveler.ge/ru/tury/kazbegi-gergeti-odnodnevnyy-tur/)
 - [Однодневный тур в ущелье Дзама: Самцевриси, озеро Батети, Шуано 18 июля, воскресенье Однодневный 60 лари](https://besttraveler.ge/ru/tury/ushchele-dzama-odnodnevnyy-tur/)
 - [Замки долины Луары: Блуа, Амбуаз, Шинон, Валансе 19–26 июля, понедельник Авиатур 8 дней / 7 ночей 4 100 лари](https://besttraveler.ge/ru/tury/zamki-luary-tur/)
+- [Италия: Венеция, Падуя, Верона, Милан — 20–25 июля 20–25 июля, вторник Авиатур 6 дней / 5 ночей 2 500 лари](https://besttraveler.ge/ru/tury/tur-italiya-venetsiya-padua-verona-milan/)
+- [Польша: Варшава, Гданьск, Торунь и Краков — 20–27 июля 20–27 июля, вторник Авиатур 8 дней / 7 ночей 3 800 лари](https://besttraveler.ge/ru/tury/tur-polsha-varshava-gdansk-krakov/)
 - [Тур в Тушетию на 3 дня: перевал Абано, Дартло, Омало 23–25 июля, пятница На автобусе 3 дня / 2 ночи 450 лари](https://besttraveler.ge/ru/tury/tusheti-tur-na-3-dnya-omalo-dartlo/)
+- [Осло, Норвегия — тур на 5 дней, 24–28 июля 24–28 июля, суббота Авиатур 5 дней / 4 ночи 2 900 лари](https://besttraveler.ge/ru/tury/tur-v-oslo-5-dney/)
 - [Поход к озёрам Абуделаури: Рошка, цветные озёра, Чаухи 24 июля, суббота Однодневный 60 лари](https://besttraveler.ge/ru/tury/abudelaurskie-ozera-pokhod/)
 - [Тур Кахетия – Сигнахи: Ниноцминда, Манави, Бодбе 24 июля, суббота Однодневный 60 лари](https://besttraveler.ge/ru/tury/kakhetiya-signakhi-bodbe-tur/)
 - [Классическая Кахетия: Уджарма, Гомбори, Шуамта, Икалто, Алаверди 24 июля, суббота Однодневный 60 лари](https://besttraveler.ge/ru/tury/kakhetiya-alaverdi-ikalto-tur/)
@@ -408,11 +415,12 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Однодневный тур в Месхети: Вардзиа, Верхняя Вардзиа, Саро, Хертвиси 25 июля, воскресенье Однодневный 80 лари](https://besttraveler.ge/ru/tury/vardzia-khertvisi-odnodnevnyy-tur/)
 - [Тур в Панкисское ущелье: водопад Хадори, Дуиси, Квэтера 25 июля, воскресенье Однодневный 60 лари](https://besttraveler.ge/ru/tury/pankisskoe-ushchele-vodopad-khadori/)
 - [Однодневный тур в Казбеги: Дариали, Гвелетские водопады, Гергети 25 июля, воскресенье Однодневный 60 лари](https://besttraveler.ge/ru/tury/kazbegi-gergeti-odnodnevnyy-tur/)
+- [Вильнюс, Литва — тур на 5 дней из Кутаиси 26–30 июля, понедельник Авиатур 5 дней / 4 ночи 1 500 лари](https://besttraveler.ge/ru/tury/vilnyus-litva-tur-iz-kutaisi/)
 - [Лагодехский заповедник: водопад Ниносхеви (Гургениани) 31 июля, суббота Однодневный 60 лари](https://besttraveler.ge/ru/tury/lagodekhi-vodopad-ninoskhevi/)
 - [Казбеги и Джута: Чаухи, озеро Тины, Сно, травертины Бидара 31 июля, суббота Однодневный 60 лари](https://besttraveler.ge/ru/tury/dzhuta-chaukhi-odnodnevnyy-tur/)
 - [Тур в ущелье Хада: водопады Цкере и Ростиани 31 июля, суббота Однодневный 60 лари](https://besttraveler.ge/ru/tury/ushchele-khada-vodopady-tur/)
 
-## Август 2027 69 выездов
+## Август 2027 70 выездов
 
 - [Поход к озёрам Абуделаури: Рошка, цветные озёра, Чаухи 1 августа, воскресенье Однодневный 60 лари](https://besttraveler.ge/ru/tury/abudelaurskie-ozera-pokhod/)
 - [Тур в Трусовское ущелье: травертины, «бездонное» озеро, Закагори 1 августа, воскресенье Однодневный 60 лари](https://besttraveler.ge/ru/tury/trusovskoe-ushchele-tur/)
@@ -460,6 +468,7 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Однодневный тур в Казбеги: Дариали, Гвелетские водопады, Гергети 15 августа, воскресенье Однодневный 60 лари](https://besttraveler.ge/ru/tury/kazbegi-gergeti-odnodnevnyy-tur/)
 - [Однодневный тур в Хевсурети: перевал Датвиджвари, Шатили, Анатори 15 августа, воскресенье Однодневный 70 лари](https://besttraveler.ge/ru/tury/khevsuretiya-shatili-odnodnevnyy-tur/)
 - [Тур по озёрам Джавахети: Паравани, Пока, Сагамо, Гореловка 15 августа, воскресенье Однодневный 65 лари](https://besttraveler.ge/ru/tury/ozera-dzhavakheti-paravani-tur/)
+- [Вильнюс, Литва — тур на 5 дней из Кутаиси 16–20 августа, понедельник Авиатур 5 дней / 4 ночи 1 500 лари](https://besttraveler.ge/ru/tury/vilnyus-litva-tur-iz-kutaisi/)
 - [Поход к озёрам Абуделаури: Рошка, цветные озёра, Чаухи 21 августа, суббота Однодневный 60 лари](https://besttraveler.ge/ru/tury/abudelaurskie-ozera-pokhod/)
 - [Двухдневный тур в Рачу: Цхраджвари, Шаори, Никорцминда, Уцера, Геби 21–22 августа, суббота На автобусе 2 дня / 1 ночь 150 лари](https://besttraveler.ge/ru/tury/racha-shaori-nikortsminda-tur/)
 - [Тур в Трусовское ущелье: травертины, «бездонное» озеро, Закагори 22 августа, воскресенье Однодневный 60 лари](https://besttraveler.ge/ru/tury/trusovskoe-ushchele-tur/)
@@ -484,7 +493,7 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Однодневный тур в Хевсурети: перевал Датвиджвари, Шатили, Анатори 29 августа, воскресенье Однодневный 70 лари](https://besttraveler.ge/ru/tury/khevsuretiya-shatili-odnodnevnyy-tur/)
 - [Тур по озёрам Джавахети: Паравани, Пока, Сагамо, Гореловка 29 августа, воскресенье Однодневный 65 лари](https://besttraveler.ge/ru/tury/ozera-dzhavakheti-paravani-tur/)
 
-## Сентябрь 2027 45 выездов
+## Сентябрь 2027 46 выездов
 
 - [Групповой тур в Китай: Пекин, Чжанцзяцзе, Лэшань, Гонконг 1–13 сентября, среда Авиатур 13 дней 3 500 долларов](https://besttraveler.ge/ru/tury/kitay-pekin-chzhantszyatsze-gonkong-tur/)
 - [Поход к озёрам Абуделаури: Рошка, цветные озёра, Чаухи 4 сентября, суббота Однодневный 60 лари](https://besttraveler.ge/ru/tury/abudelaurskie-ozera-pokhod/)
@@ -492,6 +501,7 @@ URL: https://besttraveler.ge/ru/kalendar-turov/
 - [Тур в Трусовское ущелье: травертины, «бездонное» озеро, Закагори 5 сентября, воскресенье Однодневный 60 лари](https://besttraveler.ge/ru/tury/trusovskoe-ushchele-tur/)
 - [Турция и Греция — автобусный тур на 14 дней 5–18 сентября, воскресенье На автобусе 14 дней / 13 ночей 3 700 лари](https://besttraveler.ge/ru/tury/turtsiya-gretsiya-tur-14-dney/)
 - [5 стран в одном туре на машине: Франция, Швейцария, Германия, Австрия, Лихтенштейн 6–13 сентября, понедельник Авиатур 8 дней / 7 ночей 4 500 лари](https://besttraveler.ge/ru/tury/alpy-shveytsariya-5-stran-tur/)
+- [Вильнюс, Литва — тур на 5 дней из Кутаиси 6–10 сентября, понедельник Авиатур 5 дней / 4 ночи 1 500 лари](https://besttraveler.ge/ru/tury/vilnyus-litva-tur-iz-kutaisi/)
 - [Нормандия, Бретань и долина Луары — тур по Франции на 8 дней 6–13 сентября, понедельник Авиатур 8 дней / 7 ночей 4 100 лари](https://besttraveler.ge/ru/tury/normandiya-bretan-luara-tur/)
 - [Тоскана, Эльба и Сан-Марино — тур по Италии на 10 дней 6–15 сентября, понедельник Авиатур 10 дней / 9 ночей 4 500 лари](https://besttraveler.ge/ru/tury/toskana-elba-san-marino-tur/)
 - [Венеция и Падуя — групповой тур на 5 дней 7–11 сентября, вторник Авиатур 5 дней / 4 ночи 1 500 лари](https://besttraveler.ge/ru/tury/venetsiya-paduya-gruppovoy-tur/)

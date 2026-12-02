@@ -1,12 +1,12 @@
 # ტურები 2027 წლის ივლისში — ფასები
 
-> 36 ტური, რომელიც 2027 წლის ივლისში იწყება: ავიატურები, ავტობუსით ტურები და ერთდღიანი ტურები. ფასი, თარიღები და პროგრამა.
+> 42 ტური, რომელიც 2027 წლის ივლისში იწყება: ავიატურები, ავტობუსით ტურები და ერთდღიანი ტურები. ფასი, თარიღები და პროგრამა.
 
 URL: https://besttraveler.ge/ka/turebi/ivlisi-2027/
 
 # ტურები 2027 წლის ივლისში
 
-ყველა ჩვენი ტური, რომელიც 2027 წლის ივლისში იწყება: 36 ტური საზღვარგარეთ და საქართველოში, ფასებითა და პროგრამით.
+ყველა ჩვენი ტური, რომელიც 2027 წლის ივლისში იწყება: 42 ტური საზღვარგარეთ და საქართველოში, ფასებითა და პროგრამით.
 
 ## ტურები 2027 წლის ივლისში
 
@@ -274,6 +274,18 @@ URL: https://besttraveler.ge/ka/turebi/ivlisi-2027/
 
 ტურის ნახვა 
 
+ავიატური
+
+### [ვილნიუსი, ლიტვა — 5-დღიანი ტური ქუთაისიდან](https://besttraveler.ge/ka/turebi/vilniusi-litva-turi-kutaisidan/)
+
+5 დღე / 4 ღამე7–11 ივნისი 2027
+
+5 დღე ვილნიუსში: ძველი ქალაქი, საკათედრო ტაძარი, უნივერსიტეტი და ტრაკაის კუნძულის ციხე.
+
+ერთ ადამიანზე1 500 ლარი
+
+ტურის ნახვა 
+
 ერთდღიანი
 
 ### [თრუსოს ხეობის ტური: ტრავერტინები, უძირო ტბა, ზაქაგორი](https://besttraveler.ge/ka/turebi/trusos-kheoba-ertdghiani-turi/)
@@ -408,6 +420,18 @@ URL: https://besttraveler.ge/ka/turebi/ivlisi-2027/
 
 ავიატური
 
+### [იტალია და სლოვენია: უდინე, ტრიესტი, ლიუბლიანა, ბლედი — 13–20 ივლისი](https://besttraveler.ge/ka/turebi/italia-slovenia-udine-triesti-bledi/)
+
+8 დღე / 7 ღამე13–20 ივლისი 2027
+
+ფრიული და სლოვენია მანქანით: უდინე, მირამარეს ციხე, ტრიესტი, პრედიამა, ლიუბლიანა, ბლედის ტბა და ტრენტის ხეობა.
+
+ერთ ადამიანზე4 500 ლარი
+
+ტურის ნახვა 
+
+ავიატური
+
 ### [ბულგარეთი 8 დღე: ნესებარი, პლოვდივი, რილა, სოფია, ვარნა](https://besttraveler.ge/ka/turebi/bulgaretis-turi-nesebari-plovdivi-sofia/)
 
 8 დღე / 7 ღამე15–22 ივლისი 2027
@@ -415,6 +439,18 @@ URL: https://besttraveler.ge/ka/turebi/ivlisi-2027/
 ნესებარი, სოზოპოლი, პლოვდივი, ბაჩკოვოს მონასტერი, რილა, სოფია, ბელოგრადჩიკი და ველიკო-ტირნოვო.
 
 ერთ ადამიანზე3 500 ლარი
+
+ტურის ნახვა 
+
+ავიატური
+
+### [ნორვეგია: ოსლო, სტავანგერი, ბერგენი და ჩანჩქერები — 16–23 ივლისი](https://besttraveler.ge/ka/turebi/norvegia-oslo-bergeni-chanchkerebi/)
+
+8 დღე / 7 ღამე16–23 ივლისი 2027
+
+ნორვეგიის სამხრეთი და დასავლეთი: კრისტიანსანი, ამბიონის კლდე, ბერგენი, ჩანჩქერები, ოლესუნდი, ლილეჰამერი და ოსლო.
+
+ერთ ადამიანზე4 600 ლარი
 
 ტურის ნახვა 
 
@@ -430,6 +466,30 @@ URL: https://besttraveler.ge/ka/turebi/ivlisi-2027/
 
 ტურის ნახვა 
 
+ავიატური
+
+### [იტალია: ვენეცია, პადოვა, ვერონა, მილანი — 20–25 ივლისი](https://besttraveler.ge/ka/turebi/venetsia-padova-verona-milani/)
+
+6 დღე / 5 ღამე20–25 ივლისი 2027
+
+ოთხი ქალაქი ჩრდილოეთ იტალიაში: ვენეცია, პადოვა, ვერონა და მილანი, მატარებლით.
+
+ერთ ადამიანზე2 500 ლარი
+
+ტურის ნახვა 
+
+ავიატური
+
+### [პოლონეთი: ვარშავა, გდანსკი, ტორუნი, კრაკოვი — 20–27 ივლისი](https://besttraveler.ge/ka/turebi/poloneti-varshava-gdanski-krakovi/)
+
+8 დღე / 7 ღამე20–27 ივლისი 2027
+
+პოლონეთი ბოლომდე: ვარშავის სასახლეები, მაზურია, მალბორკი, გდანსკი, ტორუნი, კრაკოვი და ველიჩკას მარილის მაღარო.
+
+ერთ ადამიანზე3 800 ლარი
+
+ტურის ნახვა 
+
 ავტობუსით
 
 ### [თუშეთის 3-დღიანი ტური: აბანოს უღელტეხილი, დართლო, ომალო](https://besttraveler.ge/ka/turebi/tushetis-samdghiani-turi-omalo-dartlo/)
@@ -442,6 +502,18 @@ URL: https://besttraveler.ge/ka/turebi/ivlisi-2027/
 
 ტურის ნახვა 
 
+ავიატური
+
+### [ოსლო, ნორვეგია — 5-დღიანი ტური, 24–28 ივლისი](https://besttraveler.ge/ka/turebi/oslo-norvegia-5-dghiani-turi/)
+
+5 დღე / 4 ღამე24–28 ივლისი 2027
+
+ოსლო 5 დღეში: ოპერის თეატრი, აკერშუსის ციხე, სამეფო სასახლე, ვიგელანდის პარკი და ფრამის მუზეუმი.
+
+ერთ ადამიანზე2 900 ლარი
+
+ტურის ნახვა 
+
 ## ტურები თვეების მიხედვით
 
-[ნოემბერში 2026 3](https://besttraveler.ge/ka/turebi/noemberi-2026/)[დეკემბერში 2026 11](https://besttraveler.ge/ka/turebi/dekemberi-2026/)[იანვარში 2027 14](https://besttraveler.ge/ka/turebi/ianvari-2027/)[თებერვალში 2027 13](https://besttraveler.ge/ka/turebi/tebervali-2027/)[მარტში 2027 27](https://besttraveler.ge/ka/turebi/marti-2027/)[აპრილში 2027 41](https://besttraveler.ge/ka/turebi/aprili-2027/)[მაისში 2027 60](https://besttraveler.ge/ka/turebi/maisi-2027/)[ივნისში 2027 52](https://besttraveler.ge/ka/turebi/ivnisi-2027/)[აგვისტოში 2027 30](https://besttraveler.ge/ka/turebi/agvisto-2027/)[სექტემბერში 2027 35](https://besttraveler.ge/ka/turebi/seqtemberi-2027/)[ოქტომბერში 2027 21](https://besttraveler.ge/ka/turebi/oqtomberi-2027/)[საახალწლო ტურები 2027 12](https://besttraveler.ge/ka/turebi/saakhaltslo-turebi-2027/)
+[დეკემბერში 2026 11](https://besttraveler.ge/ka/turebi/dekemberi-2026/)[იანვარში 2027 14](https://besttraveler.ge/ka/turebi/ianvari-2027/)[თებერვალში 2027 13](https://besttraveler.ge/ka/turebi/tebervali-2027/)[მარტში 2027 28](https://besttraveler.ge/ka/turebi/marti-2027/)[აპრილში 2027 43](https://besttraveler.ge/ka/turebi/aprili-2027/)[მაისში 2027 61](https://besttraveler.ge/ka/turebi/maisi-2027/)[ივნისში 2027 56](https://besttraveler.ge/ka/turebi/ivnisi-2027/)[აგვისტოში 2027 31](https://besttraveler.ge/ka/turebi/agvisto-2027/)[სექტემბერში 2027 36](https://besttraveler.ge/ka/turebi/seqtemberi-2027/)[ოქტომბერში 2027 21](https://besttraveler.ge/ka/turebi/oqtomberi-2027/)[საახალწლო ტურები 2027 12](https://besttraveler.ge/ka/turebi/saakhaltslo-turebi-2027/)

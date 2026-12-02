@@ -8,12 +8,6 @@ URL: https://besttraveler.ge/en/tour-calendar/
 
 All upcoming tours by date. Pick a day, open the programme and book your seat on WhatsApp or by phone.
 
-## November 2026 3 departures
-
-- [Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria 22–30 Nov, Sunday By plane 9 days 6,550 GEL](https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/)
-- [Egypt Tour: Cairo and Alexandria, 5 Days 26–30 Nov, Thursday By plane 5 days / 4 nights 2,500 GEL](https://besttraveler.ge/en/tours/egypt-cairo-alexandria-tour/)
-- [Yerevan in 3 Days: Sevan, Garni, Geghard, Etchmiadzin 27–29 Nov, Friday By bus 3 days / 2 nights 450 GEL](https://besttraveler.ge/en/tours/yerevan-garni-geghard-tour/)
-
 ## December 2026 16 departures
 
 - [France: Alsace and Paris — Group Tour from Kutaisi 1–8 Dec, Tuesday By plane 8 days / 7 nights 4,200 GEL](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
@@ -69,7 +63,7 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Javakheti Lakes Tour: Paravani, Poka, Saghamo, Gorelovka 20 Feb, Saturday Day tour 65 GEL](https://besttraveler.ge/en/tours/javakheti-lakes-paravani-tour/)
 - [Nile Cruise: Luxor, Aswan, Abu Simbel, Hurghada and El Gouna 21–28 Feb, Sunday By plane 8 days 4,500 GEL](https://besttraveler.ge/en/tours/nile-cruise-luxor-aswan-hurghada/)
 
-## March 2027 29 departures
+## March 2027 30 departures
 
 - [India Group Tour: Rajasthan, Delhi, Jaisalmer and Udaipur 1–9 Mar, Monday By plane 9 days / 8 nights 4,800 GEL](https://besttraveler.ge/en/tours/india-rajasthan-group-tour/)
 - [Burgundy and Franche-Comté: Cluny, Dijon and Beaune 2–9 Mar, Tuesday By plane 8 days / 7 nights 4,500 GEL](https://besttraveler.ge/en/tours/burgundy-franche-comte-group-tour/)
@@ -86,6 +80,7 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Van and Mardin: 7-Day Tour of Eastern Turkey 13–19 Mar, Saturday By bus 7 days / 6 nights 1,450 GEL](https://besttraveler.ge/en/tours/eastern-turkey-van-mardin-nemrut-tour/)
 - [Colorful Desert and David Gareja: Dodo's Rka, Mravaltskaro 13 Mar, Saturday Day tour 60 GEL](https://besttraveler.ge/en/tours/david-gareja-colorful-mountains-day-trip/)
 - [Hurghada, Luxor, Port Said and the Suez Canal — 7 Days 15–21 Mar, Monday By plane 7 days / 6 nights 6,100 GEL](https://besttraveler.ge/en/tours/egypt-hurghada-luxor-suez-canal-tour/)
+- [Netherlands and Germany: Tulip Festival — 8-Day Tour 18–25 Mar, Thursday By plane 8 days 4,100 GEL](https://besttraveler.ge/en/tours/netherlands-tulip-festival-tour/)
 - [Corsica, France — 10-Day Group Tour with Paris 19–28 Mar, Friday By plane 10 days / 9 nights 5,300 GEL](https://besttraveler.ge/en/tours/corsica-group-tour-from-kutaisi/)
 - [Yerevan in 2 Days: Sevan, Etchmiadzin, Garni and Geghard 20–21 Mar, Saturday By bus 2 days 280 GEL](https://besttraveler.ge/en/tours/yerevan-2-day-tour-garni-geghard/)
 - [Egypt and Jordan: Sharm el-Sheikh and Petra, 8 Days 21–28 Mar, Sunday By plane 8 days 3,700 GEL](https://besttraveler.ge/en/tours/egypt-jordan-sharm-el-sheikh-petra-tour/)
@@ -101,7 +96,7 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Tianeti Day Tour: Mamkoda, Tskhvarichamia, Ertso, Sioni Lake 28 Mar, Sunday Day tour 60 GEL](https://besttraveler.ge/en/tours/tianeti-day-trip/)
 - [Kojori and Manglisi Day Tour 28 Mar, Sunday Day tour 60 GEL](https://besttraveler.ge/en/tours/kojori-manglisi-day-trip/)
 
-## April 2027 59 departures
+## April 2027 61 departures
 
 - [Lake Nasser Cruise, Cairo and Luxor — Group Tour 2–12 Apr, Friday By plane 11 days 6,650 GEL](https://besttraveler.ge/en/tours/egypt-lake-nasser-cruise-cairo-luxor/)
 - [Trabzon and Sumela Monastery: 3-Day Tour 2–4 Apr, Friday By bus 3 days / 2 nights 480 GEL](https://besttraveler.ge/en/tours/trabzon-sumela-monastery-tour/)
@@ -114,6 +109,7 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Yerevan in 3 Days: Sevan, Garni, Geghard, Etchmiadzin 9–11 Apr, Friday By bus 3 days / 2 nights 450 GEL](https://besttraveler.ge/en/tours/yerevan-garni-geghard-tour/)
 - [Tao-Klarjeti Tour: Tbeti, Artanuji, Oshki, Parkhali and Bana 9–11 Apr, Friday By bus 3 days 480 GEL](https://besttraveler.ge/en/tours/tao-klarjeti-tour-turkey/)
 - [Kars, Ani and Van: 3-Day Tour of Eastern Turkey 9–11 Apr, Friday By bus 3 days / 2 nights 450 GEL](https://besttraveler.ge/en/tours/turkey-kars-ani-van-tour/)
+- [Belgium and the Netherlands — 8-Day Group Tour 10–17 Apr, Saturday By plane 8 days 4,300 GEL](https://besttraveler.ge/en/tours/belgium-netherlands-group-tour/)
 - [Dilijan Day Tour, Armenia: Haghartsin, Goshavank, Lake Parz 10 Apr, Saturday Day tour 120 GEL](https://besttraveler.ge/en/tours/armenia-dilijan-day-trip/)
 - [Shida Kartli Tour: Skhvilo, Breti, Ruisi, Samtavisi, Urbnisi 10 Apr, Saturday Day tour 60 GEL](https://besttraveler.ge/en/tours/samtavisi-ruisi-urbnisi-day-tour/)
 - [Vashlovani Tour: Mount Elia, Swallows' Town, Alesilebi 11 Apr, Sunday Day tour 70 GEL](https://besttraveler.ge/en/tours/vashlovani-national-park-day-tour/)
@@ -141,6 +137,7 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Hurghada, Luxor, Port Said and the Suez Canal — 7 Days 19–25 Apr, Monday By plane 7 days / 6 nights 6,100 GEL](https://besttraveler.ge/en/tours/egypt-hurghada-luxor-suez-canal-tour/)
 - [Van and Mardin: 7-Day Tour of Eastern Turkey 19–25 Apr, Monday By bus 7 days / 6 nights 1,450 GEL](https://besttraveler.ge/en/tours/eastern-turkey-van-mardin-nemrut-tour/)
 - [Venice and Padua — 5-Day Group Tour 20–24 Apr, Tuesday By plane 5 days / 4 nights 1,500 GEL](https://besttraveler.ge/en/tours/venice-padua-group-tour/)
+- [Netherlands and Germany: Tulip Festival — 8-Day Tour 20–27 Apr, Tuesday By plane 8 days 4,100 GEL](https://besttraveler.ge/en/tours/netherlands-tulip-festival-tour/)
 - [Egypt Tour: Cairo and Alexandria, 5 Days 22–27 Apr, Thursday By plane 5 days / 4 nights 2,500 GEL](https://besttraveler.ge/en/tours/egypt-cairo-alexandria-tour/)
 - [Rize and Uzungöl — 3-Day Tour in Turkey 23–25 Apr, Friday By bus 3 days / 2 nights 470 GEL](https://besttraveler.ge/en/tours/rize-uzungol-3-day-tour/)
 - [Armenia in 3 Days: Dilijan, Jermuk, Tatev, Noravank, Sevan 23–25 Apr, Friday By bus 3 days / 2 nights 480 GEL](https://besttraveler.ge/en/tours/armenia-tatev-jermuk-noravank-tour/)
@@ -163,7 +160,7 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Javakheti Lakes Tour: Paravani, Poka, Saghamo, Gorelovka 25 Apr, Sunday Day tour 65 GEL](https://besttraveler.ge/en/tours/javakheti-lakes-paravani-tour/)
 - [Tao-Klarjeti Tour: Tbeti, Artanuji, Oshki, Parkhali and Bana 30 Apr – 2 May, Friday By bus 3 days 480 GEL](https://besttraveler.ge/en/tours/tao-klarjeti-tour-turkey/)
 
-## May 2027 94 departures
+## May 2027 95 departures
 
 - [Vashlovani Tour: Mount Elia, Swallows' Town, Alesilebi 1 May, Saturday Day tour 70 GEL](https://besttraveler.ge/en/tours/vashlovani-national-park-day-tour/)
 - [Kakheti and Sighnaghi Tour: Ninotsminda, Manavi, Bodbe 1 May, Saturday Day tour 60 GEL](https://besttraveler.ge/en/tours/sighnaghi-bodbe-kakheti-day-trip/)
@@ -187,6 +184,7 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Burgundy and Franche-Comté: Cluny, Dijon and Beaune 3–10 May, Monday By plane 8 days / 7 nights 4,500 GEL](https://besttraveler.ge/en/tours/burgundy-franche-comte-group-tour/)
 - [Rome, Italy — 8-Day Tour from Kutaisi 3–10 May, Monday By plane 8 days 2,500 GEL](https://besttraveler.ge/en/tours/rome-italy-tour-from-kutaisi/)
 - [Istanbul: 6-Day Tour with Flights from Tbilisi or Batumi 3–8 May, Monday By plane 6 days 3,600 GEL](https://besttraveler.ge/en/tours/istanbul-tour-from-tbilisi/)
+- [Netherlands and Germany: Tulip Festival — 8-Day Tour 4–11 May, Tuesday By plane 8 days 4,100 GEL](https://besttraveler.ge/en/tours/netherlands-tulip-festival-tour/)
 - [Egypt Tour: Cairo and Alexandria, 5 Days 6–11 May, Thursday By plane 5 days / 4 nights 2,500 GEL](https://besttraveler.ge/en/tours/egypt-cairo-alexandria-tour/)
 - [Lake Nasser Cruise, Cairo and Luxor — Group Tour 7–17 May, Friday By plane 11 days 6,650 GEL](https://besttraveler.ge/en/tours/egypt-lake-nasser-cruise-cairo-luxor/)
 - [Rome, Italy — 4-Day Tour from Kutaisi 7–10 May, Friday By plane 4 days / 3 nights 1,600 GEL](https://besttraveler.ge/en/tours/rome-4-day-tour/)
@@ -260,8 +258,9 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Caves Day Tour: Navenakhevi, Tetra, Sataplia, Prometheus 30 May, Sunday Day tour 60 GEL](https://besttraveler.ge/en/tours/caves-tour-prometheus-sataplia-from-tbilisi/)
 - [Dzama Gorge Day Tour: Samtsevrisi, Bateti Lake, Shuano 30 May, Sunday Day tour 60 GEL](https://besttraveler.ge/en/tours/dzama-gorge-day-trip/)
 
-## June 2027 71 departures
+## June 2027 75 departures
 
+- [Bratislava, Slovakia — Tour with a Day Trip to Vienna 1–6 Jun, Tuesday By plane 6 days / 5 nights 1,700 GEL](https://besttraveler.ge/en/tours/bratislava-slovakia-vienna-tour/)
 - [Venice and Padua — 5-Day Group Tour 1–5 Jun, Tuesday By plane 5 days / 4 nights 1,500 GEL](https://besttraveler.ge/en/tours/venice-padua-group-tour/)
 - [Italy Group Tour: Milan, Genoa, Portofino, Pisa, Lucca 2–11 Jun, Wednesday By plane 10 days / 9 nights 4,500 GEL](https://besttraveler.ge/en/tours/milan-portofino-pisa-lucca-genoa-tour/)
 - [Istanbul: 6-Day Tour with Flights from Tbilisi or Batumi 3–8 Jun, Thursday By plane 6 days 3,600 GEL](https://besttraveler.ge/en/tours/istanbul-tour-from-tbilisi/)
@@ -270,7 +269,9 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Yerevan in 2 Days: Sevan, Etchmiadzin, Garni and Geghard 5–6 Jun, Saturday By bus 2 days 280 GEL](https://besttraveler.ge/en/tours/yerevan-2-day-tour-garni-geghard/)
 - [Tabatskuri Lake Tour: Tskhratskaro Pass, Timotesubani 5 Jun, Saturday Day tour 70 GEL](https://besttraveler.ge/en/tours/tabatskuri-lake-tour/)
 - [Kazbegi Day Tour: Dariali, Gveleti Waterfalls, Gergeti Trinity 5 Jun, Saturday Day tour 60 GEL](https://besttraveler.ge/en/tours/kazbegi-gergeti-gveleti-day-trip/)
+- [Croatia, Montenegro, Bosnia and Hungary — 6–12 June 6–12 Jun, Sunday By plane 7 days / 6 nights 3,000 GEL](https://besttraveler.ge/en/tours/croatia-montenegro-bosnia-budapest-tour/)
 - [Tabatskuri Lake Tour: Tskhratskaro Pass, Timotesubani 6 Jun, Sunday Day tour 70 GEL](https://besttraveler.ge/en/tours/tabatskuri-lake-tour/)
+- [Vilnius, Lithuania — 5-Day Tour from Kutaisi 7–11 Jun, Monday By plane 5 days / 4 nights 1,500 GEL](https://besttraveler.ge/en/tours/vilnius-lithuania-tour-from-kutaisi/)
 - [Paris, France — 5-Day Group Tour 7–11 Jun, Monday By plane 5 days 2,500 GEL](https://besttraveler.ge/en/tours/paris-france-group-tour/)
 - [France, Germany and Switzerland: Alsace, the Black Forest and Basel 7–14 Jun, Monday By plane 8 days / 7 nights 4,500 GEL](https://besttraveler.ge/en/tours/france-germany-switzerland-tour/)
 - [France, Italy and Monaco: Provence, the Alps and the Côte d'Azur 7–14 Jun, Monday By plane 8 days 4,500 GEL](https://besttraveler.ge/en/tours/provence-monaco-french-riviera-tour/)
@@ -325,6 +326,7 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Normandy, Brittany and the Loire Valley — 8-Day Tour of France 21–28 Jun, Monday By plane 8 days / 7 nights 4,100 GEL](https://besttraveler.ge/en/tours/normandy-brittany-loire-tour/)
 - [Occitanie and Nouvelle-Aquitaine: Rocamadour, Bordeaux, Carcassonne 21–28 Jun, Monday By plane 8 days / 7 nights 4,500 GEL](https://besttraveler.ge/en/tours/france-occitanie-aquitaine-group-tour/)
 - [France: Alsace and Paris — Group Tour from Kutaisi 21–28 Jun, Monday By plane 8 days / 7 nights 4,200 GEL](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
+- [Germany: Baden-Württemberg and Lake Constance — 23–30 June 23–30 Jun, Wednesday By plane 8 days / 7 nights 4,500 GEL](https://besttraveler.ge/en/tours/germany-tour-baden-wurttemberg-lake-constance/)
 - [Varna, Bulgaria — 4-Day Tour with Flights from Yerevan 24–27 Jun, Thursday By plane 4 days / 3 nights 1,500 GEL](https://besttraveler.ge/en/tours/varna-bulgaria-4-day-tour/)
 - [Lagodekhi Reserve: Ninoskhevi (Gurgeniani) Waterfall Hike 26 Jun, Saturday Day tour 60 GEL](https://besttraveler.ge/en/tours/lagodekhi-ninoskhevi-waterfall-hike/)
 - [Racha 2-Day Tour: Tskhrajvari, Shaori, Nikortsminda, Utsera, Ghebi 26–27 Jun, Saturday By bus 2 days / 1 nights 150 GEL](https://besttraveler.ge/en/tours/racha-shaori-nikortsminda-tour/)
@@ -334,7 +336,7 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Abudelauri Lakes Hike: Roshka, Colorful Lakes, Chaukhi 27 Jun, Sunday Day tour 60 GEL](https://besttraveler.ge/en/tours/abudelauri-lakes-hike-from-tbilisi/)
 - [Truso Gorge Day Tour: Travertines, Bottomless Lake, Zakagori 27 Jun, Sunday Day tour 60 GEL](https://besttraveler.ge/en/tours/truso-gorge-day-trip/)
 
-## July 2027 75 departures
+## July 2027 81 departures
 
 - [Abudelauri Lakes Hike: Roshka, Colorful Lakes, Chaukhi 3 Jul, Saturday Day tour 60 GEL](https://besttraveler.ge/en/tours/abudelauri-lakes-hike-from-tbilisi/)
 - [Kakheti Day Tour: Nekresi, Ilia Lake, Gremi, Telavi 3 Jul, Saturday Day tour 60 GEL](https://besttraveler.ge/en/tours/kakheti-nekresi-gremi-telavi-day-trip/)
@@ -377,7 +379,9 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Javakheti Lakes Tour: Paravani, Poka, Saghamo, Gorelovka 11 Jul, Sunday Day tour 65 GEL](https://besttraveler.ge/en/tours/javakheti-lakes-paravani-tour/)
 - [Occitanie and Nouvelle-Aquitaine: Rocamadour, Bordeaux, Carcassonne 12–19 Jul, Monday By plane 8 days / 7 nights 4,500 GEL](https://besttraveler.ge/en/tours/france-occitanie-aquitaine-group-tour/)
 - [Paris, France — 5-Day Group Tour 12–16 Jul, Monday By plane 5 days 2,500 GEL](https://besttraveler.ge/en/tours/paris-france-group-tour/)
+- [Italy and Slovenia: Udine, Trieste, Ljubljana, Bled — 13–20 July 13–20 Jul, Tuesday By plane 8 days / 7 nights 4,500 GEL](https://besttraveler.ge/en/tours/italy-slovenia-tour-trieste-ljubljana-bled/)
 - [Bulgaria in 8 Days: Nessebar, Plovdiv, Rila, Sofia and Varna 15–22 Jul, Thursday By plane 8 days / 7 nights 3,500 GEL](https://besttraveler.ge/en/tours/bulgaria-tour-nessebar-plovdiv-rila-sofia/)
+- [Norway: Oslo, Stavanger, Bergen and Waterfalls — 16–23 July 16–23 Jul, Friday By plane 8 days / 7 nights 4,600 GEL](https://besttraveler.ge/en/tours/norway-tour-oslo-bergen-fjords/)
 - [Upper Adjara 2-Day Tour: Goderdzi, Shuamta Lakes, Zarzma 17–18 Jul, Saturday By bus 2 days / 1 nights 200 GEL](https://besttraveler.ge/en/tours/upper-adjara-2-day-tour-goderdzi/)
 - [Tabatskuri Lake Tour: Tskhratskaro Pass, Timotesubani 17 Jul, Saturday Day tour 70 GEL](https://besttraveler.ge/en/tours/tabatskuri-lake-tour/)
 - [Truso Gorge Day Tour: Travertines, Bottomless Lake, Zakagori 18 Jul, Sunday Day tour 60 GEL](https://besttraveler.ge/en/tours/truso-gorge-day-trip/)
@@ -390,7 +394,10 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Kazbegi Day Tour: Dariali, Gveleti Waterfalls, Gergeti Trinity 18 Jul, Sunday Day tour 60 GEL](https://besttraveler.ge/en/tours/kazbegi-gergeti-gveleti-day-trip/)
 - [Dzama Gorge Day Tour: Samtsevrisi, Bateti Lake, Shuano 18 Jul, Sunday Day tour 60 GEL](https://besttraveler.ge/en/tours/dzama-gorge-day-trip/)
 - [Loire Valley Castles: Blois, Amboise, Chinon, Valençay 19–26 Jul, Monday By plane 8 days / 7 nights 4,100 GEL](https://besttraveler.ge/en/tours/loire-valley-castles-tour/)
+- [Italy: Venice, Padua, Verona and Milan — 20–25 July 20–25 Jul, Tuesday By plane 6 days / 5 nights 2,500 GEL](https://besttraveler.ge/en/tours/italy-tour-venice-padua-verona-milan/)
+- [Poland: Warsaw, Gdańsk, Toruń and Kraków — 20–27 July 20–27 Jul, Tuesday By plane 8 days / 7 nights 3,800 GEL](https://besttraveler.ge/en/tours/poland-tour-warsaw-gdansk-krakow/)
 - [Tusheti 3-Day Tour: Abano Pass, Dartlo, Bochorna, Omalo 23–25 Jul, Friday By bus 3 days / 2 nights 450 GEL](https://besttraveler.ge/en/tours/tusheti-3-day-tour-omalo-dartlo/)
+- [Oslo, Norway — 5-Day Tour, 24–28 July 24–28 Jul, Saturday By plane 5 days / 4 nights 2,900 GEL](https://besttraveler.ge/en/tours/oslo-norway-5-day-tour/)
 - [Abudelauri Lakes Hike: Roshka, Colorful Lakes, Chaukhi 24 Jul, Saturday Day tour 60 GEL](https://besttraveler.ge/en/tours/abudelauri-lakes-hike-from-tbilisi/)
 - [Kakheti and Sighnaghi Tour: Ninotsminda, Manavi, Bodbe 24 Jul, Saturday Day tour 60 GEL](https://besttraveler.ge/en/tours/sighnaghi-bodbe-kakheti-day-trip/)
 - [Classic Kakheti: Ujarma, Gombori, Shuamta, Ikalto, Alaverdi 24 Jul, Saturday Day tour 60 GEL](https://besttraveler.ge/en/tours/kakheti-alaverdi-ikalto-day-trip/)
@@ -408,11 +415,12 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Meskheti Day Tour: Vardzia, Upper Vardzia, Saro, Khertvisi 25 Jul, Sunday Day tour 80 GEL](https://besttraveler.ge/en/tours/vardzia-khertvisi-day-tour/)
 - [Pankisi Gorge Tour: Khadori Waterfall, Duisi, Kvetera 25 Jul, Sunday Day tour 60 GEL](https://besttraveler.ge/en/tours/pankisi-gorge-khadori-waterfall-day-tour/)
 - [Kazbegi Day Tour: Dariali, Gveleti Waterfalls, Gergeti Trinity 25 Jul, Sunday Day tour 60 GEL](https://besttraveler.ge/en/tours/kazbegi-gergeti-gveleti-day-trip/)
+- [Vilnius, Lithuania — 5-Day Tour from Kutaisi 26–30 Jul, Monday By plane 5 days / 4 nights 1,500 GEL](https://besttraveler.ge/en/tours/vilnius-lithuania-tour-from-kutaisi/)
 - [Lagodekhi Reserve: Ninoskhevi (Gurgeniani) Waterfall Hike 31 Jul, Saturday Day tour 60 GEL](https://besttraveler.ge/en/tours/lagodekhi-ninoskhevi-waterfall-hike/)
 - [Kazbegi and Juta: Chaukhi, Tina's Lake, Sno, Bidara Travertines 31 Jul, Saturday Day tour 60 GEL](https://besttraveler.ge/en/tours/juta-chaukhi-day-trip/)
 - [Khada Gorge Day Tour: Tskere and Rostiani Waterfalls 31 Jul, Saturday Day tour 60 GEL](https://besttraveler.ge/en/tours/khada-gorge-waterfalls-day-trip/)
 
-## August 2027 69 departures
+## August 2027 70 departures
 
 - [Abudelauri Lakes Hike: Roshka, Colorful Lakes, Chaukhi 1 Aug, Sunday Day tour 60 GEL](https://besttraveler.ge/en/tours/abudelauri-lakes-hike-from-tbilisi/)
 - [Truso Gorge Day Tour: Travertines, Bottomless Lake, Zakagori 1 Aug, Sunday Day tour 60 GEL](https://besttraveler.ge/en/tours/truso-gorge-day-trip/)
@@ -460,6 +468,7 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Kazbegi Day Tour: Dariali, Gveleti Waterfalls, Gergeti Trinity 15 Aug, Sunday Day tour 60 GEL](https://besttraveler.ge/en/tours/kazbegi-gergeti-gveleti-day-trip/)
 - [Khevsureti Day Tour: Datvijvari Pass, Shatili, Anatori 15 Aug, Sunday Day tour 70 GEL](https://besttraveler.ge/en/tours/khevsureti-shatili-day-tour/)
 - [Javakheti Lakes Tour: Paravani, Poka, Saghamo, Gorelovka 15 Aug, Sunday Day tour 65 GEL](https://besttraveler.ge/en/tours/javakheti-lakes-paravani-tour/)
+- [Vilnius, Lithuania — 5-Day Tour from Kutaisi 16–20 Aug, Monday By plane 5 days / 4 nights 1,500 GEL](https://besttraveler.ge/en/tours/vilnius-lithuania-tour-from-kutaisi/)
 - [Abudelauri Lakes Hike: Roshka, Colorful Lakes, Chaukhi 21 Aug, Saturday Day tour 60 GEL](https://besttraveler.ge/en/tours/abudelauri-lakes-hike-from-tbilisi/)
 - [Racha 2-Day Tour: Tskhrajvari, Shaori, Nikortsminda, Utsera, Ghebi 21–22 Aug, Saturday By bus 2 days / 1 nights 150 GEL](https://besttraveler.ge/en/tours/racha-shaori-nikortsminda-tour/)
 - [Truso Gorge Day Tour: Travertines, Bottomless Lake, Zakagori 22 Aug, Sunday Day tour 60 GEL](https://besttraveler.ge/en/tours/truso-gorge-day-trip/)
@@ -484,7 +493,7 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Khevsureti Day Tour: Datvijvari Pass, Shatili, Anatori 29 Aug, Sunday Day tour 70 GEL](https://besttraveler.ge/en/tours/khevsureti-shatili-day-tour/)
 - [Javakheti Lakes Tour: Paravani, Poka, Saghamo, Gorelovka 29 Aug, Sunday Day tour 65 GEL](https://besttraveler.ge/en/tours/javakheti-lakes-paravani-tour/)
 
-## September 2027 45 departures
+## September 2027 46 departures
 
 - [China Group Tour: Beijing, Zhangjiajie, Leshan and Hong Kong 1–13 Sep, Wednesday By plane 13 days 3,500 USD](https://besttraveler.ge/en/tours/china-beijing-zhangjiajie-hong-kong-tour/)
 - [Abudelauri Lakes Hike: Roshka, Colorful Lakes, Chaukhi 4 Sep, Saturday Day tour 60 GEL](https://besttraveler.ge/en/tours/abudelauri-lakes-hike-from-tbilisi/)
@@ -492,6 +501,7 @@ All upcoming tours by date. Pick a day, open the programme and book your seat on
 - [Truso Gorge Day Tour: Travertines, Bottomless Lake, Zakagori 5 Sep, Sunday Day tour 60 GEL](https://besttraveler.ge/en/tours/truso-gorge-day-trip/)
 - [Turkey and Greece — 14-Day Tour by Bus 5–18 Sep, Sunday By bus 14 days / 13 nights 3,700 GEL](https://besttraveler.ge/en/tours/turkey-greece-14-day-tour/)
 - [5 Countries in One Tour by Car: France, Switzerland, Germany, Austria, Liechtenstein 6–13 Sep, Monday By plane 8 days / 7 nights 4,500 GEL](https://besttraveler.ge/en/tours/alps-switzerland-5-countries-tour/)
+- [Vilnius, Lithuania — 5-Day Tour from Kutaisi 6–10 Sep, Monday By plane 5 days / 4 nights 1,500 GEL](https://besttraveler.ge/en/tours/vilnius-lithuania-tour-from-kutaisi/)
 - [Normandy, Brittany and the Loire Valley — 8-Day Tour of France 6–13 Sep, Monday By plane 8 days / 7 nights 4,100 GEL](https://besttraveler.ge/en/tours/normandy-brittany-loire-tour/)
 - [Tuscany, Elba and San Marino — 10-Day Tour of Italy 6–15 Sep, Monday By plane 10 days / 9 nights 4,500 GEL](https://besttraveler.ge/en/tours/tuscany-elba-san-marino-tour/)
 - [Venice and Padua — 5-Day Group Tour 7–11 Sep, Tuesday By plane 5 days / 4 nights 1,500 GEL](https://besttraveler.ge/en/tours/venice-padua-group-tour/)

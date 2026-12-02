@@ -17,7 +17,7 @@ Photo: [Mustang Joe](https://commons.wikimedia.org/w/index.php?curid=147605971),
 
 Duration5 days / 4 nights
 
-Next departure26–30 Nov 2026 +6
+Next departure24–28 Dec 2026 +5
 
 DepartureTbilisi (TBS)
 
@@ -101,7 +101,7 @@ The tour costs 2,500 GEL per person. The deposit to book is 1,000 GEL. The price
 
 **When does the tour leave?**
 
-Next dates: 26–30 Nov 2026, 24–28 Dec 2026, 21–26 Jan 2027, 18–23 Feb 2027, 25–30 Mar 2027, 22–27 Apr 2027. Please check free places by phone or WhatsApp.
+Next dates: 24–28 Dec 2026, 21–26 Jan 2027, 18–23 Feb 2027, 25–30 Mar 2027, 22–27 Apr 2027, 6–11 May 2027. Please check free places by phone or WhatsApp.
 
 **What is included in the price?**
 
@@ -121,7 +121,6 @@ The price can change with air fares — please confirm it before booking.
 
 Dates
 
-- 26–30 Nov 2026
 - 24–28 Dec 2026
 - 21–26 Jan 2027
 - 18–23 Feb 2027
@@ -144,7 +143,7 @@ By plane
 
 ### [Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria](https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/)
 
-9 days22–30 Nov 2026
+9 days6–14 Dec 2026
 
 9 days in Egypt: a Nile cruise, Abu Simbel, the Giza pyramids and Alexandria.
 

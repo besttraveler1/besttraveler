@@ -19,7 +19,7 @@ Photo: [Pixabay](https://commons.wikimedia.org/w/index.php?curid=72064519), CC0
 
 Duration6 days / 5 nights
 
-DatesOn request
+Next departure1–6 Jun 2027
 
 DepartureKutaisi (KUT)
 
@@ -31,8 +31,8 @@ Price1,700 GEL
 
 ### Day 1
 
-- Flight from Kutaisi
-- Arrival in Bratislava
+- Flight from Kutaisi at 10:45
+- Arrival in Bratislava at 12:15
 - Transfer to the hotel
 - Free time, walk around the city
 
@@ -70,7 +70,7 @@ Price1,700 GEL
 ### Day 6
 
 - Transfer to the airport
-- Flight to Kutaisi at 05:30
+- Flight to Kutaisi at 05:00
 
 ## Route on the map
 
@@ -102,11 +102,11 @@ You pay a deposit to book and the rest 15 days before the tour. [Booking and pay
 
 **How much does the “Bratislava, Slovakia — Tour with a Day Trip to Vienna” tour cost?**
 
-The tour costs 1,700 GEL per person.
+The tour costs 1,700 GEL per person. The deposit to book is 700 GEL.
 
 **When does the tour leave?**
 
-We will tell you the dates and free places by phone or WhatsApp.
+Next dates: 1–6 Jun 2027. Please check free places by phone or WhatsApp.
 
 **What is included in the price?**
 
@@ -118,11 +118,13 @@ Call or message us on WhatsApp at +995 579 57 56 36. We confirm the place and pr
 
 Price: 1,700 GELper person: 
 
+Deposit to book: 700 GEL
+
 ## Dates
 
 Dates
 
-Dates on request
+- 1–6 Jun 2027
 
 - Flights Kutaisi–Bratislava–Kutaisi
 - Hand luggage 10 kg (40x30x20 cm)
@@ -149,24 +151,24 @@ View tour
 
 By plane
 
-### [Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria](https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/)
+### [France: Alsace and Paris — Group Tour from Kutaisi](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
 
-9 days22–30 Nov 2026
+8 days / 7 nights1–8 Dec 2026
 
-9 days in Egypt: a Nile cruise, Abu Simbel, the Giza pyramids and Alexandria.
+8 days: Reims, Metz, Strasbourg, Alsace villages, Colmar and Paris.
 
-per person6,550 GEL
+per person4,200 GEL
 
 View tour 
 
 By plane
 
-### [Egypt Tour: Cairo and Alexandria, 5 Days](https://besttraveler.ge/en/tours/egypt-cairo-alexandria-tour/)
+### [Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria](https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/)
 
-5 days / 4 nights26–30 Nov 2026
+9 days6–14 Dec 2026
 
-5 days in Egypt: the Giza pyramids, Saqqara and Alexandria. Three meals a day, 2500 GEL.
+9 days in Egypt: a Nile cruise, Abu Simbel, the Giza pyramids and Alexandria.
 
-per person2,500 GEL
+per person6,550 GEL
 
 View tour

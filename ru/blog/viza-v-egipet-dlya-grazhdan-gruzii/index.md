@@ -109,7 +109,7 @@ URL: https://besttraveler.ge/ru/blog/viza-v-egipet-dlya-grazhdan-gruzii/
 
 ### [Тур в Египет: Каир и Александрия, 5 дней](https://besttraveler.ge/ru/tury/egipet-kair-aleksandriya-tur/)
 
-5 дней / 4 ночи26–30 ноября 2026
+5 дней / 4 ночи24–28 декабря 2026
 
 5 дней в Египте: пирамиды Гизы, Саккара и Александрия. Трёхразовое питание, 2500 лари.
 

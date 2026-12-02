@@ -82,7 +82,7 @@ URL: https://besttraveler.ge/ka/blogi/keukenhofi-titebis-parki/
 
 ### [ბელგია და ნიდერლანდები — 8-დღიანი ჯგუფური ტური](https://besttraveler.ge/ka/turebi/belgia-niderlandebi-jgupuri-turi/)
 
-8 დღებელგია, ნიდერლანდები
+8 დღე10–17 აპრილი 2027
 
 ბრიუსელი, ამსტერდამი, ჰოლანდიური სოფლები, კეუკენჰოფი, გენტი და ბრიუგე — 8 დღე.
 
@@ -94,7 +94,7 @@ URL: https://besttraveler.ge/ka/blogi/keukenhofi-titebis-parki/
 
 ### [ნიდერლანდები და გერმანია: ტიტების ფესტივალი — 8-დღიანი ტური](https://besttraveler.ge/ka/turebi/niderlandebi-titebis-festivali-turi/)
 
-8 დღენიდერლანდები, გერმანია
+8 დღე18–25 მარტი 2027
 
 ტიტების ფესტივალი, ჰოლანდიური ციხეები, ქარის წისქვილები და ამსტერდამი — 8 დღე.
 

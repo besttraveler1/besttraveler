@@ -4,17 +4,17 @@
 
 URL: https://besttraveler.ge/en/
 
-Departures: November – November
+Departures: December – November
 
 # Group tours abroadand in Georgia
 
-Group trips from Tbilisi and Kutaisi to Egypt, Italy, Spain, Turkey and 24 more countries — plus one-day tours around Georgia from 60 GEL.
+Group trips from Tbilisi and Kutaisi to Egypt, Italy, Spain, Turkey and 31 more countries — plus one-day tours around Georgia from 60 GEL.
 
 [See tours](https://besttraveler.ge/en/tours/)
 [Message us on WhatsApp](https://wa.me/995579575636?text=Hello%21%20I%20am%20interested%20in%20the%20tour)
 
-- 128tours
-- 28countries
+- 135tours
+- 35countries
 - 50day tours
 - from 60 ₾day tours
 
@@ -26,7 +26,7 @@ Group trips from Tbilisi and Kutaisi to Egypt, Italy, Spain, Turkey and 24 more 
 
 ## Choose a type of tour
 
-[55 tours 
+[62 tours 
 
 ### Tours abroad
 
@@ -46,42 +46,6 @@ Kakheti, Kazbegi, Truso, Gareja and more — out in the morning, back at night.]
 
 By plane
 
-### [Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria](https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/)
-
-9 days22–30 Nov 2026
-
-9 days in Egypt: a Nile cruise, Abu Simbel, the Giza pyramids and Alexandria.
-
-per person6,550 GEL
-
-View tour 
-
-By plane
-
-### [Egypt Tour: Cairo and Alexandria, 5 Days](https://besttraveler.ge/en/tours/egypt-cairo-alexandria-tour/)
-
-5 days / 4 nights26–30 Nov 2026
-
-5 days in Egypt: the Giza pyramids, Saqqara and Alexandria. Three meals a day, 2500 GEL.
-
-per person2,500 GEL
-
-View tour 
-
-By bus
-
-### [Yerevan in 3 Days: Sevan, Garni, Geghard, Etchmiadzin](https://besttraveler.ge/en/tours/yerevan-garni-geghard-tour/)
-
-3 days / 2 nights27–29 Nov 2026
-
-Three days in Armenia: Sevan, Yerevan, Khor Virap, Garni, Geghard, Zvartnots and Etchmiadzin.
-
-per person450 GEL
-
-View tour 
-
-By plane
-
 ### [France: Alsace and Paris — Group Tour from Kutaisi](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
 
 8 days / 7 nights1–8 Dec 2026
@@ -89,6 +53,18 @@ By plane
 8 days: Reims, Metz, Strasbourg, Alsace villages, Colmar and Paris.
 
 per person4,200 GEL
+
+View tour 
+
+By plane
+
+### [Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria](https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/)
+
+9 days6–14 Dec 2026
+
+9 days in Egypt: a Nile cruise, Abu Simbel, the Giza pyramids and Alexandria.
+
+per person6,550 GEL
 
 View tour 
 
@@ -116,11 +92,35 @@ per person65 GEL
 
 View tour 
 
+By plane
+
+### [Bari and Puglia, Italy — New Year Group Tour via Yerevan](https://besttraveler.ge/en/tours/italy-bari-puglia-new-year-tour/)
+
+5 days8–12 Dec 2026
+
+5 days in Puglia: Bari, Monopoli, Polignano a Mare, Alberobello and Matera. Flight from Yerevan.
+
+per person2,600 GEL
+
+View tour 
+
+Day tour
+
+### [Gudauri Day Trip: Free Time at the Ski Resort](https://besttraveler.ge/en/tours/gudauri-ski-day-trip-from-tbilisi/)
+
+1 day12 Dec 2026
+
+A day in Gudauri: free time at the ski resort for skiing, cable cars and snowy views.
+
+per person60 GEL
+
+View tour 
+
 ## Popular destinations
 
 [Destinations](https://besttraveler.ge/en/destinations/)
 
-[Egypt 6 tours](https://besttraveler.ge/en/destinations/egypt/)[Italy 15 tours](https://besttraveler.ge/en/destinations/italy/)[Turkey 8 tours](https://besttraveler.ge/en/destinations/turkey/)[Spain 7 tours](https://besttraveler.ge/en/destinations/spain/)[France 14 tours](https://besttraveler.ge/en/destinations/france/)[Bulgaria 2 tours](https://besttraveler.ge/en/destinations/bulgaria/)[Greece 3 tours](https://besttraveler.ge/en/destinations/greece/)[Armenia 5 tours](https://besttraveler.ge/en/destinations/armenia/)[Netherlands 2 tours](https://besttraveler.ge/en/destinations/netherlands/)[Sri Lanka 2 tours](https://besttraveler.ge/en/destinations/sri-lanka/)[Georgia 61 tours](https://besttraveler.ge/en/destinations/georgia/)
+[Egypt 6 tours](https://besttraveler.ge/en/destinations/egypt/)[Italy 17 tours](https://besttraveler.ge/en/destinations/italy/)[Turkey 8 tours](https://besttraveler.ge/en/destinations/turkey/)[Spain 7 tours](https://besttraveler.ge/en/destinations/spain/)[France 14 tours](https://besttraveler.ge/en/destinations/france/)[Bulgaria 2 tours](https://besttraveler.ge/en/destinations/bulgaria/)[Greece 3 tours](https://besttraveler.ge/en/destinations/greece/)[Armenia 5 tours](https://besttraveler.ge/en/destinations/armenia/)[Netherlands 2 tours](https://besttraveler.ge/en/destinations/netherlands/)[Sri Lanka 2 tours](https://besttraveler.ge/en/destinations/sri-lanka/)[Georgia 61 tours](https://besttraveler.ge/en/destinations/georgia/)
 
 ## Why besttraveler
 

@@ -149,7 +149,7 @@ URL: https://besttraveler.ge/ka/blogi/ra-ar-unda-dagavitsqdet-mogzaurobamde/
 
 ### [ეგვიპტის ტური: კაირო და ალექსანდრია, 5 დღე](https://besttraveler.ge/ka/turebi/egvipte-kairo-aleksandria-turi/)
 
-5 დღე / 4 ღამე26–30 ნოემბერი 2026
+5 დღე / 4 ღამე24–28 დეკემბერი 2026
 
 5 დღე ეგვიპტეში: გიზას პირამიდები, საკარა და ალექსანდრია. 3-ჯერადი კვება, 2500 ლარი.
 

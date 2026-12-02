@@ -25,7 +25,7 @@ Photo: [Gouwenaar](https://commons.wikimedia.org/w/index.php?curid=29330844), CC
 
 Duration8 days
 
-DatesOn request
+Next departure10–17 Apr 2027
 
 DepartureKutaisi (KUT)
 
@@ -37,8 +37,8 @@ Price4,300 GEL
 
 ### Day 1
 
-- Flight from Kutaisi
-- Arrival in Brussels
+- Flight from Kutaisi at 15:10
+- Arrival in Brussels at 18:00
 - Transfer to the hotel
 
 - 
@@ -124,11 +124,11 @@ You pay a deposit to book and the rest 15 days before the tour. [Booking and pay
 
 **How much does the “Belgium and the Netherlands — 8-Day Group Tour” tour cost?**
 
-The tour costs 4,300 GEL per person.
+The tour costs 4,300 GEL per person. The deposit to book is 1,000 GEL.
 
 **When does the tour leave?**
 
-We will tell you the dates and free places by phone or WhatsApp.
+Next dates: 10–17 Apr 2027. Please check free places by phone or WhatsApp.
 
 **What is included in the price?**
 
@@ -140,11 +140,13 @@ Call or message us on WhatsApp at +995 579 57 56 36. We confirm the place and pr
 
 Price: 4,300 GELper person: 
 
+Deposit to book: 1,000 GEL
+
 ## Dates
 
 Dates
 
-Dates on request
+- 10–17 Apr 2027
 
 - Flights Kutaisi–Brussels and back to Kutaisi
 - Hand luggage 10 kg (40x30x20 cm)
@@ -156,6 +158,18 @@ Dates on request
 ## Similar tours
 
 [See all tours](https://besttraveler.ge/en/tours/)
+
+By plane
+
+### [Netherlands and Germany: Tulip Festival — 8-Day Tour](https://besttraveler.ge/en/tours/netherlands-tulip-festival-tour/)
+
+8 days18–25 Mar 2027
+
+The tulip festival, Dutch castles, windmills and Amsterdam — 8 days.
+
+per person4,100 GEL
+
+View tour 
 
 By plane
 
@@ -171,24 +185,12 @@ View tour
 
 By plane
 
-### [Netherlands and Germany: Tulip Festival — 8-Day Tour](https://besttraveler.ge/en/tours/netherlands-tulip-festival-tour/)
+### [France: Alsace and Paris — Group Tour from Kutaisi](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
 
-8 daysNetherlands, Germany
+8 days / 7 nights1–8 Dec 2026
 
-The tulip festival, Dutch castles, windmills and Amsterdam — 8 days.
+8 days: Reims, Metz, Strasbourg, Alsace villages, Colmar and Paris.
 
-per person4,100 GEL
-
-View tour 
-
-By plane
-
-### [Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria](https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/)
-
-9 days22–30 Nov 2026
-
-9 days in Egypt: a Nile cruise, Abu Simbel, the Giza pyramids and Alexandria.
-
-per person6,550 GEL
+per person4,200 GEL
 
 View tour

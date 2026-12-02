@@ -1,26 +1,14 @@
 # Tours in June 2027 — prices and dates
 
-> 52 tours that start in June 2027: flight tours, bus tours and day tours from Georgia. Prices, dates and full day-by-day programmes.
+> 56 tours that start in June 2027: flight tours, bus tours and day tours from Georgia. Prices, dates and full day-by-day programmes.
 
 URL: https://besttraveler.ge/en/tours/june-2027/
 
 # Tours in June 2027
 
-All our tours that start in June 2027: 52 tours abroad and in Georgia, with prices and full programmes.
+All our tours that start in June 2027: 56 tours abroad and in Georgia, with prices and full programmes.
 
 ## Tours in June 2027
-
-By bus
-
-### [Yerevan in 3 Days: Sevan, Garni, Geghard, Etchmiadzin](https://besttraveler.ge/en/tours/yerevan-garni-geghard-tour/)
-
-3 days / 2 nights27–29 Nov 2026
-
-Three days in Armenia: Sevan, Yerevan, Khor Virap, Garni, Geghard, Zvartnots and Etchmiadzin.
-
-per person450 GEL
-
-View tour 
 
 By plane
 
@@ -115,6 +103,18 @@ By bus
 Georgian monasteries and fortresses of historic Tao-Klarjeti: Tbeti, Artanuji, Oshki, Parkhali and Bana.
 
 per person480 GEL
+
+View tour 
+
+By bus
+
+### [Yerevan in 3 Days: Sevan, Garni, Geghard, Etchmiadzin](https://besttraveler.ge/en/tours/yerevan-garni-geghard-tour/)
+
+3 days / 2 nights9–11 Apr 2027
+
+Three days in Armenia: Sevan, Yerevan, Khor Virap, Garni, Geghard, Zvartnots and Etchmiadzin.
+
+per person450 GEL
 
 View tour 
 
@@ -468,6 +468,18 @@ View tour
 
 By plane
 
+### [Bratislava, Slovakia — Tour with a Day Trip to Vienna](https://besttraveler.ge/en/tours/bratislava-slovakia-vienna-tour/)
+
+6 days / 5 nights1–6 Jun 2027
+
+6 days in Bratislava: old town, castle, Blue Church, Bojnice and a day trip to Vienna.
+
+per person1,700 GEL
+
+View tour 
+
+By plane
+
 ### [Italy Group Tour: Milan, Genoa, Portofino, Pisa, Lucca](https://besttraveler.ge/en/tours/milan-portofino-pisa-lucca-genoa-tour/)
 
 10 days / 9 nights2–11 Jun 2027
@@ -492,6 +504,18 @@ View tour
 
 By plane
 
+### [Croatia, Montenegro, Bosnia and Hungary — 6–12 June](https://besttraveler.ge/en/tours/croatia-montenegro-bosnia-budapest-tour/)
+
+7 days / 6 nights6–12 Jun 2027
+
+Budapest and Dubrovnik, with day trips to Montenegro and Bosnia and Herzegovina and a visit to Lokrum island.
+
+per person3,000 GEL
+
+View tour 
+
+By plane
+
 ### [Northern Italy Tour: Bergamo, Lake Iseo, Lake Garda, Verona](https://besttraveler.ge/en/tours/northern-italy-tour-bergamo-garda-verona/)
 
 10 days / 9 nights7–16 Jun 2027
@@ -499,6 +523,18 @@ By plane
 From Milan to Bergamo, Lakes Iseo and Garda and Verona: castles, villas and lakeside towns.
 
 per person4,500 GEL
+
+View tour 
+
+By plane
+
+### [Vilnius, Lithuania — 5-Day Tour from Kutaisi](https://besttraveler.ge/en/tours/vilnius-lithuania-tour-from-kutaisi/)
+
+5 days / 4 nights7–11 Jun 2027
+
+5 days in Vilnius: the old town, the cathedral, the university and Trakai Island Castle.
+
+per person1,500 GEL
 
 View tour 
 
@@ -612,6 +648,18 @@ View tour
 
 By plane
 
+### [Germany: Baden-Württemberg and Lake Constance — 23–30 June](https://besttraveler.ge/en/tours/germany-tour-baden-wurttemberg-lake-constance/)
+
+8 days / 7 nights23–30 Jun 2027
+
+Southern Germany by car: Memmingen, Lake Constance, Lindau, Hohenzollern and Lichtenstein castles, Tübingen and Ulm.
+
+per person4,500 GEL
+
+View tour 
+
+By plane
+
 ### [Varna, Bulgaria — 4-Day Tour with Flights from Yerevan](https://besttraveler.ge/en/tours/varna-bulgaria-4-day-tour/)
 
 4 days / 3 nights24–27 Jun 2027
@@ -636,4 +684,4 @@ View tour
 
 ## Tours by month
 
-[November 2026 3](https://besttraveler.ge/en/tours/november-2026/)[December 2026 11](https://besttraveler.ge/en/tours/december-2026/)[January 2027 14](https://besttraveler.ge/en/tours/january-2027/)[February 2027 13](https://besttraveler.ge/en/tours/february-2027/)[March 2027 27](https://besttraveler.ge/en/tours/march-2027/)[April 2027 41](https://besttraveler.ge/en/tours/april-2027/)[May 2027 60](https://besttraveler.ge/en/tours/may-2027/)[July 2027 36](https://besttraveler.ge/en/tours/july-2027/)[August 2027 30](https://besttraveler.ge/en/tours/august-2027/)[September 2027 35](https://besttraveler.ge/en/tours/september-2027/)[October 2027 21](https://besttraveler.ge/en/tours/october-2027/)[New Year tours 2027 12](https://besttraveler.ge/en/tours/new-year-tours-2027/)
+[December 2026 11](https://besttraveler.ge/en/tours/december-2026/)[January 2027 14](https://besttraveler.ge/en/tours/january-2027/)[February 2027 13](https://besttraveler.ge/en/tours/february-2027/)[March 2027 28](https://besttraveler.ge/en/tours/march-2027/)[April 2027 43](https://besttraveler.ge/en/tours/april-2027/)[May 2027 61](https://besttraveler.ge/en/tours/may-2027/)[July 2027 42](https://besttraveler.ge/en/tours/july-2027/)[August 2027 31](https://besttraveler.ge/en/tours/august-2027/)[September 2027 36](https://besttraveler.ge/en/tours/september-2027/)[October 2027 21](https://besttraveler.ge/en/tours/october-2027/)[New Year tours 2027 12](https://besttraveler.ge/en/tours/new-year-tours-2027/)

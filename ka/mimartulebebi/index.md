@@ -8,7 +8,7 @@ URL: https://besttraveler.ge/ka/mimartulebebi/
 
 ქვეყნები, სადაც besttraveler ტურებს აწყობს: ეგვიპტე, იტალია, ესპანეთი, საფრანგეთი, თურქეთი, სომხეთი, საბერძნეთი და სხვა.
 
-[ეგვიპტე 6 ტური](https://besttraveler.ge/ka/mimartulebebi/egvipte/)[იტალია 15 ტური](https://besttraveler.ge/ka/mimartulebebi/italia/)[თურქეთი 8 ტური](https://besttraveler.ge/ka/mimartulebebi/turketi/)[ესპანეთი 7 ტური](https://besttraveler.ge/ka/mimartulebebi/espaneti/)[საფრანგეთი 14 ტური](https://besttraveler.ge/ka/mimartulebebi/saprangeti/)[ბულგარეთი 2 ტური](https://besttraveler.ge/ka/mimartulebebi/bulgareti/)[საბერძნეთი 3 ტური](https://besttraveler.ge/ka/mimartulebebi/saberdzneti/)[სომხეთი 5 ტური](https://besttraveler.ge/ka/mimartulebebi/somkheti/)[ნიდერლანდები 2 ტური](https://besttraveler.ge/ka/mimartulebebi/niderlandebi/)[შრი-ლანკა 2 ტური](https://besttraveler.ge/ka/mimartulebebi/shri-lanka/)[საქართველო 61 ტური](https://besttraveler.ge/ka/mimartulebebi/sakartvelo/)
+[ეგვიპტე 6 ტური](https://besttraveler.ge/ka/mimartulebebi/egvipte/)[იტალია 17 ტური](https://besttraveler.ge/ka/mimartulebebi/italia/)[თურქეთი 8 ტური](https://besttraveler.ge/ka/mimartulebebi/turketi/)[ესპანეთი 7 ტური](https://besttraveler.ge/ka/mimartulebebi/espaneti/)[საფრანგეთი 14 ტური](https://besttraveler.ge/ka/mimartulebebi/saprangeti/)[ბულგარეთი 2 ტური](https://besttraveler.ge/ka/mimartulebebi/bulgareti/)[საბერძნეთი 3 ტური](https://besttraveler.ge/ka/mimartulebebi/saberdzneti/)[სომხეთი 5 ტური](https://besttraveler.ge/ka/mimartulebebi/somkheti/)[ნიდერლანდები 2 ტური](https://besttraveler.ge/ka/mimartulebebi/niderlandebi/)[შრი-ლანკა 2 ტური](https://besttraveler.ge/ka/mimartulebebi/shri-lanka/)[საქართველო 61 ტური](https://besttraveler.ge/ka/mimartulebebi/sakartvelo/)
 
 ## სხვა ქვეყნები ჩვენს ტურებში
 
@@ -52,12 +52,13 @@ URL: https://besttraveler.ge/ka/mimartulebebi/
 
 ### გერმანია
 
-5 ტური: 
+6 ტური: 
 
 - [5 ქვეყანა ერთ ტურში მანქანით: საფრანგეთი, შვეიცარია, გერმანია, ავსტრია, ლიხტენშტაინი 8 დღე / 7 ღამე · 4 500 ლარი](https://besttraveler.ge/ka/turebi/alpebi-shveitsaria-5-kveqana-turi/)
 - [ნიდერლანდები და გერმანია: ტიტების ფესტივალი — 8-დღიანი ტური 8 დღე · 4 100 ლარი](https://besttraveler.ge/ka/turebi/niderlandebi-titebis-festivali-turi/)
 - [4 ქვეყანა 10 დღეში: საფრანგეთი, ლუქსემბურგი, გერმანია, ბელგია — ფრენით თბილისიდან 10 დღე / 9 ღამე · 4 600 ლარი](https://besttraveler.ge/ka/turebi/saprangeti-luksemburgi-germania-belgia-turi/)
 - [საახალწლო ტური: ელზასი, გერმანია და ლუქსემბურგი — 15–22 დეკემბერი 8 დღე / 7 ღამე · 4 200 ლარი](https://besttraveler.ge/ka/turebi/saakhaltslo-turi-elzasi-germania-luksemburgi/)
+- [გერმანია: ბადენ-ვიურტემბერგი და ბოდენზეს ტბა — 23–30 ივნისი 8 დღე / 7 ღამე · 4 500 ლარი](https://besttraveler.ge/ka/turebi/germania-baden-viurtembergi-bodenzes-tba/)
 - [საფრანგეთი, გერმანია, შვეიცარია: ელზასი, შავი ტყე და ბაზელი 8 დღე / 7 ღამე · 4 500 ლარი](https://besttraveler.ge/ka/turebi/saprangeti-germania-shveitsaria-turi/)
 
 ### ავსტრია
@@ -91,6 +92,49 @@ URL: https://besttraveler.ge/ka/mimartulebebi/
 
 - [4 ქვეყანა 10 დღეში: საფრანგეთი, ლუქსემბურგი, გერმანია, ბელგია — ფრენით თბილისიდან 10 დღე / 9 ღამე · 4 600 ლარი](https://besttraveler.ge/ka/turebi/saprangeti-luksemburgi-germania-belgia-turi/)
 - [საახალწლო ტური: ელზასი, გერმანია და ლუქსემბურგი — 15–22 დეკემბერი 8 დღე / 7 ღამე · 4 200 ლარი](https://besttraveler.ge/ka/turebi/saakhaltslo-turi-elzasi-germania-luksemburgi/)
+
+### პოლონეთი
+
+1 ტური: 
+
+- [პოლონეთი: ვარშავა, გდანსკი, ტორუნი, კრაკოვი — 20–27 ივლისი 8 დღე / 7 ღამე · 3 800 ლარი](https://besttraveler.ge/ka/turebi/poloneti-varshava-gdanski-krakovi/)
+
+### ნორვეგია
+
+2 ტური: 
+
+- [ნორვეგია: ოსლო, სტავანგერი, ბერგენი და ჩანჩქერები — 16–23 ივლისი 8 დღე / 7 ღამე · 4 600 ლარი](https://besttraveler.ge/ka/turebi/norvegia-oslo-bergeni-chanchkerebi/)
+- [ოსლო, ნორვეგია — 5-დღიანი ტური, 24–28 ივლისი 5 დღე / 4 ღამე · 2 900 ლარი](https://besttraveler.ge/ka/turebi/oslo-norvegia-5-dghiani-turi/)
+
+### ხორვატია
+
+1 ტური: 
+
+- [ხორვატია, მონტენეგრო, ბოსნია და უნგრეთი — 6–12 ივნისი 7 დღე / 6 ღამე · 3 000 ლარი](https://besttraveler.ge/ka/turebi/khorvatia-montenegro-bosnia-budapeshti/)
+
+### მონტენეგრო
+
+1 ტური: 
+
+- [ხორვატია, მონტენეგრო, ბოსნია და უნგრეთი — 6–12 ივნისი 7 დღე / 6 ღამე · 3 000 ლარი](https://besttraveler.ge/ka/turebi/khorvatia-montenegro-bosnia-budapeshti/)
+
+### ბოსნია და ჰერცეგოვინა
+
+1 ტური: 
+
+- [ხორვატია, მონტენეგრო, ბოსნია და უნგრეთი — 6–12 ივნისი 7 დღე / 6 ღამე · 3 000 ლარი](https://besttraveler.ge/ka/turebi/khorvatia-montenegro-bosnia-budapeshti/)
+
+### უნგრეთი
+
+1 ტური: 
+
+- [ხორვატია, მონტენეგრო, ბოსნია და უნგრეთი — 6–12 ივნისი 7 დღე / 6 ღამე · 3 000 ლარი](https://besttraveler.ge/ka/turebi/khorvatia-montenegro-bosnia-budapeshti/)
+
+### სლოვენია
+
+1 ტური: 
+
+- [იტალია და სლოვენია: უდინე, ტრიესტი, ლიუბლიანა, ბლედი — 13–20 ივლისი 8 დღე / 7 ღამე · 4 500 ლარი](https://besttraveler.ge/ka/turebi/italia-slovenia-udine-triesti-bledi/)
 
 ### ბელგია
 

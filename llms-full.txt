@@ -1,6 +1,6 @@
 # besttraveler
 
-> besttraveler (https://besttraveler.ge) is a Georgian travel company that runs group tours from Georgia (Tbilisi, Kutaisi and Yerevan airports, or by minibus from Tbilisi) to 28 countries, and one-day tours around Georgia. Tour organiser: Natali Iashvili. Contact: phone/WhatsApp +995 579 57 56 36, email info@besttraveler.ge. The site is in Georgian (default), English (/en/) and Russian (/ru/).
+> besttraveler (https://besttraveler.ge) is a Georgian travel company that runs group tours from Georgia (Tbilisi, Kutaisi and Yerevan airports, or by minibus from Tbilisi) to 35 countries, and one-day tours around Georgia. Tour organiser: Natali Iashvili. Contact: phone/WhatsApp +995 579 57 56 36, email info@besttraveler.ge. The site is in Georgian (default), English (/en/) and Russian (/ru/).
 
 Booking: a deposit holds a place; the rest is paid 15 days before the tour; money is not returned if the traveller cancels for their own reasons. Payment by bank transfer. Prices of flight tours depend on air fares and can change.
 
@@ -59,110 +59,6 @@ Flight tour prices are based on current air fares. Fares rise as the departure g
 
 # Tours
 
-## Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria
-
-URL: https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/
-
-- Type: By plane
-- Countries: Egypt
-- Duration: 9 days
-- Price: 6,550 GEL per person (deposit 1,550 GEL)
-- Departure: From Tbilisi airport
-- Dates: 22–30 Nov 2026, 6–14 Dec 2026, 3–11 Jan 2027, 7–15 Feb 2027, 7–15 Mar 2027, 4–12 Apr 2027, 2–10 May 2027
-
-A 9-day tour of Egypt with a Georgian-speaking tour leader from Tbilisi: 4 nights on a 5-star cruise ship from Luxor to Aswan, Abu Simbel, Cairo, Saqqara and Alexandria.
-
-**Day 1:** Flight from Tbilisi airport; Arrival in Luxor
-**Days 2–5:** 4 nights on a cruise ship from Luxor to Aswan; Karnak Temple; Luxor Temple; Temple of Hatshepsut; Temple of Edfu; Temple of Kom Ombo; Philae Temple; Aswan High Dam; Aswan; Tour to Abu Simbel — temples built by Ramesses II in the 13th century BC
-**Day 6:** Cairo; Giza pyramids tour; Egyptian National Museum
-**Day 7:** Mit Rahina Museum; Red Pyramid; Pyramid of Pepi I; Saqqara Necropolis
-**Day 8:** Tour of Alexandria; Royal Jewelry Museum; Catacombs of Kom el-Shoqafa; Citadel of Qaitbay; Stanley Bridge
-**Day 9:** Flight to Tbilisi
-
-Included:
-- Flights: Tbilisi–Istanbul–Luxor, Aswan–Cairo, Alexandria–Istanbul–Tbilisi
-- 20 kg baggage
-- Hotels with meals
-- 5-star cruise ship (4 nights) with meals
-- Transfers
-- Travel insurance
-- Local guide
-- Georgian-speaking tour leader from Tbilisi
-- Group excursions
-- Entrance fees to historic sites
-
-Not included:
-- Visa fee (25 USD)
-
-Notes:
-- Places are limited.
-
-## Egypt Tour: Cairo and Alexandria, 5 Days
-
-URL: https://besttraveler.ge/en/tours/egypt-cairo-alexandria-tour/
-
-- Type: By plane
-- Countries: Egypt
-- Duration: 5 days / 4 nights
-- Price: 2,500 GEL per person (deposit 1,000 GEL)
-- Departure: From Tbilisi airport
-- Dates: 26–30 Nov 2026, 24–28 Dec 2026, 21–26 Jan 2027, 18–23 Feb 2027, 25–30 Mar 2027, 22–27 Apr 2027, 6–11 May 2027
-
-A 5-day group tour of Egypt with a Georgian-speaking tour leader from Tbilisi. You will see the Giza pyramids, the new Egyptian Museum, the Saqqara Necropolis and Alexandria.
-
-**Day 1:** Flight from Tbilisi at 16:40; Arrival in Cairo at 00:30; Transfer to the hotel
-**Day 2:** Cairo; Giza pyramids tour; The new Egyptian Museum
-**Day 3:** Tour of Alexandria; Royal Jewelry Museum; Catacombs of Kom el-Shoqafa; Citadel of Qaitbay; Stanley Bridge
-**Day 4:** Mit Rahina Museum; Red Pyramid; Pyramid of Pepi I; Saqqara Necropolis
-**Day 5:** Flight from Cairo at 03:30; Arrival in Tbilisi at 16:00
-
-Included:
-- Round-trip flight Tbilisi–Istanbul–Cairo
-- 20 kg baggage
-- Hotels with three meals a day
-- Transfers
-- Travel insurance
-- Local guide
-- Georgian-speaking tour leader from Tbilisi
-- Group excursions
-- Entrance fees to historic sites
-
-Not included:
-- Visa fee (25 USD)
-
-## Yerevan in 3 Days: Sevan, Garni, Geghard, Etchmiadzin
-
-URL: https://besttraveler.ge/en/tours/yerevan-garni-geghard-tour/
-
-- Type: By bus
-- Countries: Armenia
-- Duration: 3 days / 2 nights
-- Price: 450 GEL per person (deposit 100 GEL)
-- Departure: From Tbilisi at 06:00
-- Dates: 27–29 Nov 2026, 9–11 Apr 2027, 7–9 May 2027, 11–13 Jun 2027
-
-A different three-day tour to Yerevan, via Dilijan and Lake Sevan. On the second and third days we see Yerevan and its surroundings.
-
-**Day 1:** Departure from Tbilisi at 06:00, border procedures; Stop at a picnic spot near Alaverdi; Dilijan (free); Stop at a food place by Lake Sevan; Sevanavank Monastery (free); Yerevan, Republic Square (free), free time
-**Day 2:** Yerevan, the Cascade (free); Matenadaran (15 GEL); Sergei Parajanov House-Museum (15 GEL); Khor Virap (free); Eco-village by Lake Azat (free); Garni (15 GEL); Geghard Monastery (free); Charents Arch (free)
-**Day 3:** Ararat Museum (35 GEL); Zvartnots (15 GEL); St Hripsime Church (free); Etchmiadzin Monastery (free); Return to Tbilisi
-
-Included:
-- Travel by top-class minibus
-- Two nights in a hotel with breakfast
-- Services of a qualified tour guide (organization, short overview of each sight)
-- Photography
-
-Not included:
-- Local fees
-- Meals other than breakfast
-
-Optional extras:
-- Boat trip on Lake Sevan — 10 GEL (optional)
-
-Notes:
-- The tour runs in any weather.
-
 ## France: Alsace and Paris — Group Tour from Kutaisi
 
 URL: https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/
@@ -198,6 +94,44 @@ Not included:
 - Museum entry fees, optional (130–150 EUR in total)
 - Meals other than breakfast
 - Transfer to Kutaisi and back (60 GEL)
+
+## Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria
+
+URL: https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/
+
+- Type: By plane
+- Countries: Egypt
+- Duration: 9 days
+- Price: 6,550 GEL per person (deposit 1,550 GEL)
+- Departure: From Tbilisi airport
+- Dates: 6–14 Dec 2026, 3–11 Jan 2027, 7–15 Feb 2027, 7–15 Mar 2027, 4–12 Apr 2027, 2–10 May 2027
+
+A 9-day tour of Egypt with a Georgian-speaking tour leader from Tbilisi: 4 nights on a 5-star cruise ship from Luxor to Aswan, Abu Simbel, Cairo, Saqqara and Alexandria.
+
+**Day 1:** Flight from Tbilisi airport; Arrival in Luxor
+**Days 2–5:** 4 nights on a cruise ship from Luxor to Aswan; Karnak Temple; Luxor Temple; Temple of Hatshepsut; Temple of Edfu; Temple of Kom Ombo; Philae Temple; Aswan High Dam; Aswan; Tour to Abu Simbel — temples built by Ramesses II in the 13th century BC
+**Day 6:** Cairo; Giza pyramids tour; Egyptian National Museum
+**Day 7:** Mit Rahina Museum; Red Pyramid; Pyramid of Pepi I; Saqqara Necropolis
+**Day 8:** Tour of Alexandria; Royal Jewelry Museum; Catacombs of Kom el-Shoqafa; Citadel of Qaitbay; Stanley Bridge
+**Day 9:** Flight to Tbilisi
+
+Included:
+- Flights: Tbilisi–Istanbul–Luxor, Aswan–Cairo, Alexandria–Istanbul–Tbilisi
+- 20 kg baggage
+- Hotels with meals
+- 5-star cruise ship (4 nights) with meals
+- Transfers
+- Travel insurance
+- Local guide
+- Georgian-speaking tour leader from Tbilisi
+- Group excursions
+- Entrance fees to historic sites
+
+Not included:
+- Visa fee (25 USD)
+
+Notes:
+- Places are limited.
 
 ## Nile Cruise: Luxor, Aswan, Abu Simbel, Hurghada and El Gouna
 
@@ -471,6 +405,39 @@ Not included:
 - Paid sights (optional), city and transport fees (170–200 EUR in total)
 - Disneyland ticket and transport (optional)
 - Meals other than breakfast
+
+## Egypt Tour: Cairo and Alexandria, 5 Days
+
+URL: https://besttraveler.ge/en/tours/egypt-cairo-alexandria-tour/
+
+- Type: By plane
+- Countries: Egypt
+- Duration: 5 days / 4 nights
+- Price: 2,500 GEL per person (deposit 1,000 GEL)
+- Departure: From Tbilisi airport
+- Dates: 24–28 Dec 2026, 21–26 Jan 2027, 18–23 Feb 2027, 25–30 Mar 2027, 22–27 Apr 2027, 6–11 May 2027
+
+A 5-day group tour of Egypt with a Georgian-speaking tour leader from Tbilisi. You will see the Giza pyramids, the new Egyptian Museum, the Saqqara Necropolis and Alexandria.
+
+**Day 1:** Flight from Tbilisi at 16:40; Arrival in Cairo at 00:30; Transfer to the hotel
+**Day 2:** Cairo; Giza pyramids tour; The new Egyptian Museum
+**Day 3:** Tour of Alexandria; Royal Jewelry Museum; Catacombs of Kom el-Shoqafa; Citadel of Qaitbay; Stanley Bridge
+**Day 4:** Mit Rahina Museum; Red Pyramid; Pyramid of Pepi I; Saqqara Necropolis
+**Day 5:** Flight from Cairo at 03:30; Arrival in Tbilisi at 16:00
+
+Included:
+- Round-trip flight Tbilisi–Istanbul–Cairo
+- 20 kg baggage
+- Hotels with three meals a day
+- Transfers
+- Travel insurance
+- Local guide
+- Georgian-speaking tour leader from Tbilisi
+- Group excursions
+- Entrance fees to historic sites
+
+Not included:
+- Visa fee (25 USD)
 
 ## Morocco Group Tour with a Stop in Rome
 
@@ -1154,6 +1121,41 @@ Included:
 Notes:
 - The tour runs in any weather; it is postponed only if there is a problem with the road.
 
+## Netherlands and Germany: Tulip Festival — 8-Day Tour
+
+URL: https://besttraveler.ge/en/tours/netherlands-tulip-festival-tour/
+
+- Type: By plane
+- Countries: Netherlands, Germany
+- Duration: 8 days
+- Price: 4,100 GEL per person (deposit 1,100 GEL)
+- Departure: From Tbilisi airport
+- Dates: 18–25 Mar 2027, 20–27 Apr 2027, 4–11 May 2027
+
+The tour starts in Düsseldorf and covers Dutch castles and palaces, historic towns, windmills and the Keukenhof flower park.
+
+**Day 1:** Flight from Tbilisi; Arrival at Düsseldorf airport; Krefeld, historically known as the 'city of silk and velvet'; Kleve, Germany
+**Day 2:** Kasteel Doornenburg, a well-preserved medieval castle (13 EUR); Middachten Castle, with a history going back to 1190 (garden 8 EUR, castle and garden 15 EUR); Apeldoorn; Paleis Het Loo, a 17th-century royal palace (21 EUR)
+**Day 3:** Zwolle, a historic Hanseatic town; Giethoorn, the 'Venice of the Netherlands', a small village with canals, wooden bridges and thatched houses; Alkmaar, one of the most beautiful historic towns in North Holland
+**Day 4:** Zaandam; Zaanse Schans: windmills, green wooden houses, cheese makers and clog-making demonstrations; Haarlem, a beautiful historic town
+**Day 5:** Amsterdam
+**Day 6:** Keukenhof, a world-famous spring flower park (25 EUR); De Haar Castle, the largest castle in the Netherlands; Utrecht, one of the oldest towns in the Netherlands
+**Day 7:** Doorwerth Castle, a 13th-century medieval castle; Nijmegen, considered one of the oldest towns in the Netherlands; Düsseldorf (Germany)
+**Day 8:** Free time; Transfer to the airport; Flight to Tbilisi at 16:30
+
+Included:
+- Flights Tbilisi–Istanbul–Düsseldorf–Istanbul–Tbilisi
+- Baggage 20 kg
+- Transport for the whole tour, airport to airport
+- Hotels with breakfast
+- Tour escort
+- Photography
+- Travel insurance
+
+Not included:
+- Entry fees to sites
+- Meals other than breakfast
+
 ## Corsica, France — 10-Day Group Tour with Paris
 
 URL: https://besttraveler.ge/en/tours/corsica-group-tour-from-kutaisi/
@@ -1495,6 +1497,74 @@ Included:
 Notes:
 - Meeting point: next to Didube metro station (upper metro exit).
 - Alcohol and smoking are not allowed on the bus.
+
+## Yerevan in 3 Days: Sevan, Garni, Geghard, Etchmiadzin
+
+URL: https://besttraveler.ge/en/tours/yerevan-garni-geghard-tour/
+
+- Type: By bus
+- Countries: Armenia
+- Duration: 3 days / 2 nights
+- Price: 450 GEL per person (deposit 100 GEL)
+- Departure: From Tbilisi at 06:00
+- Dates: 9–11 Apr 2027, 7–9 May 2027, 11–13 Jun 2027
+
+A different three-day tour to Yerevan, via Dilijan and Lake Sevan. On the second and third days we see Yerevan and its surroundings.
+
+**Day 1:** Departure from Tbilisi at 06:00, border procedures; Stop at a picnic spot near Alaverdi; Dilijan (free); Stop at a food place by Lake Sevan; Sevanavank Monastery (free); Yerevan, Republic Square (free), free time
+**Day 2:** Yerevan, the Cascade (free); Matenadaran (15 GEL); Sergei Parajanov House-Museum (15 GEL); Khor Virap (free); Eco-village by Lake Azat (free); Garni (15 GEL); Geghard Monastery (free); Charents Arch (free)
+**Day 3:** Ararat Museum (35 GEL); Zvartnots (15 GEL); St Hripsime Church (free); Etchmiadzin Monastery (free); Return to Tbilisi
+
+Included:
+- Travel by top-class minibus
+- Two nights in a hotel with breakfast
+- Services of a qualified tour guide (organization, short overview of each sight)
+- Photography
+
+Not included:
+- Local fees
+- Meals other than breakfast
+
+Optional extras:
+- Boat trip on Lake Sevan — 10 GEL (optional)
+
+Notes:
+- The tour runs in any weather.
+
+## Belgium and the Netherlands — 8-Day Group Tour
+
+URL: https://besttraveler.ge/en/tours/belgium-netherlands-group-tour/
+
+- Type: By plane
+- Countries: Belgium, Netherlands
+- Duration: 8 days
+- Price: 4,300 GEL per person (deposit 1,000 GEL)
+- Departure: From Kutaisi airport
+- Dates: 10–17 Apr 2027
+
+A group tour of Belgium and the Netherlands: Brussels, Amsterdam and Dutch villages, the Keukenhof flower park, The Hague and Belgium's medieval towns.
+
+**Day 1:** Flight from Kutaisi at 15:10; Arrival in Brussels at 18:00; Transfer to the hotel
+**Day 2:** Brussels; Grand-Place, the main square of historic Brussels, on the UNESCO World Heritage list since 1998; Mont des Arts, a cultural quarter in central Brussels with one of the best views of the city; Atomium, one of the main symbols of Brussels, built for the 1958 World's Fair; Baarle-Nassau, a town where the Dutch and Belgian borders are intertwined, so you can stand in two countries in one photo; Hotel
+**Day 3:** Amsterdam
+**Day 4:** Giethoorn, a well-known village often called the 'Venice of the Netherlands'; Volendam, a small historic fishing town; Hotel
+**Day 5:** Zaandam, a town known for its unusual architecture and windmills; Keukenhof, the famous spring flower park of the Netherlands (25 EUR); The Hague; Hotel
+**Day 6:** Ghent, one of Belgium's most beautiful medieval towns
+**Day 7:** Bruges, another beautiful medieval town in Belgium
+**Day 8:** Free time; Transfer to the airport; Flight to Kutaisi at 18:35
+
+Included:
+- Flights Kutaisi–Brussels and back to Kutaisi
+- Hand luggage 10 kg (40x30x20 cm)
+- Transport for the whole tour, airport to airport
+- Hotels with breakfast
+- Tour escort
+- Photography
+- Travel insurance
+
+Not included:
+- Transfer Tbilisi–Kutaisi (60 GEL)
+- Meals other than breakfast
 
 ## Shida Kartli Tour: Skhvilo, Breti, Ruisi, Samtavisi, Urbnisi
 
@@ -2575,6 +2645,40 @@ Not included:
 Notes:
 - The tour runs in any weather; it is postponed only if there is a problem with the road.
 
+## Bratislava, Slovakia — Tour with a Day Trip to Vienna
+
+URL: https://besttraveler.ge/en/tours/bratislava-slovakia-vienna-tour/
+
+- Type: By plane
+- Countries: Slovakia, Austria
+- Duration: 6 days / 5 nights
+- Price: 1,700 GEL per person (deposit 700 GEL)
+- Departure: From Kutaisi airport
+- Dates: 1–6 Jun 2027
+
+A tour to Bratislava, the capital of Slovakia, with a day trip to Vienna and a visit to Bojnice Castle.
+
+**Day 1:** Flight from Kutaisi at 10:45; Arrival in Bratislava at 12:15; Transfer to the hotel; Free time, walk around the city
+**Day 2:** Bratislava Castle; Michael's Gate — the only gate left from the old town's fortifications; Main Square and the Old Town Hall; Blue Church (Church of St. Elizabeth)
+**Day 3:** Day trip to Vienna
+**Day 4:** Bojnice Castle — one of the most beautiful and popular castles in Slovakia
+**Day 5:** Primate's Palace — a neoclassical palace; Presidential Palace and garden; UFO observation deck on the SNP Bridge
+**Day 6:** Transfer to the airport; Flight to Kutaisi at 05:00
+
+Included:
+- Flights Kutaisi–Bratislava–Kutaisi
+- Hand luggage 10 kg (40x30x20 cm)
+- Hotels with breakfast
+- Tour escort
+- Photography
+- Travel insurance
+
+Not included:
+- Transfer Tbilisi–Kutaisi (60 GEL)
+- Transfers and local transport
+- Entry fees to sites (optional)
+- Meals other than breakfast
+
 ## Italy Group Tour: Milan, Genoa, Portofino, Pisa, Lucca
 
 URL: https://besttraveler.ge/en/tours/milan-portofino-pisa-lucca-genoa-tour/
@@ -2633,6 +2737,50 @@ Included:
 - Services of a qualified tour organizer (organization, short overview of the sights)
 - Photography
 
+## Croatia, Montenegro, Bosnia and Hungary — 6–12 June
+
+URL: https://besttraveler.ge/en/tours/croatia-montenegro-bosnia-budapest-tour/
+
+- Type: By plane
+- Countries: Croatia, Montenegro, Bosnia and Herzegovina, Hungary
+- Duration: 7 days / 6 nights
+- Price: 3,000 GEL per person (deposit 1,000 GEL)
+- Departure: From Kutaisi airport
+- Dates: 6–12 Jun 2027
+
+A 7-day group tour of four countries. Fly from Kutaisi to Budapest, then on to Dubrovnik; from Dubrovnik there are day trips to Montenegro and Bosnia and Herzegovina, and the tour ends in Budapest.
+
+**Day 1:** Departure from Kutaisi 04:35; Arrival in Budapest 05:55; Transfer to the hotel; Szentendre, Hungary
+**Day 2:** Transfer to the airport; Flight to Dubrovnik 06:20, arrival 07:35; Dubrovnik Old Town; Sponza Palace; Pile Gate; Rector's Palace
+**Day 3:** Lokrum island (boat both ways 30 EUR); The cross on Mount Srđ — up by cable car (both ways 30 EUR)
+**Day 4:** Day trip to Montenegro: Perast, Kotor, Budva (150 EUR)
+**Day 5:** Day trip to Bosnia and Herzegovina: Kravica waterfall, Počitelj, Mostar (150 EUR)
+**Day 6:** Transfer to the airport; Flight to Budapest 08:20, arrival 09:35; Transfer to the hotel; Bory Castle (Bory vár)
+**Day 7:** Vajdahunyad Castle; Buda Castle; Fisherman's Bastion; Hungarian Parliament; Heroes' Square; Széchenyi Chain Bridge; Transfer to the airport; Flight to Kutaisi 22:55
+
+Included:
+- Flights Kutaisi–Budapest–Kutaisi
+- Flights Budapest–Dubrovnik–Budapest
+- Hand luggage 10 kg (40x30x20 cm)
+- Hotels with breakfast
+- Tour escort
+- Photos
+- Travel insurance
+
+Not included:
+- Museum tickets, optional
+- Meals except breakfast
+- Transfer to Kutaisi and back (60 GEL)
+- Transfers and travel between cities
+- Local transport: boat and cable car tickets
+- Day trips to Montenegro and Bosnia and Herzegovina
+
+Optional extras:
+- Day trip to Montenegro (Perast, Kotor, Budva) — 150 EUR
+- Day trip to Bosnia and Herzegovina (Kravica, Počitelj, Mostar) — 150 EUR
+- Boat to Lokrum island, both ways — 30 EUR
+- Cable car up Mount Srđ, both ways — 30 EUR
+
 ## Northern Italy Tour: Bergamo, Lake Iseo, Lake Garda, Verona
 
 URL: https://besttraveler.ge/en/tours/northern-italy-tour-bergamo-garda-verona/
@@ -2670,6 +2818,39 @@ Not included:
 - Museum tickets, optional
 - Meals except breakfast
 - Transfer to Kutaisi and back
+
+## Vilnius, Lithuania — 5-Day Tour from Kutaisi
+
+URL: https://besttraveler.ge/en/tours/vilnius-lithuania-tour-from-kutaisi/
+
+- Type: By plane
+- Countries: Lithuania
+- Duration: 5 days / 4 nights
+- Price: 1,500 GEL per person (deposit 700 GEL)
+- Departure: From Kutaisi airport
+- Dates: 7–11 Jun 2027, 26–30 Jul 2027, 16–20 Aug 2027, 6–10 Sep 2027
+
+A tour to Vilnius, the capital of Lithuania, whose old town is a UNESCO World Heritage Site, with a trip to Trakai.
+
+**Day 1:** Flight from Kutaisi; Arrival in Vilnius; Transfer to the hotel; Vilnius Old Town — a UNESCO World Heritage Site; Vilnius Cathedral; Gediminas Tower
+**Day 2:** Palace of the Grand Dukes of Lithuania — an important history museum; Gate of Dawn — the only surviving gate of the old town walls, with a famous icon of the Mother of God; St. Anne's Church — one of the most beautiful Gothic buildings in Vilnius; Church of St. Francis of Assisi (Bernardine Church)
+**Day 3:** Church of Sts. Peter and Paul; Vilnius University — founded in 1579, one of the oldest universities in Central and Eastern Europe; Town Hall Square
+**Day 4:** Town of Trakai; Trakai Island Castle, 14th century
+**Day 5:** Transfer to the airport; Flight to Kutaisi
+
+Included:
+- Flights Kutaisi–Vilnius–Kutaisi
+- Hand luggage 10 kg (40x30x20 cm)
+- Hotels with breakfast
+- Tour escort
+- Photography
+- Travel insurance
+
+Not included:
+- Transfer Tbilisi–Kutaisi (60 GEL)
+- Transfers and local transport (60 EUR)
+- Entry fees to sites (optional)
+- Meals other than breakfast
 
 ## Mallorca, Balearic Islands — Spain Group Tour, 8–15 June
 
@@ -2938,6 +3119,42 @@ Included:
 - Services of a qualified hiking guide (tour organization)
 - Photography
 
+## Germany: Baden-Württemberg and Lake Constance — 23–30 June
+
+URL: https://besttraveler.ge/en/tours/germany-tour-baden-wurttemberg-lake-constance/
+
+- Type: By plane
+- Countries: Germany
+- Duration: 8 days / 7 nights
+- Price: 4,500 GEL per person (deposit 1,000 GEL)
+- Departure: From Kutaisi airport
+- Dates: 23–30 Jun 2027
+
+An 8-day group tour of southern Germany by car. Flights from Kutaisi to Memmingen, then Lake Constance, Sigmaringen, the Swabian castles, Tübingen, Esslingen and Ulm.
+
+**Day 1:** Departure from Kutaisi 15:35; Arrival in Memmingen 17:50; Transfer to the hotel
+**Day 2:** Memmingen; Marktplatz — the historic central square; Rathaus — the old town hall, built in 1488; Steuerhaus — a historic building; Siebendächerhaus — the 'house of seven roofs', one of the town's symbols; Ulmer Tor — the historic north gate; Hexenturm — the Witches' Tower; Kramerzunft — the merchants' guild house, where the famous 'Twelve Articles' were drawn up in 1525; Schloss Zeil — we visit the palace courtyard, the church and the panoramic terrace with views of the Alps (the palace is a private residence)
+**Day 3:** Lindau, Lake Constance (Bodensee); Meersburg
+**Day 4:** Salem Monastery and Palace (Kloster und Schloss Salem), 1134; Hohenzollern Palace in Sigmaringen (Hohenzollernschloss Sigmaringen) (15 EUR); Sigmaringen
+**Day 5:** Hohenzollern Castle (Burg Hohenzollern) (30 EUR); Lichtenstein Castle (Schloss Lichtenstein) (16 EUR); Tübingen
+**Day 6:** Esslingen am Neckar; Blaubeuren and the Blautopf spring; Ulm
+**Day 7:** Wiblingen Abbey (Kloster Wiblingen); Ochsenhausen Abbey (Kloster Ochsenhausen) (combined ticket for both, 9 EUR); Memmingen
+**Day 8:** Free time (we take you to a shopping centre); Transfer to the airport; Flight to Kutaisi 18:25; Arrival at Kutaisi airport
+
+Included:
+- Return flights Kutaisi–Memmingen–Kutaisi
+- Hand luggage 10 kg (40x30x20 cm)
+- Travel by car for the whole tour
+- Hotels with breakfast
+- Tour escort
+- Photos
+- Travel insurance
+
+Not included:
+- Museum tickets, optional
+- Meals except breakfast
+- Transfer to Kutaisi and back
+
 ## Varna, Bulgaria — 4-Day Tour with Flights from Yerevan
 
 URL: https://besttraveler.ge/en/tours/varna-bulgaria-4-day-tour/
@@ -3112,6 +3329,38 @@ Optional extras:
 - Boat on Lake Braies: private boat, 45 minutes, up to 5 people — 55 EUR; shared boat — 20 EUR per person
 - Seceda cable car, return — 74 EUR
 
+## Italy and Slovenia: Udine, Trieste, Ljubljana, Bled — 13–20 July
+
+URL: https://besttraveler.ge/en/tours/italy-slovenia-tour-trieste-ljubljana-bled/
+
+- Type: By plane
+- Countries: Italy, Slovenia
+- Duration: 8 days / 7 nights
+- Price: 4,500 GEL per person (deposit 1,000 GEL)
+- Departure: From Kutaisi airport
+- Dates: 13–20 Jul 2027
+
+An 8-day group tour of north-east Italy and Slovenia. Flights from Kutaisi to Venice; a car is with the group for the whole tour.
+
+**Day 1:** Departure from Kutaisi 22:50; Arrival in Venice 01:00; Transfer to the hotel
+**Day 2:** Udine; Diocesan Museum and Tiepolo Galleries; Udine Castle (Castello di Udine), 16th century; Piazza della Libertà; Loggia del Lionello; Clock Tower (Torre dell'Orologio); Piazza Giacomo Matteotti; Udine Cathedral (Duomo di Udine)
+**Day 3:** Cividale del Friuli — a historic town; Duino Castle (Castello di Duino) and the old castle (Castello Vecchio di Duino); Grignano; Miramare Castle (Castello di Miramare); Miramare Park (Parco di Miramare)
+**Day 4:** Trieste; Villa Revoltella park, Trieste; Muggia — a small seaside town
+**Day 5:** Predjama Castle, Slovenia — one of the most unusual castles; Ljubljana, Slovenia
+**Day 6:** Bled Castle (Blejski grad) — one of the best-known historic sights of Slovenia (19 EUR); Bled Island (Blejski otok) — reached only by boat (12 EUR); Trenta — an Alpine valley in Slovenia
+**Day 7:** Pontebba, Italy; Venzone, Italy — a medieval town on the list of the most beautiful villages of Italy (Borghi più belli d'Italia); people have lived here since Celtic times, about 500 BC; San Daniele del Friuli
+**Day 8:** Valecenter — a large shopping centre with about 120 shops; Transfer to the airport; Flight to Kutaisi 16:35
+
+Included:
+- Return flights Kutaisi–Venice–Kutaisi
+- Hotel with breakfast
+- Travel insurance
+- Transfers and travel between cities (a car for the whole tour)
+
+Not included:
+- Transfer Tbilisi–Kutaisi–Tbilisi (60 GEL)
+- Museum and boat tickets
+
 ## Bulgaria in 8 Days: Nessebar, Plovdiv, Rila, Sofia and Varna
 
 URL: https://besttraveler.ge/en/tours/bulgaria-tour-nessebar-plovdiv-rila-sofia/
@@ -3147,6 +3396,42 @@ Not included:
 - Transfer Tbilisi–Yerevan and back
 - Meals except breakfast
 
+## Norway: Oslo, Stavanger, Bergen and Waterfalls — 16–23 July
+
+URL: https://besttraveler.ge/en/tours/norway-tour-oslo-bergen-fjords/
+
+- Type: By plane
+- Countries: Norway
+- Duration: 8 days / 7 nights
+- Price: 4,600 GEL per person (deposit 1,000 GEL)
+- Departure: From Kutaisi airport
+- Dates: 16–23 Jul 2027
+
+An 8-day group tour of Norway. Flights from Kutaisi via Warsaw to Oslo, then the south coast, Stavanger, Bergen, waterfalls, Ålesund, Lillehammer and Oslo.
+
+**Day 1:** Arrival in Warsaw 08:35; Flight to Oslo 12:35, arrival 14:30; Tvedestrand; Kristiansand
+**Day 2:** Stavanger; Preikestolen (Pulpit Rock); Haugesund
+**Day 3:** Låtefoss waterfall; Steinsdalsfossen waterfall; Bergen
+**Day 4:** Vøringsfossen waterfall; Kjosfossen waterfall; Ålesund
+**Day 5:** Lillehammer; Oslo
+**Day 6:** The Monolith (Vigeland Park); Viking Ship Museum; Fram Museum
+**Day 7:** The Storting (Norwegian parliament); Transfer to the airport 15:05; Arrival in Warsaw 16:55
+**Day 8:** Transfer to the airport; Flight to Kutaisi 09:10
+
+Included:
+- Flights Kutaisi–Warsaw and Warsaw–Oslo
+- Hand luggage 10 kg (40x30x20 cm)
+- Transport for the whole tour, airport to airport
+- Hotels with breakfast
+- Tour escort
+- Photos
+- Travel insurance
+
+Not included:
+- Museum tickets, optional
+- Meals except breakfast
+- Transfer Tbilisi–Kutaisi–Tbilisi
+
 ## Upper Adjara 2-Day Tour: Goderdzi, Shuamta Lakes, Zarzma
 
 URL: https://besttraveler.ge/en/tours/upper-adjara-2-day-tour-goderdzi/
@@ -3174,6 +3459,73 @@ Not included:
 
 Notes:
 - The tour runs in any weather; it is postponed only if there is a problem with the road.
+
+## Italy: Venice, Padua, Verona and Milan — 20–25 July
+
+URL: https://besttraveler.ge/en/tours/italy-tour-venice-padua-verona-milan/
+
+- Type: By plane
+- Countries: Italy
+- Duration: 6 days / 5 nights
+- Price: 2,500 GEL per person (deposit 800 GEL)
+- Departure: From Kutaisi airport
+- Dates: 20–25 Jul 2027
+
+A 6-day group tour of northern Italy. Fly from Kutaisi to Venice, travel between cities by train and fly home from Milan.
+
+**Day 1:** Departure from Kutaisi 22:50; Arrival in Venice 01:00; Transfer to the hotel
+**Day 2:** Venice; St Mark's Square (Piazza San Marco); Doge's Palace (Palazzo Ducale); St Mark's Basilica (Basilica di San Marco); Rialto Bridge (Ponte di Rialto); Bridge of Sighs (Ponte dei Sospiri); Gondola ride, optional; Evening train to Padua
+**Day 3:** Padua (Padova); Scrovegni Chapel (Cappella degli Scrovegni); Basilica of St Anthony (Basilica di Sant'Antonio); Prato della Valle; Palazzo della Ragione; Piazza dei Signori; Caffè Pedrocchi; University of Padua (Palazzo del Bo)
+**Day 4:** Train to Verona; Verona Arena (Arena di Verona); Juliet's House (Casa di Giulietta); Castelvecchio; Ponte Pietra; Piazza delle Erbe; Castel San Pietro and viewpoint; Scaliger Tombs (Arche Scaligere)
+**Day 5:** Train to Milan; Milan Cathedral (Duomo di Milano); Galleria Vittorio Emanuele II; Sforza Castle (Castello Sforzesco); Arch of Peace (Arco della Pace)
+**Day 6:** Transfer to the airport; Flight to Kutaisi 09:10
+
+Included:
+- Flights Kutaisi–Venice and Milan–Kutaisi
+- Hotel with breakfast
+- Travel insurance
+
+Not included:
+- Transfers and travel between cities
+- Transfer Tbilisi–Kutaisi–Tbilisi (60 GEL)
+- Museum and boat tickets
+
+## Poland: Warsaw, Gdańsk, Toruń and Kraków — 20–27 July
+
+URL: https://besttraveler.ge/en/tours/poland-tour-warsaw-gdansk-krakow/
+
+- Type: By plane
+- Countries: Poland
+- Duration: 8 days / 7 nights
+- Price: 3,800 GEL per person (deposit 1,000 GEL)
+- Departure: From Kutaisi airport
+- Dates: 20–27 Jul 2027
+
+A group tour of Poland. Flights from Kutaisi to Warsaw, then Białystok, Masuria, Malbork, Gdańsk, Toruń, Warsaw, Kraków and the flight home from Katowice.
+
+**Day 1:** Departure from Kutaisi 06:55; Arrival in Warsaw (Chopin Airport) 08:35; Wilanów Palace; Branicki Palace; Białystok; Church of the Holy Spirit
+**Day 2:** Nidzica Castle; Olsztynek; Olsztyn
+**Day 3:** Malbork; Malbork Castle; Gdańsk
+**Day 4:** St Bridget's Basilica; The Little Mill; Wisłoujście Fortress (Weichselmünde)
+**Day 5:** Ostrich farm in Garczyn; Bydgoszcz; Toruń
+**Day 6:** Chojnata palace; Warsaw; Royal Castle; Saxon Garden
+**Day 7:** Warsaw Barbican; Łazienki Palace; Kraków; Kraków Old Town
+**Day 8:** Wawel Dragon; Wawel Castle; Wieliczka Salt Mine; Katowice
+**Day 9:** Transfer to the airport; Flight to Kutaisi 09:10
+
+Included:
+- Flights Kutaisi–Warsaw and Katowice–Kutaisi
+- Hand luggage 10 kg (40x30x20 cm)
+- Transfers and travel between cities
+- Hotels with breakfast
+- Tour escort
+- Photos
+- Travel insurance
+
+Not included:
+- Museum tickets, optional
+- Meals except breakfast
+- Transfer to Kutaisi and back (60 GEL)
 
 ## Tusheti 3-Day Tour: Abano Pass, Dartlo, Bochorna, Omalo
 
@@ -3205,6 +3557,39 @@ Optional extras:
 
 Notes:
 - The tour runs in any weather; it is postponed only if there is a problem with the road.
+
+## Oslo, Norway — 5-Day Tour, 24–28 July
+
+URL: https://besttraveler.ge/en/tours/oslo-norway-5-day-tour/
+
+- Type: By plane
+- Countries: Norway
+- Duration: 5 days / 4 nights
+- Price: 2,900 GEL per person (deposit 1,000 GEL)
+- Departure: From Kutaisi airport
+- Dates: 24–28 Jul 2027
+
+A 5-day group tour of Oslo. Flights from Kutaisi via Warsaw to Oslo, with the main sights and museums of the city.
+
+**Day 1:** Arrival in Warsaw 08:35; Flight to Oslo 12:35, arrival 14:30; Transfer to the hotel
+**Day 2:** Oslo Opera House; Akershus Fortress, 13th century; Royal Palace
+**Day 3:** Vigeland Sculpture Park; Museum of polar expeditions (Fram Museum); Open-air museum of Norwegian history (Norsk Folkemuseum) — traditional houses and a wooden church
+**Day 4:** Free time; Transfer to the airport 15:05; Arrival in Warsaw 16:55
+**Day 5:** Transfer to the airport; Flight to Kutaisi 09:10
+
+Included:
+- Flights Kutaisi–Warsaw and Warsaw–Oslo
+- Hand luggage 10 kg (40x30x20 cm)
+- Hotels with breakfast
+- Tour escort
+- Photos
+- Travel insurance
+
+Not included:
+- Museum tickets, optional
+- Meals except breakfast
+- Transfer Tbilisi–Kutaisi–Tbilisi
+- Airport transfers and city transport
 
 ## China Group Tour: Beijing, Zhangjiajie, Leshan and Hong Kong
 
@@ -3329,75 +3714,6 @@ Not included:
 - Local transport
 - Meals other than breakfast
 
-## Belgium and the Netherlands — 8-Day Group Tour
-
-URL: https://besttraveler.ge/en/tours/belgium-netherlands-group-tour/
-
-- Type: By plane
-- Countries: Belgium, Netherlands
-- Duration: 8 days
-- Price: 4,300 GEL per person
-- Departure: From Kutaisi airport
-- Dates: on request
-
-A group tour of Belgium and the Netherlands: Brussels, Amsterdam and Dutch villages, the Keukenhof flower park, The Hague and Belgium's medieval towns.
-
-**Day 1:** Flight from Kutaisi; Arrival in Brussels; Transfer to the hotel
-**Day 2:** Brussels; Grand-Place, the main square of historic Brussels, on the UNESCO World Heritage list since 1998; Mont des Arts, a cultural quarter in central Brussels with one of the best views of the city; Atomium, one of the main symbols of Brussels, built for the 1958 World's Fair; Baarle-Nassau, a town where the Dutch and Belgian borders are intertwined, so you can stand in two countries in one photo; Hotel
-**Day 3:** Amsterdam
-**Day 4:** Giethoorn, a well-known village often called the 'Venice of the Netherlands'; Volendam, a small historic fishing town; Hotel
-**Day 5:** Zaandam, a town known for its unusual architecture and windmills; Keukenhof, the famous spring flower park of the Netherlands (25 EUR); The Hague; Hotel
-**Day 6:** Ghent, one of Belgium's most beautiful medieval towns
-**Day 7:** Bruges, another beautiful medieval town in Belgium
-**Day 8:** Free time; Transfer to the airport; Flight to Kutaisi at 18:35
-
-Included:
-- Flights Kutaisi–Brussels and back to Kutaisi
-- Hand luggage 10 kg (40x30x20 cm)
-- Transport for the whole tour, airport to airport
-- Hotels with breakfast
-- Tour escort
-- Photography
-- Travel insurance
-
-Not included:
-- Transfer Tbilisi–Kutaisi (60 GEL)
-- Meals other than breakfast
-
-## Bratislava, Slovakia — Tour with a Day Trip to Vienna
-
-URL: https://besttraveler.ge/en/tours/bratislava-slovakia-vienna-tour/
-
-- Type: By plane
-- Countries: Slovakia, Austria
-- Duration: 6 days / 5 nights
-- Price: 1,700 GEL per person
-- Departure: From Kutaisi airport
-- Dates: on request
-
-A tour to Bratislava, the capital of Slovakia, with a day trip to Vienna and a visit to Bojnice Castle.
-
-**Day 1:** Flight from Kutaisi; Arrival in Bratislava; Transfer to the hotel; Free time, walk around the city
-**Day 2:** Bratislava Castle; Michael's Gate — the only gate left from the old town's fortifications; Main Square and the Old Town Hall; Blue Church (Church of St. Elizabeth)
-**Day 3:** Day trip to Vienna
-**Day 4:** Bojnice Castle — one of the most beautiful and popular castles in Slovakia
-**Day 5:** Primate's Palace — a neoclassical palace; Presidential Palace and garden; UFO observation deck on the SNP Bridge
-**Day 6:** Transfer to the airport; Flight to Kutaisi at 05:30
-
-Included:
-- Flights Kutaisi–Bratislava–Kutaisi
-- Hand luggage 10 kg (40x30x20 cm)
-- Hotels with breakfast
-- Tour escort
-- Photography
-- Travel insurance
-
-Not included:
-- Transfer Tbilisi–Kutaisi (60 GEL)
-- Transfers and local transport
-- Entry fees to sites (optional)
-- Meals other than breakfast
-
 ## Greece: Thessaloniki, Meteora and Athens — 8-Day Tour
 
 URL: https://besttraveler.ge/en/tours/greece-thessaloniki-meteora-athens-tour/
@@ -3422,64 +3738,6 @@ The tour starts in Thessaloniki, continues to Kalambaka to see the Meteora monas
 
 Included:
 - Flights Kutaisi–Thessaloniki and Athens–Kutaisi
-- Hand luggage 10 kg (40x30x20 cm)
-- Hotels with breakfast
-- Tour escort
-- Photography
-- Travel insurance
-
-## Netherlands and Germany: Tulip Festival — 8-Day Tour
-
-URL: https://besttraveler.ge/en/tours/netherlands-tulip-festival-tour/
-
-- Type: By plane
-- Countries: Netherlands, Germany
-- Duration: 8 days
-- Price: 4,100 GEL per person
-- Departure: From Tbilisi airport
-- Dates: on request
-
-The tour starts in Düsseldorf and covers Dutch castles and palaces, historic towns, windmills and the Keukenhof flower park.
-
-**Day 1:** Flight from Tbilisi; Arrival at Düsseldorf airport; Krefeld, historically known as the 'city of silk and velvet'; Kleve, Germany
-**Day 2:** Kasteel Doornenburg, a well-preserved medieval castle (13 EUR); Middachten Castle, with a history going back to 1190 (garden 8 EUR, castle and garden 15 EUR); Apeldoorn; Paleis Het Loo, a 17th-century royal palace (21 EUR)
-**Day 3:** Zwolle, a historic Hanseatic town; Giethoorn, the 'Venice of the Netherlands', a small village with canals, wooden bridges and thatched houses; Alkmaar, one of the most beautiful historic towns in North Holland
-**Day 4:** Zaandam; Zaanse Schans: windmills, green wooden houses, cheese makers and clog-making demonstrations; Haarlem, a beautiful historic town
-**Day 5:** Amsterdam
-**Day 6:** Keukenhof, a world-famous spring flower park (25 EUR); De Haar Castle, the largest castle in the Netherlands; Utrecht, one of the oldest towns in the Netherlands
-**Day 7:** Doorwerth Castle, a 13th-century medieval castle; Nijmegen, considered one of the oldest towns in the Netherlands; Düsseldorf (Germany)
-**Day 8:** Free time; Transfer to the airport; Flight to Tbilisi at 16:30
-
-Included:
-- Flights Tbilisi–Istanbul–Düsseldorf–Istanbul–Tbilisi
-- Baggage 20 kg
-- Transport for the whole tour, airport to airport
-- Hotels with breakfast
-- Tour escort
-- Photography
-- Travel insurance
-
-## Vilnius, Lithuania — 5-Day Tour from Kutaisi
-
-URL: https://besttraveler.ge/en/tours/vilnius-lithuania-tour-from-kutaisi/
-
-- Type: By plane
-- Countries: Lithuania
-- Duration: 5 days / 4 nights
-- Price: 1,500 GEL per person
-- Departure: From Kutaisi airport
-- Dates: on request
-
-A tour to Vilnius, the capital of Lithuania, whose old town is a UNESCO World Heritage Site, with a trip to Trakai.
-
-**Day 1:** Flight from Kutaisi at 06:30; Arrival in Vilnius at 09:35; Transfer to the hotel; Vilnius Old Town — a UNESCO World Heritage Site; Vilnius Cathedral; Gediminas Tower
-**Day 2:** Palace of the Grand Dukes of Lithuania — an important history museum; Gate of Dawn — the only surviving gate of the old town walls, with a famous icon of the Mother of God; St. Anne's Church — one of the most beautiful Gothic buildings in Vilnius; Church of St. Francis of Assisi (Bernardine Church)
-**Day 3:** Church of Sts. Peter and Paul; Vilnius University — founded in 1579, one of the oldest universities in Central and Eastern Europe; Town Hall Square
-**Day 4:** Town of Trakai; Trakai Island Castle, 14th century
-**Day 5:** Transfer to the airport; Flight to Kutaisi at 08:45
-
-Included:
-- Flights Kutaisi–Vilnius–Kutaisi
 - Hand luggage 10 kg (40x30x20 cm)
 - Hotels with breakfast
 - Tour escort

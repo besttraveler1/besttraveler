@@ -82,7 +82,7 @@ By plane
 
 ### [Belgium and the Netherlands — 8-Day Group Tour](https://besttraveler.ge/en/tours/belgium-netherlands-group-tour/)
 
-8 daysBelgium, Netherlands
+8 days10–17 Apr 2027
 
 Brussels, Amsterdam, Dutch villages, Keukenhof, Ghent and Bruges — 8 days.
 
@@ -94,7 +94,7 @@ By plane
 
 ### [Netherlands and Germany: Tulip Festival — 8-Day Tour](https://besttraveler.ge/en/tours/netherlands-tulip-festival-tour/)
 
-8 daysNetherlands, Germany
+8 days18–25 Mar 2027
 
 The tulip festival, Dutch castles, windmills and Amsterdam — 8 days.
 

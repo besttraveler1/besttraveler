@@ -17,7 +17,7 @@ Photo: [Mojmir Churavy](https://commons.wikimedia.org/w/index.php?curid=18216721
 
 Duration5 days / 4 nights
 
-DatesOn request
+Next departure7–11 Jun 2027 +3
 
 DepartureKutaisi (KUT)
 
@@ -29,8 +29,8 @@ Price1,500 GEL
 
 ### Day 1
 
-- Flight from Kutaisi at 06:30
-- Arrival in Vilnius at 09:35
+- Flight from Kutaisi
+- Arrival in Vilnius
 - Transfer to the hotel
 - Vilnius Old Town — a UNESCO World Heritage Site
 - Vilnius Cathedral
@@ -65,7 +65,7 @@ Price1,500 GEL
 ### Day 5
 
 - Transfer to the airport
-- Flight to Kutaisi at 08:45
+- Flight to Kutaisi
 
 ## Route on the map
 
@@ -80,6 +80,13 @@ Map: OpenFreeMap, © OpenMapTiles, © OpenStreetMap contributors
 - Photography
 - Travel insurance
 
+## Not included
+
+- Transfer Tbilisi–Kutaisi (60 GEL)
+- Transfers and local transport (60 EUR)
+- Entry fees to sites (optional)
+- Meals other than breakfast
+
 ## Good to know
 
 - Documents: International passport valid for at least 6 months
@@ -90,11 +97,11 @@ You pay a deposit to book and the rest 15 days before the tour. [Booking and pay
 
 **How much does the “Vilnius, Lithuania — 5-Day Tour from Kutaisi” tour cost?**
 
-The tour costs 1,500 GEL per person.
+The tour costs 1,500 GEL per person. The deposit to book is 700 GEL.
 
 **When does the tour leave?**
 
-We will tell you the dates and free places by phone or WhatsApp.
+Next dates: 7–11 Jun 2027, 26–30 Jul 2027, 16–20 Aug 2027, 6–10 Sep 2027. Please check free places by phone or WhatsApp.
 
 **What is included in the price?**
 
@@ -106,11 +113,16 @@ Call or message us on WhatsApp at +995 579 57 56 36. We confirm the place and pr
 
 Price: 1,500 GELper person: 
 
+Deposit to book: 700 GEL
+
 ## Dates
 
 Dates
 
-Dates on request
+- 7–11 Jun 2027
+- 26–30 Jul 2027
+- 16–20 Aug 2027
+- 6–10 Sep 2027
 
 - Flights Kutaisi–Vilnius–Kutaisi
 - Hand luggage 10 kg (40x30x20 cm)
@@ -125,9 +137,21 @@ Dates on request
 
 By plane
 
+### [France: Alsace and Paris — Group Tour from Kutaisi](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
+
+8 days / 7 nights1–8 Dec 2026
+
+8 days: Reims, Metz, Strasbourg, Alsace villages, Colmar and Paris.
+
+per person4,200 GEL
+
+View tour 
+
+By plane
+
 ### [Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria](https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/)
 
-9 days22–30 Nov 2026
+9 days6–14 Dec 2026
 
 9 days in Egypt: a Nile cruise, Abu Simbel, the Giza pyramids and Alexandria.
 
@@ -137,24 +161,12 @@ View tour
 
 By plane
 
-### [Egypt Tour: Cairo and Alexandria, 5 Days](https://besttraveler.ge/en/tours/egypt-cairo-alexandria-tour/)
+### [Nile Cruise: Luxor, Aswan, Abu Simbel, Hurghada and El Gouna](https://besttraveler.ge/en/tours/nile-cruise-luxor-aswan-hurghada/)
 
-5 days / 4 nights26–30 Nov 2026
+8 days6–13 Dec 2026
 
-5 days in Egypt: the Giza pyramids, Saqqara and Alexandria. Three meals a day, 2500 GEL.
+8 days in Egypt: a Nile cruise from Luxor to Aswan, plus Hurghada and El Gouna.
 
-per person2,500 GEL
-
-View tour 
-
-By plane
-
-### [France: Alsace and Paris — Group Tour from Kutaisi](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
-
-8 days / 7 nights1–8 Dec 2026
-
-8 days: Reims, Metz, Strasbourg, Alsace villages, Colmar and Paris.
-
-per person4,200 GEL
+per person4,500 GEL
 
 View tour

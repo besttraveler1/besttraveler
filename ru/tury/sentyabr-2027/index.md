@@ -1,12 +1,12 @@
 # Туры в сентябре 2027 — цены и даты
 
-> 35 туров с началом в сентябре 2027: авиатуры, автобусные и однодневные туры из Грузии. Цены, даты и подробная программа по дням.
+> 36 туров с началом в сентябре 2027: авиатуры, автобусные и однодневные туры из Грузии. Цены, даты и подробная программа по дням.
 
 URL: https://besttraveler.ge/ru/tury/sentyabr-2027/
 
 # Туры в сентябре 2027
 
-Все наши туры, которые начинаются в сентябре 2027: 35 туров за границу и по Грузии, с ценами и программой.
+Все наши туры, которые начинаются в сентябре 2027: 36 туров за границу и по Грузии, с ценами и программой.
 
 ## Туры в сентябре 2027
 
@@ -346,6 +346,18 @@ URL: https://besttraveler.ge/ru/tury/sentyabr-2027/
 
 Смотреть тур 
 
+Авиатур
+
+### [Вильнюс, Литва — тур на 5 дней из Кутаиси](https://besttraveler.ge/ru/tury/vilnyus-litva-tur-iz-kutaisi/)
+
+5 дней / 4 ночи7–11 июня 2027
+
+5 дней в Вильнюсе: старый город, кафедральный собор, университет и Тракайский островной замок.
+
+за человека1 500 лари
+
+Смотреть тур 
+
 Однодневный
 
 ### [Тур в Трусовское ущелье: травертины, «бездонное» озеро, Закагори](https://besttraveler.ge/ru/tury/trusovskoe-ushchele-tur/)
@@ -432,4 +444,4 @@ URL: https://besttraveler.ge/ru/tury/sentyabr-2027/
 
 ## Туры по месяцам
 
-[В ноябре 2026 3](https://besttraveler.ge/ru/tury/noyabr-2026/)[В декабре 2026 11](https://besttraveler.ge/ru/tury/dekabr-2026/)[В январе 2027 14](https://besttraveler.ge/ru/tury/yanvar-2027/)[В феврале 2027 13](https://besttraveler.ge/ru/tury/fevral-2027/)[В марте 2027 27](https://besttraveler.ge/ru/tury/mart-2027/)[В апреле 2027 41](https://besttraveler.ge/ru/tury/aprel-2027/)[В мае 2027 60](https://besttraveler.ge/ru/tury/may-2027/)[В июне 2027 52](https://besttraveler.ge/ru/tury/iyun-2027/)[В июле 2027 36](https://besttraveler.ge/ru/tury/iyul-2027/)[В августе 2027 30](https://besttraveler.ge/ru/tury/avgust-2027/)[В октябре 2027 21](https://besttraveler.ge/ru/tury/oktyabr-2027/)[Новогодние туры 2027 12](https://besttraveler.ge/ru/tury/novogodnie-tury-2027/)
+[В декабре 2026 11](https://besttraveler.ge/ru/tury/dekabr-2026/)[В январе 2027 14](https://besttraveler.ge/ru/tury/yanvar-2027/)[В феврале 2027 13](https://besttraveler.ge/ru/tury/fevral-2027/)[В марте 2027 28](https://besttraveler.ge/ru/tury/mart-2027/)[В апреле 2027 43](https://besttraveler.ge/ru/tury/aprel-2027/)[В мае 2027 61](https://besttraveler.ge/ru/tury/may-2027/)[В июне 2027 56](https://besttraveler.ge/ru/tury/iyun-2027/)[В июле 2027 42](https://besttraveler.ge/ru/tury/iyul-2027/)[В августе 2027 31](https://besttraveler.ge/ru/tury/avgust-2027/)[В октябре 2027 21](https://besttraveler.ge/ru/tury/oktyabr-2027/)[Новогодние туры 2027 12](https://besttraveler.ge/ru/tury/novogodnie-tury-2027/)

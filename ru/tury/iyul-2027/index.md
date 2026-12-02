@@ -1,12 +1,12 @@
 # Туры в июле 2027 — цены и даты
 
-> 36 туров с началом в июле 2027: авиатуры, автобусные и однодневные туры из Грузии. Цены, даты и подробная программа по дням.
+> 42 туров с началом в июле 2027: авиатуры, автобусные и однодневные туры из Грузии. Цены, даты и подробная программа по дням.
 
 URL: https://besttraveler.ge/ru/tury/iyul-2027/
 
 # Туры в июле 2027
 
-Все наши туры, которые начинаются в июле 2027: 36 туров за границу и по Грузии, с ценами и программой.
+Все наши туры, которые начинаются в июле 2027: 42 туров за границу и по Грузии, с ценами и программой.
 
 ## Туры в июле 2027
 
@@ -274,6 +274,18 @@ URL: https://besttraveler.ge/ru/tury/iyul-2027/
 
 Смотреть тур 
 
+Авиатур
+
+### [Вильнюс, Литва — тур на 5 дней из Кутаиси](https://besttraveler.ge/ru/tury/vilnyus-litva-tur-iz-kutaisi/)
+
+5 дней / 4 ночи7–11 июня 2027
+
+5 дней в Вильнюсе: старый город, кафедральный собор, университет и Тракайский островной замок.
+
+за человека1 500 лари
+
+Смотреть тур 
+
 Однодневный
 
 ### [Тур в Трусовское ущелье: травертины, «бездонное» озеро, Закагори](https://besttraveler.ge/ru/tury/trusovskoe-ushchele-tur/)
@@ -408,6 +420,18 @@ URL: https://besttraveler.ge/ru/tury/iyul-2027/
 
 Авиатур
 
+### [Италия и Словения: Удине, Триест, Любляна, Блед — 13–20 июля](https://besttraveler.ge/ru/tury/tur-italiya-sloveniya-triest-lyublyana-bled/)
+
+8 дней / 7 ночей13–20 июля 2027
+
+Фриули и Словения на машине: Удине, замок Мирамаре, Триест, Предъяма, Любляна, озеро Блед и долина Трента.
+
+за человека4 500 лари
+
+Смотреть тур 
+
+Авиатур
+
 ### [Болгария за 8 дней: Несебр, Пловдив, Рила, София и Варна](https://besttraveler.ge/ru/tury/tur-po-bolgarii-nesebr-plovdiv-sofiya/)
 
 8 дней / 7 ночей15–22 июля 2027
@@ -415,6 +439,18 @@ URL: https://besttraveler.ge/ru/tury/iyul-2027/
 Несебр, Созопол, Пловдив, Бачковский монастырь, Рила, София, Белоградчик и Велико-Тырново.
 
 за человека3 500 лари
+
+Смотреть тур 
+
+Авиатур
+
+### [Норвегия: Осло, Ставангер, Берген и водопады — 16–23 июля](https://besttraveler.ge/ru/tury/tur-norvegiya-oslo-bergen-fyordy/)
+
+8 дней / 7 ночей16–23 июля 2027
+
+Юг и запад Норвегии: Кристиансанн, Прекестулен, Берген, водопады, Олесунн, Лиллехаммер и Осло.
+
+за человека4 600 лари
 
 Смотреть тур 
 
@@ -430,6 +466,30 @@ URL: https://besttraveler.ge/ru/tury/iyul-2027/
 
 Смотреть тур 
 
+Авиатур
+
+### [Италия: Венеция, Падуя, Верона, Милан — 20–25 июля](https://besttraveler.ge/ru/tury/tur-italiya-venetsiya-padua-verona-milan/)
+
+6 дней / 5 ночей20–25 июля 2027
+
+Четыре города северной Италии на поезде: Венеция, Падуя, Верона и Милан.
+
+за человека2 500 лари
+
+Смотреть тур 
+
+Авиатур
+
+### [Польша: Варшава, Гданьск, Торунь и Краков — 20–27 июля](https://besttraveler.ge/ru/tury/tur-polsha-varshava-gdansk-krakov/)
+
+8 дней / 7 ночей20–27 июля 2027
+
+Польша от края до края: дворцы Варшавы, Мазуры, Мальборк, Гданьск, Торунь, Краков и соляная шахта Величка.
+
+за человека3 800 лари
+
+Смотреть тур 
+
 На автобусе
 
 ### [Тур в Тушетию на 3 дня: перевал Абано, Дартло, Омало](https://besttraveler.ge/ru/tury/tusheti-tur-na-3-dnya-omalo-dartlo/)
@@ -442,6 +502,18 @@ URL: https://besttraveler.ge/ru/tury/iyul-2027/
 
 Смотреть тур 
 
+Авиатур
+
+### [Осло, Норвегия — тур на 5 дней, 24–28 июля](https://besttraveler.ge/ru/tury/tur-v-oslo-5-dney/)
+
+5 дней / 4 ночи24–28 июля 2027
+
+Осло за 5 дней: Оперный театр, крепость Акерсхус, Королевский дворец, парк Вигеланда и музей «Фрам».
+
+за человека2 900 лари
+
+Смотреть тур 
+
 ## Туры по месяцам
 
-[В ноябре 2026 3](https://besttraveler.ge/ru/tury/noyabr-2026/)[В декабре 2026 11](https://besttraveler.ge/ru/tury/dekabr-2026/)[В январе 2027 14](https://besttraveler.ge/ru/tury/yanvar-2027/)[В феврале 2027 13](https://besttraveler.ge/ru/tury/fevral-2027/)[В марте 2027 27](https://besttraveler.ge/ru/tury/mart-2027/)[В апреле 2027 41](https://besttraveler.ge/ru/tury/aprel-2027/)[В мае 2027 60](https://besttraveler.ge/ru/tury/may-2027/)[В июне 2027 52](https://besttraveler.ge/ru/tury/iyun-2027/)[В августе 2027 30](https://besttraveler.ge/ru/tury/avgust-2027/)[В сентябре 2027 35](https://besttraveler.ge/ru/tury/sentyabr-2027/)[В октябре 2027 21](https://besttraveler.ge/ru/tury/oktyabr-2027/)[Новогодние туры 2027 12](https://besttraveler.ge/ru/tury/novogodnie-tury-2027/)
+[В декабре 2026 11](https://besttraveler.ge/ru/tury/dekabr-2026/)[В январе 2027 14](https://besttraveler.ge/ru/tury/yanvar-2027/)[В феврале 2027 13](https://besttraveler.ge/ru/tury/fevral-2027/)[В марте 2027 28](https://besttraveler.ge/ru/tury/mart-2027/)[В апреле 2027 43](https://besttraveler.ge/ru/tury/aprel-2027/)[В мае 2027 61](https://besttraveler.ge/ru/tury/may-2027/)[В июне 2027 56](https://besttraveler.ge/ru/tury/iyun-2027/)[В августе 2027 31](https://besttraveler.ge/ru/tury/avgust-2027/)[В сентябре 2027 36](https://besttraveler.ge/ru/tury/sentyabr-2027/)[В октябре 2027 21](https://besttraveler.ge/ru/tury/oktyabr-2027/)[Новогодние туры 2027 12](https://besttraveler.ge/ru/tury/novogodnie-tury-2027/)

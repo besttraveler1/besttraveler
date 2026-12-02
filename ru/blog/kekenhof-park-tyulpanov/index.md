@@ -82,7 +82,7 @@ URL: https://besttraveler.ge/ru/blog/kekenhof-park-tyulpanov/
 
 ### [Бельгия и Нидерланды — групповой тур на 8 дней](https://besttraveler.ge/ru/tury/belgiya-niderlandy-gruppovoy-tur/)
 
-8 днейБельгия, Нидерланды
+8 дней10–17 апреля 2027
 
 Брюссель, Амстердам, голландские деревни, Кёкенхоф, Гент и Брюгге — 8 дней.
 
@@ -94,7 +94,7 @@ URL: https://besttraveler.ge/ru/blog/kekenhof-park-tyulpanov/
 
 ### [Нидерланды и Германия: фестиваль тюльпанов — тур на 8 дней](https://besttraveler.ge/ru/tury/niderlandy-festival-tyulpanov-tur/)
 
-8 днейНидерланды, Германия
+8 дней18–25 марта 2027
 
 Фестиваль тюльпанов, голландские замки, мельницы и Амстердам — 8 дней.
 

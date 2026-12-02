@@ -167,7 +167,7 @@ By plane
 
 ### [Belgium and the Netherlands — 8-Day Group Tour](https://besttraveler.ge/en/tours/belgium-netherlands-group-tour/)
 
-8 daysBelgium, Netherlands
+8 days10–17 Apr 2027
 
 Brussels, Amsterdam, Dutch villages, Keukenhof, Ghent and Bruges — 8 days.
 
