@@ -17,7 +17,7 @@ Photo: [Pierre Blaché from Paris, France](https://commons.wikimedia.org/w/index
 
 Duration5 days
 
-Next departure22–26 Dec 2026 +10
+Next departure12–16 Jan 2027 +9
 
 DepartureKutaisi (KUT)
 
@@ -105,7 +105,7 @@ The tour costs 2,500 GEL per person. The deposit to book is 1,000 GEL.
 
 **When does the tour leave?**
 
-Next dates: 22–26 Dec 2026, 12–16 Jan 2027, 16–20 Feb 2027, 2–6 Mar 2027, 5–9 Apr 2027, 10–14 May 2027. Please check free places by phone or WhatsApp.
+Next dates: 12–16 Jan 2027, 16–20 Feb 2027, 2–6 Mar 2027, 5–9 Apr 2027, 10–14 May 2027, 7–11 Jun 2027. Please check free places by phone or WhatsApp.
 
 **What is included in the price?**
 
@@ -123,7 +123,6 @@ Deposit to book: 1,000 GEL
 
 Dates
 
-- 22–26 Dec 2026
 - 12–16 Jan 2027
 - 16–20 Feb 2027
 - 2–6 Mar 2027
@@ -148,30 +147,6 @@ Dates
 
 By plane
 
-### [France: Alsace and Paris — Group Tour from Kutaisi](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
-
-8 days / 7 nights1–8 Dec 2026
-
-8 days: Reims, Metz, Strasbourg, Alsace villages, Colmar and Paris.
-
-per person4,200 GEL
-
-View tour 
-
-By plane
-
-### [New Year Tour: Alsace, Germany and Luxembourg — 15–22 December](https://besttraveler.ge/en/tours/new-year-tour-alsace-germany-luxembourg/)
-
-8 days / 7 nights15–22 Dec 2026
-
-Alsace and Germany at New Year: Strasbourg, Colmar, Alsace villages, Freiburg, Heidelberg, Rothenburg and Luxembourg.
-
-per person4,200 GEL
-
-View tour 
-
-By plane
-
 ### [Burgundy and Franche-Comté: Cluny, Dijon and Beaune](https://besttraveler.ge/en/tours/burgundy-franche-comte-group-tour/)
 
 8 days / 7 nights2–9 Mar 2027
@@ -179,5 +154,29 @@ By plane
 Castles and abbeys of Burgundy, Dijon, Beaune and the waterfalls of Franche-Comté in 8 days.
 
 per person4,500 GEL
+
+View tour 
+
+By plane
+
+### [Corsica, France — 10-Day Group Tour with Paris](https://besttraveler.ge/en/tours/corsica-group-tour-from-kutaisi/)
+
+10 days / 9 nights19–28 Mar 2027
+
+10 days: Filitosa, Bonifacio, Porto-Vecchio, Bastia, Cap Corse, the Calanques de Piana, Ajaccio and Paris.
+
+per person5,300 GEL
+
+View tour 
+
+By plane
+
+### [Spain, France and Andorra — 10-Day Tour from Barcelona](https://besttraveler.ge/en/tours/spain-france-andorra-tour-from-barcelona/)
+
+10 days28 Mar – 4 Apr 2027
+
+Catalonia, Andorra and southern France, ending with three days in Barcelona — 10 days.
+
+per person4,700 GEL
 
 View tour

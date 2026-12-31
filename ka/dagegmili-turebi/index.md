@@ -8,25 +8,6 @@ URL: https://besttraveler.ge/ka/dagegmili-turebi/
 
 ყველა უახლოესი ტური თარიღების მიხედვით. აირჩიეთ დღე, გახსენით პროგრამა და დაჯავშნეთ ადგილი WhatsApp-ით ან ზარით.
 
-## დეკემბერი 2026 16 გასვლა
-
-- [საფრანგეთი: ელზასი და პარიზი — ჯგუფური ტური ქუთაისიდან 1–8 დეკემბერი, სამშაბათი ავიატური 8 დღე / 7 ღამე 4 200 ლარი](https://besttraveler.ge/ka/turebi/saprangeti-elzasi-parizi-turi/)
-- [ნილოსის კრუიზი: კაირო, ლუქსორი, ასუანი, აბუ-სიმბელი, ალექსანდრია 6–14 დეკემბერი, კვირა ავიატური 9 დღე 6 550 ლარი](https://besttraveler.ge/ka/turebi/nilosis-kruizi-kairo-luksori-aleksandria/)
-- [ნილოსის კრუიზი: ლუქსორი, ასუანი, აბუ-სიმბელი, ჰურგადა და ელ-გუნა 6–13 დეკემბერი, კვირა ავიატური 8 დღე 4 500 ლარი](https://besttraveler.ge/ka/turebi/nilosis-kruizi-luksori-asuani-hurgada/)
-- [ჯავახეთის ტბების ტური: ფარავანი, ფოკა, საღამო, გორელოვკა 6 დეკემბერი, კვირა ერთდღიანი 65 ლარი](https://besttraveler.ge/ka/turebi/javakhetis-tbebi-paravani-turi/)
-- [ბარი და აპულია, იტალია — საახალწლო ჯგუფური ტური ერევნიდან 8–12 დეკემბერი, სამშაბათი ავიატური 5 დღე 2 600 ლარი](https://besttraveler.ge/ka/turebi/italia-bari-apulia-saakhaltslo-turi/)
-- [გუდაურის ერთდღიანი ტური: თავისუფალი დრო სათხილამურო კურორტზე 12 დეკემბერი, შაბათი ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/gudauri-zamtarshi-ertdghiani-turi/)
-- [ნასერის ტბის კრუიზი, კაირო და ლუქსორი — ჯგუფური ტური 14–24 დეკემბერი, ორშაბათი ავიატური 11 დღე 6 650 ლარი](https://besttraveler.ge/ka/turebi/egvipte-naseris-tbis-kruizi/)
-- [ჰურგადა, ლუქსორი, პორტ-საიდი და სუეცის არხი — 7 დღე 14–20 დეკემბერი, ორშაბათი ავიატური 7 დღე / 6 ღამე 6 100 ლარი](https://besttraveler.ge/ka/turebi/egvipte-hurgada-luksori-suetsis-arkhi/)
-- [საახალწლო ტური: ელზასი, გერმანია და ლუქსემბურგი — 15–22 დეკემბერი 15–22 დეკემბერი, სამშაბათი ავიატური 8 დღე / 7 ღამე 4 200 ლარი](https://besttraveler.ge/ka/turebi/saakhaltslo-turi-elzasi-germania-luksemburgi/)
-- [ჯავახეთის ტბების ტური: ფარავანი, ფოკა, საღამო, გორელოვკა 19 დეკემბერი, შაბათი ერთდღიანი 65 ლარი](https://besttraveler.ge/ka/turebi/javakhetis-tbebi-paravani-turi/)
-- [გუდაურის ერთდღიანი ტური: თავისუფალი დრო სათხილამურო კურორტზე 20 დეკემბერი, კვირა ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/gudauri-zamtarshi-ertdghiani-turi/)
-- [პარიზი, საფრანგეთი — 5-დღიანი ჯგუფური ტური 22–26 დეკემბერი, სამშაბათი ავიატური 5 დღე 2 500 ლარი](https://besttraveler.ge/ka/turebi/parizi-saprangeti-jgupuri-turi/)
-- [საფრანგეთი: ელზასი და პარიზი — ჯგუფური ტური ქუთაისიდან 22–29 დეკემბერი, სამშაბათი ავიატური 8 დღე / 7 ღამე 4 200 ლარი](https://besttraveler.ge/ka/turebi/saprangeti-elzasi-parizi-turi/)
-- [ეგვიპტის ტური: კაირო და ალექსანდრია, 5 დღე 24–28 დეკემბერი, ხუთშაბათი ავიატური 5 დღე / 4 ღამე 2 500 ლარი](https://besttraveler.ge/ka/turebi/egvipte-kairo-aleksandria-turi/)
-- [გუდაურის ერთდღიანი ტური: თავისუფალი დრო სათხილამურო კურორტზე 26 დეკემბერი, შაბათი ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/gudauri-zamtarshi-ertdghiani-turi/)
-- [გუდაურის ერთდღიანი ტური: თავისუფალი დრო სათხილამურო კურორტზე 29 დეკემბერი, სამშაბათი ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/gudauri-zamtarshi-ertdghiani-turi/)
-
 ## იანვარი 2027 17 გასვლა
 
 - [ნილოსის კრუიზი: კაირო, ლუქსორი, ასუანი, აბუ-სიმბელი, ალექსანდრია 3–11 იანვარი, კვირა ავიატური 9 დღე 6 550 ლარი](https://besttraveler.ge/ka/turebi/nilosis-kruizi-kairo-luksori-aleksandria/)
@@ -63,7 +44,7 @@ URL: https://besttraveler.ge/ka/dagegmili-turebi/
 - [ჯავახეთის ტბების ტური: ფარავანი, ფოკა, საღამო, გორელოვკა 20 თებერვალი, შაბათი ერთდღიანი 65 ლარი](https://besttraveler.ge/ka/turebi/javakhetis-tbebi-paravani-turi/)
 - [ნილოსის კრუიზი: ლუქსორი, ასუანი, აბუ-სიმბელი, ჰურგადა და ელ-გუნა 21–28 თებერვალი, კვირა ავიატური 8 დღე 4 500 ლარი](https://besttraveler.ge/ka/turebi/nilosis-kruizi-luksori-asuani-hurgada/)
 
-## მარტი 2027 30 გასვლა
+## მარტი 2027 31 გასვლა
 
 - [ინდოეთი: რაჯასთანის ჯგუფური ტური — დელი, ჯაისალმერი, უდაიპური 1–9 მარტი, ორშაბათი ავიატური 9 დღე / 8 ღამე 4 800 ლარი](https://besttraveler.ge/ka/turebi/indoeti-rajastani-jgupuri-turi/)
 - [ბურგუნდია და ფრანშ-კონტე: კლიუნი, დიჟონი, ბონი 2–9 მარტი, სამშაბათი ავიატური 8 დღე / 7 ღამე 4 500 ლარი](https://besttraveler.ge/ka/turebi/burgundia-franshe-konte-turi/)
@@ -76,6 +57,7 @@ URL: https://besttraveler.ge/ka/dagegmili-turebi/
 - [ნილოსის კრუიზი: კაირო, ლუქსორი, ასუანი, აბუ-სიმბელი, ალექსანდრია 7–15 მარტი, კვირა ავიატური 9 დღე 6 550 ლარი](https://besttraveler.ge/ka/turebi/nilosis-kruizi-kairo-luksori-aleksandria/)
 - [ბარი და აპულია, იტალია — ჯგუფური ტური ერევნიდან, 2027 9–13 მარტი, სამშაბათი ავიატური 5 დღე 2 400 ლარი](https://besttraveler.ge/ka/turebi/bari-apulia-leche-ostuni-turi/)
 - [ჩრდილოეთ ესპანეთის ტური: ბასკეთი, ასტურია, გალისია — 9–16 მარტი 9–16 მარტი, სამშაბათი ავიატური 8 დღე / 7 ღამე 4 500 ლარი](https://besttraveler.ge/ka/turebi/chrdiloet-espanetis-turi-basketi-galisia/)
+- [ბარსელონა 4 დღით: გაუდი, მონსერატი და დალის მუზეუმი 12–15 მარტი, პარასკევი ავიატური 4 დღე / 3 ღამე 1 800 ლარი](https://besttraveler.ge/ka/turebi/barselona-monserati-4-dghe/)
 - [დავით გარეჯის საბერეების უდაბნო — ერთდღიანი ტური 13 მარტი, შაბათი ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/davit-gareja-sabereebi-turi/)
 - [ვანი და მარდინი — 7-დღიანი ტური აღმოსავლეთ თურქეთში 13–19 მარტი, შაბათი ავტობუსით 7 დღე / 6 ღამე 1 450 ლარი](https://besttraveler.ge/ka/turebi/aghmosavlet-turketi-vani-mardini-turi/)
 - [ფერადი უდაბნო და დავით გარეჯი: დოდოს რქა, მრავალწყარო 13 მარტი, შაბათი ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/peradi-udabno-davit-gareja-turi/)
@@ -96,8 +78,9 @@ URL: https://besttraveler.ge/ka/dagegmili-turebi/
 - [თიანეთის ერთდღიანი ტური: მამკოდა, ცხვარიჭამია, ერწო, სიონის ტბა 28 მარტი, კვირა ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/tianeti-ertdghiani-turi/)
 - [კოჯორისა და მანგლისის ერთდღიანი ტური 28 მარტი, კვირა ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/kojori-manglisi-ertdghiani-turi/)
 
-## აპრილი 2027 61 გასვლა
+## აპრილი 2027 63 გასვლა
 
+- [მილანი და კომოს ტბა — 4-დღიანი ტური ქუთაისიდან 2–5 აპრილი, პარასკევი ავიატური 4 დღე / 3 ღამე 1 550 ლარი](https://besttraveler.ge/ka/turebi/milani-da-komos-tba-4-dghiani-turi/)
 - [ნასერის ტბის კრუიზი, კაირო და ლუქსორი — ჯგუფური ტური 2–12 აპრილი, პარასკევი ავიატური 11 დღე 6 650 ლარი](https://besttraveler.ge/ka/turebi/egvipte-naseris-tbis-kruizi/)
 - [ტრაპიზონი და სუმელას მონასტერი — 3-დღიანი ტური 2–4 აპრილი, პარასკევი ავტობუსით 3 დღე / 2 ღამე 480 ლარი](https://besttraveler.ge/ka/turebi/trapizoni-sumela-turi/)
 - [სტამბოლი — 6-დღიანი ტური თბილისიდან ან ბათუმიდან 3–8 აპრილი, შაბათი ავიატური 6 დღე 3 600 ლარი](https://besttraveler.ge/ka/turebi/stamboli-turi-tbilisidan/)
@@ -109,6 +92,7 @@ URL: https://besttraveler.ge/ka/dagegmili-turebi/
 - [ერევნის ტური 3 დღე: სევანი, გარნი, გეღარდი, ეჩმიაძინი 9–11 აპრილი, პარასკევი ავტობუსით 3 დღე / 2 ღამე 450 ლარი](https://besttraveler.ge/ka/turebi/erevani-garni-gheghardi-turi/)
 - [ტაო-კლარჯეთის ტური — ტბეთი, არტანუჯი, ოშკი, პარხალი 9–11 აპრილი, პარასკევი ავტობუსით 3 დღე 480 ლარი](https://besttraveler.ge/ka/turebi/tao-klarjeti-turi/)
 - [ყარსი, ანისი და ვანი — 3-დღიანი ტური თურქეთში 9–11 აპრილი, პარასკევი ავტობუსით 3 დღე / 2 ღამე 450 ლარი](https://besttraveler.ge/ka/turebi/turketi-karsi-anisi-vani-turi/)
+- [ბარსელონა 4 დღით: გაუდი, მონსერატი და დალის მუზეუმი 10–13 აპრილი, შაბათი ავიატური 4 დღე / 3 ღამე 1 800 ლარი](https://besttraveler.ge/ka/turebi/barselona-monserati-4-dghe/)
 - [ბელგია და ნიდერლანდები — 8-დღიანი ჯგუფური ტური 10–17 აპრილი, შაბათი ავიატური 8 დღე 4 300 ლარი](https://besttraveler.ge/ka/turebi/belgia-niderlandebi-jgupuri-turi/)
 - [დილიჯანის ერთდღიანი ტური, სომხეთი: ჰაღარცინი, გოშავანკი, პარზი 10 აპრილი, შაბათი ერთდღიანი 120 ლარი](https://besttraveler.ge/ka/turebi/somkheti-dilijani-ertdghiani-turi/)
 - [შიდა ქართლის ტური: სხვილოს ციხე, ბრეთი, რუისი, სამთავისი, ურბნისი 10 აპრილი, შაბათი ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/shida-kartli-samtavisi-ruisi-urbnisi/)
@@ -160,7 +144,7 @@ URL: https://besttraveler.ge/ka/dagegmili-turebi/
 - [ჯავახეთის ტბების ტური: ფარავანი, ფოკა, საღამო, გორელოვკა 25 აპრილი, კვირა ერთდღიანი 65 ლარი](https://besttraveler.ge/ka/turebi/javakhetis-tbebi-paravani-turi/)
 - [ტაო-კლარჯეთის ტური — ტბეთი, არტანუჯი, ოშკი, პარხალი 30 აპრილი – 2 მაისი, პარასკევი ავტობუსით 3 დღე 480 ლარი](https://besttraveler.ge/ka/turebi/tao-klarjeti-turi/)
 
-## მაისი 2027 95 გასვლა
+## მაისი 2027 97 გასვლა
 
 - [ვაშლოვანის ტური: ელიას მთა, მერცხლების ქალაქი, ალესილები 1 მაისი, შაბათი ერთდღიანი 70 ლარი](https://besttraveler.ge/ka/turebi/vashlovanis-turi-dedoplistskaro/)
 - [კახეთისა და სიღნაღის ტური: ნინოწმინდა, მანავი, ბოდბე, სიღნაღი 1 მაისი, შაბათი ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/kakheti-sighnaghi-bodbe-turi/)
@@ -191,6 +175,7 @@ URL: https://besttraveler.ge/ka/dagegmili-turebi/
 - [ერევნის ტური 3 დღე: სევანი, გარნი, გეღარდი, ეჩმიაძინი 7–9 მაისი, პარასკევი ავტობუსით 3 დღე / 2 ღამე 450 ლარი](https://besttraveler.ge/ka/turebi/erevani-garni-gheghardi-turi/)
 - [ტრაპიზონი და სუმელას მონასტერი — 3-დღიანი ტური 7–9 მაისი, პარასკევი ავტობუსით 3 დღე / 2 ღამე 480 ლარი](https://besttraveler.ge/ka/turebi/trapizoni-sumela-turi/)
 - [ეგვიპტე და იორდანია: შარმ-ელ-შეიხი და პეტრა, 8 დღე 9–16 მაისი, კვირა ავიატური 8 დღე 3 700 ლარი](https://besttraveler.ge/ka/turebi/egvipte-iordania-sharm-el-sheikhi-petra/)
+- [მილანი და კომოს ტბა — 4-დღიანი ტური ქუთაისიდან 9–12 მაისი, კვირა ავიატური 4 დღე / 3 ღამე 1 550 ლარი](https://besttraveler.ge/ka/turebi/milani-da-komos-tba-4-dghiani-turi/)
 - [განსხვავებული ვაშლოვანი: ტახტი-თეფას და ქილაკუპრას ტალახის ვულკანები 9 მაისი, კვირა ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/vashlovani-talakhis-vulkanebi-turi/)
 - [დავით გარეჯის საბერეების უდაბნო — ერთდღიანი ტური 9 მაისი, კვირა ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/davit-gareja-sabereebi-turi/)
 - [ისტორიული ლორე, სომხეთი: ახტალა, ახპატი, სანაჰინი, ოძუნი 9 მაისი, კვირა ერთდღიანი 80 ლარი](https://besttraveler.ge/ka/turebi/somkheti-lore-akhpati-sanahini-turi/)
@@ -203,6 +188,7 @@ URL: https://besttraveler.ge/ka/dagegmili-turebi/
 - [ქვემო ქართლი და ფიტარეთი: ხულუტი, ტანძია, ქვეში, ბოლნისის სიონი 9 მაისი, კვირა ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/kvemo-kartli-pitareti-bolnisi-turi/)
 - [პარიზი, საფრანგეთი — 5-დღიანი ჯგუფური ტური 10–14 მაისი, ორშაბათი ავიატური 5 დღე 2 500 ლარი](https://besttraveler.ge/ka/turebi/parizi-saprangeti-jgupuri-turi/)
 - [კაპადოკია, ამასია და ორდუ — 6-დღიანი ავტობუსური ტური 12–17 მაისი, ოთხშაბათი ავტობუსით 6 დღე 1 450 ლარი](https://besttraveler.ge/ka/turebi/kapadokia-amasia-ordu-avtobusuri-turi/)
+- [სოფია, ბულგარეთი: რილას მონასტერი და ბოიანას ეკლესია — 14–18 მაისი 14–18 მაისი, პარასკევი ავიატური 5 დღე / 4 ღამე 1 100 ლარი](https://besttraveler.ge/ka/turebi/sofia-rilas-monasteri-5-dghe/)
 - [სომხეთი 3 დღე: დილიჯანი, ჯერმუკი, ტათევი, ნორავანკი, სევანი 14–16 მაისი, პარასკევი ავტობუსით 3 დღე / 2 ღამე 480 ლარი](https://besttraveler.ge/ka/turebi/somkheti-tatevi-jermuki-noravanki-turi/)
 - [დავით გარეჯის საბერეების უდაბნო — ერთდღიანი ტური 15 მაისი, შაბათი ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/davit-gareja-sabereebi-turi/)
 - [დილიჯანის ერთდღიანი ტური, სომხეთი: ჰაღარცინი, გოშავანკი, პარზი 15 მაისი, შაბათი ერთდღიანი 120 ლარი](https://besttraveler.ge/ka/turebi/somkheti-dilijani-ertdghiani-turi/)
@@ -258,12 +244,13 @@ URL: https://besttraveler.ge/ka/dagegmili-turebi/
 - [მღვიმეების ტური: ნავენახევი, თეთრა, სათაფლია, პრომეთე 30 მაისი, კვირა ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/mghvimeebis-turi-prometes-mghvime-sataplia/)
 - [ძამას ხეობის ერთდღიანი ტური: სამწევრისი, ბატეთის ტბა, შუანო 30 მაისი, კვირა ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/dzamas-kheoba-ertdghiani-turi/)
 
-## ივნისი 2027 75 გასვლა
+## ივნისი 2027 77 გასვლა
 
 - [ბრატისლავა, სლოვაკეთი — ტური ვენაში ექსკურსიით 1–6 ივნისი, სამშაბათი ავიატური 6 დღე / 5 ღამე 1 700 ლარი](https://besttraveler.ge/ka/turebi/bratislava-slovakia-vena-turi/)
 - [ვენეცია და პადუა — 5-დღიანი ჯგუფური ტური 1–5 ივნისი, სამშაბათი ავიატური 5 დღე / 4 ღამე 1 500 ლარი](https://besttraveler.ge/ka/turebi/venetsia-padua-jgupuri-turi/)
 - [იტალიის ჯგუფური ტური: მილანი, გენუა, პორტოფინო, პიზა, ლუკა 2–11 ივნისი, ოთხშაბათი ავიატური 10 დღე / 9 ღამე 4 500 ლარი](https://besttraveler.ge/ka/turebi/milani-portofino-piza-luka-genua-turi/)
 - [სტამბოლი — 6-დღიანი ტური თბილისიდან ან ბათუმიდან 3–8 ივნისი, ხუთშაბათი ავიატური 6 დღე 3 600 ლარი](https://besttraveler.ge/ka/turebi/stamboli-turi-tbilisidan/)
+- [მილანი, კომოს ტბა, ბერგამო და ვერონა — 6-დღიანი ტური ქუთაისიდან 4–9 ივნისი, პარასკევი ავიატური 6 დღე / 5 ღამე 2 500 ლარი](https://besttraveler.ge/ka/turebi/milani-komo-bergamo-verona/)
 - [სომხეთი 3 დღე: დილიჯანი, ჯერმუკი, ტათევი, ნორავანკი, სევანი 4–6 ივნისი, პარასკევი ავტობუსით 3 დღე / 2 ღამე 480 ლარი](https://besttraveler.ge/ka/turebi/somkheti-tatevi-jermuki-noravanki-turi/)
 - [ტრაპიზონი და სუმელას მონასტერი — 3-დღიანი ტური 4–6 ივნისი, პარასკევი ავტობუსით 3 დღე / 2 ღამე 480 ლარი](https://besttraveler.ge/ka/turebi/trapizoni-sumela-turi/)
 - [ერევანი 2 დღეში: სევანი, ეჩმიაძინი, გარნი და გეღარდი 5–6 ივნისი, შაბათი ავტობუსით 2 დღე 280 ლარი](https://besttraveler.ge/ka/turebi/erevnis-ordghiani-turi-garni-geghardi/)
@@ -333,11 +320,13 @@ URL: https://besttraveler.ge/ka/dagegmili-turebi/
 - [რიზე და უზუნგოლი — 3-დღიანი ტური თურქეთში 26–27 ივნისი, შაბათი ავტობუსით 3 დღე / 2 ღამე 470 ლარი](https://besttraveler.ge/ka/turebi/rize-uzungoli-samdghiani-turi/)
 - [ყაზბეგი და ჯუთა: ჭაუხები, თინას ტბა, სნო, ბიდარას ტრავერტინები 26 ივნისი, შაბათი ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/juta-chaukhi-ertdghiani-turi/)
 - [ხადას ხეობის ტური: წკერესა და როსტიანის ჩანჩქერები 26 ივნისი, შაბათი ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/khadas-kheoba-chanchkerebi-turi/)
+- [მილანი და კომოს ტბა — 4-დღიანი ტური ქუთაისიდან 27–30 ივნისი, კვირა ავიატური 4 დღე / 3 ღამე 1 550 ლარი](https://besttraveler.ge/ka/turebi/milani-da-komos-tba-4-dghiani-turi/)
 - [აბუდელაურის ტბების ლაშქრობა: როშკა, ფერადი ტბები, ჭაუხი 27 ივნისი, კვირა ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/abudelauris-tbebi-roshka-lashqroba/)
 - [თრუსოს ხეობის ტური: ტრავერტინები, უძირო ტბა, ზაქაგორი 27 ივნისი, კვირა ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/trusos-kheoba-ertdghiani-turi/)
 
-## ივლისი 2027 81 გასვლა
+## ივლისი 2027 82 გასვლა
 
+- [მილანი, კომოს ტბა, ბერგამო და ვერონა — 6-დღიანი ტური ქუთაისიდან 2–7 ივლისი, პარასკევი ავიატური 6 დღე / 5 ღამე 2 500 ლარი](https://besttraveler.ge/ka/turebi/milani-komo-bergamo-verona/)
 - [აბუდელაურის ტბების ლაშქრობა: როშკა, ფერადი ტბები, ჭაუხი 3 ივლისი, შაბათი ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/abudelauris-tbebi-roshka-lashqroba/)
 - [კახეთის ტური: ნეკრესი, ილიას ტბა, გრემი, თელავი 3 ივლისი, შაბათი ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/kakheti-nekresi-gremi-telavi-turi/)
 - [კახეთის ტური: ჩაილური, გურჯაანის ყველაწმინდა, ზეგაანი, სანაგირე 3 ივლისი, შაბათი ერთდღიანი 60 ლარი](https://besttraveler.ge/ka/turebi/kakheti-gurjaani-zegaani-turi/)

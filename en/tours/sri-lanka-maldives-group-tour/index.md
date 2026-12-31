@@ -203,24 +203,24 @@ View tour
 
 By plane
 
-### [France: Alsace and Paris — Group Tour from Kutaisi](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
+### [Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria](https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/)
 
-8 days / 7 nights1–8 Dec 2026
+9 days3–11 Jan 2027
 
-8 days: Reims, Metz, Strasbourg, Alsace villages, Colmar and Paris.
+9 days in Egypt: a Nile cruise, Abu Simbel, the Giza pyramids and Alexandria.
 
-per person4,200 GEL
+per person6,550 GEL
 
 View tour 
 
 By plane
 
-### [Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria](https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/)
+### [Lake Nasser Cruise, Cairo and Luxor — Group Tour](https://besttraveler.ge/en/tours/egypt-lake-nasser-cruise-cairo-luxor/)
 
-9 days6–14 Dec 2026
+11 days8–18 Jan 2027
 
-9 days in Egypt: a Nile cruise, Abu Simbel, the Giza pyramids and Alexandria.
+11 days in Egypt: Cairo, a Lake Nasser cruise, Abu Simbel and Luxor, with 4 nights on board.
 
-per person6,550 GEL
+per person6,650 GEL
 
 View tour

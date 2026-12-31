@@ -1,12 +1,12 @@
 # Tours in March 2027 — prices and dates
 
-> 28 tours that start in March 2027: flight tours, bus tours and day tours from Georgia. Prices, dates and full day-by-day programmes.
+> 29 tours that start in March 2027: flight tours, bus tours and day tours from Georgia. Prices, dates and full day-by-day programmes.
 
 URL: https://besttraveler.ge/en/tours/march-2027/
 
 # Tours in March 2027
 
-All our tours that start in March 2027: 28 tours abroad and in Georgia, with prices and full programmes.
+All our tours that start in March 2027: 29 tours abroad and in Georgia, with prices and full programmes.
 
 ## Tours in March 2027
 
@@ -14,7 +14,7 @@ By plane
 
 ### [Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria](https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/)
 
-9 days6–14 Dec 2026
+9 days3–11 Jan 2027
 
 9 days in Egypt: a Nile cruise, Abu Simbel, the Giza pyramids and Alexandria.
 
@@ -24,33 +24,9 @@ View tour
 
 By plane
 
-### [Nile Cruise: Luxor, Aswan, Abu Simbel, Hurghada and El Gouna](https://besttraveler.ge/en/tours/nile-cruise-luxor-aswan-hurghada/)
-
-8 days6–13 Dec 2026
-
-8 days in Egypt: a Nile cruise from Luxor to Aswan, plus Hurghada and El Gouna.
-
-per person4,500 GEL
-
-View tour 
-
-By plane
-
-### [Hurghada, Luxor, Port Said and the Suez Canal — 7 Days](https://besttraveler.ge/en/tours/egypt-hurghada-luxor-suez-canal-tour/)
-
-7 days / 6 nights14–20 Dec 2026
-
-7 days in Hurghada: the Suez Canal and Port Said, Hula Hula island, Luxor and the monasteries.
-
-per person6,100 GEL
-
-View tour 
-
-By plane
-
 ### [Lake Nasser Cruise, Cairo and Luxor — Group Tour](https://besttraveler.ge/en/tours/egypt-lake-nasser-cruise-cairo-luxor/)
 
-11 days14–24 Dec 2026
+11 days8–18 Jan 2027
 
 11 days in Egypt: Cairo, a Lake Nasser cruise, Abu Simbel and Luxor, with 4 nights on board.
 
@@ -62,7 +38,7 @@ By plane
 
 ### [Paris, France — 5-Day Group Tour](https://besttraveler.ge/en/tours/paris-france-group-tour/)
 
-5 days22–26 Dec 2026
+5 days12–16 Jan 2027
 
 5 days in Paris: Versailles, the Louvre, Montmartre, the Champs-Élysées and Notre-Dame.
 
@@ -72,9 +48,21 @@ View tour
 
 By plane
 
+### [Hurghada, Luxor, Port Said and the Suez Canal — 7 Days](https://besttraveler.ge/en/tours/egypt-hurghada-luxor-suez-canal-tour/)
+
+7 days / 6 nights18–24 Jan 2027
+
+7 days in Hurghada: the Suez Canal and Port Said, Hula Hula island, Luxor and the monasteries.
+
+per person6,100 GEL
+
+View tour 
+
+By plane
+
 ### [Egypt Tour: Cairo and Alexandria, 5 Days](https://besttraveler.ge/en/tours/egypt-cairo-alexandria-tour/)
 
-5 days / 4 nights24–28 Dec 2026
+5 days / 4 nights21–26 Jan 2027
 
 5 days in Egypt: the Giza pyramids, Saqqara and Alexandria. Three meals a day, 2500 GEL.
 
@@ -91,6 +79,18 @@ By plane
 8 days in Sharm el-Sheikh with unlimited meals, a trip to Petra and optional excursions.
 
 per person3,700 GEL
+
+View tour 
+
+By plane
+
+### [Nile Cruise: Luxor, Aswan, Abu Simbel, Hurghada and El Gouna](https://besttraveler.ge/en/tours/nile-cruise-luxor-aswan-hurghada/)
+
+8 days24–31 Jan 2027
+
+8 days in Egypt: a Nile cruise from Luxor to Aswan, plus Hurghada and El Gouna.
+
+per person4,500 GEL
 
 View tour 
 
@@ -199,6 +199,18 @@ By plane
 North from Madrid: the Basque Country, Cantabria, Asturias and Galicia, Santiago de Compostela and the Alcázar of Segovia.
 
 per person4,500 GEL
+
+View tour 
+
+By plane
+
+### [Barcelona in 4 Days: Gaudí, Montserrat and the Dalí Museum](https://besttraveler.ge/en/tours/barcelona-montserrat-4-day-tour/)
+
+4 days / 3 nights12–15 Mar 2027
+
+A short Barcelona trip: Gaudí's buildings, Montserrat, the Dalí Theatre-Museum and Ciutadella Park.
+
+per person1,800 GEL
 
 View tour 
 
@@ -348,4 +360,4 @@ View tour
 
 ## Tours by month
 
-[December 2026 11](https://besttraveler.ge/en/tours/december-2026/)[January 2027 14](https://besttraveler.ge/en/tours/january-2027/)[February 2027 13](https://besttraveler.ge/en/tours/february-2027/)[April 2027 43](https://besttraveler.ge/en/tours/april-2027/)[May 2027 61](https://besttraveler.ge/en/tours/may-2027/)[June 2027 56](https://besttraveler.ge/en/tours/june-2027/)[July 2027 42](https://besttraveler.ge/en/tours/july-2027/)[August 2027 31](https://besttraveler.ge/en/tours/august-2027/)[September 2027 36](https://besttraveler.ge/en/tours/september-2027/)[October 2027 21](https://besttraveler.ge/en/tours/october-2027/)[New Year tours 2027 12](https://besttraveler.ge/en/tours/new-year-tours-2027/)
+[January 2027 14](https://besttraveler.ge/en/tours/january-2027/)[February 2027 13](https://besttraveler.ge/en/tours/february-2027/)[April 2027 45](https://besttraveler.ge/en/tours/april-2027/)[May 2027 63](https://besttraveler.ge/en/tours/may-2027/)[June 2027 58](https://besttraveler.ge/en/tours/june-2027/)[July 2027 43](https://besttraveler.ge/en/tours/july-2027/)[August 2027 31](https://besttraveler.ge/en/tours/august-2027/)[September 2027 36](https://besttraveler.ge/en/tours/september-2027/)[October 2027 21](https://besttraveler.ge/en/tours/october-2027/)[New Year tours 2027 7](https://besttraveler.ge/en/tours/new-year-tours-2027/)

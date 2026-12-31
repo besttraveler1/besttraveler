@@ -8,9 +8,9 @@ URL: https://besttraveler.ge/en/destinations/spain/
 
 Group tours to Spain: Barcelona, Andalusia, the Madrid region, and trips that add Portugal or Andorra.
 
-- 7 tours
-- from 4500 ₾
-- 8–10 days
+- 8 tours
+- from 1800 ₾
+- 4–10 days
 - Next: 27 Jan – 3 Feb 2027
 
 ## Tours to Spain
@@ -77,6 +77,18 @@ View tour
 
 By plane
 
+### [Barcelona in 4 Days: Gaudí, Montserrat and the Dalí Museum](https://besttraveler.ge/en/tours/barcelona-montserrat-4-day-tour/)
+
+4 days / 3 nights12–15 Mar 2027
+
+A short Barcelona trip: Gaudí's buildings, Montserrat, the Dalí Theatre-Museum and Ciutadella Park.
+
+per person1,800 GEL
+
+View tour 
+
+By plane
+
 ### [Spain, France and Andorra — 10-Day Tour from Barcelona](https://besttraveler.ge/en/tours/spain-france-andorra-tour-from-barcelona/)
 
 10 days28 Mar – 4 Apr 2027
@@ -103,11 +115,11 @@ View tour
 
 **How much do tours to spain cost?**
 
-Our tours start from 4,500 GEL per person. The exact price and what it includes are on each tour page.
+Our tours start from 1,800 GEL per person. The exact price and what it includes are on each tour page.
 
 **How long are the tours?**
 
-The tours last from 8 to 10 days.
+The tours last from 4 to 10 days.
 
 **How do I book a tour?**
 

@@ -134,7 +134,7 @@ URL: https://besttraveler.ge/ru/blog/kogda-luchshe-ekhat-v-gruziyu/
 
 ### [Однодневный тур в Гудаури: свободное время на горнолыжном курорте](https://besttraveler.ge/ru/tury/gudauri-zimoy-odnodnevnyy-tur/)
 
-1 день12 декабря 2026
+1 день9 января 2027
 
 Один день в Гудаури: свободное время на горнолыжном курорте, канатные дороги и снежные виды.
 

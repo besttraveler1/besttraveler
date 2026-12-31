@@ -137,7 +137,7 @@ URL: https://besttraveler.ge/ka/blogi/ra-ar-unda-dagavitsqdet-mogzaurobamde/
 
 ### [პარიზი, საფრანგეთი — 5-დღიანი ჯგუფური ტური](https://besttraveler.ge/ka/turebi/parizi-saprangeti-jgupuri-turi/)
 
-5 დღე22–26 დეკემბერი 2026
+5 დღე12–16 იანვარი 2027
 
 5 დღე პარიზში: ვერსალი, ლუვრი, მონმარტრი, შანზ-ელიზე და ნოტრ-დამი.
 
@@ -149,7 +149,7 @@ URL: https://besttraveler.ge/ka/blogi/ra-ar-unda-dagavitsqdet-mogzaurobamde/
 
 ### [ეგვიპტის ტური: კაირო და ალექსანდრია, 5 დღე](https://besttraveler.ge/ka/turebi/egvipte-kairo-aleksandria-turi/)
 
-5 დღე / 4 ღამე24–28 დეკემბერი 2026
+5 დღე / 4 ღამე21–26 იანვარი 2027
 
 5 დღე ეგვიპტეში: გიზას პირამიდები, საკარა და ალექსანდრია. 3-ჯერადი კვება, 2500 ლარი.
 

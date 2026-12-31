@@ -162,6 +162,18 @@ URL: https://besttraveler.ge/ka/turebi/bulgaretis-turi-nesebari-plovdivi-sofia/
 
 ავიატური
 
+### [სოფია, ბულგარეთი: რილას მონასტერი და ბოიანას ეკლესია — 14–18 მაისი](https://besttraveler.ge/ka/turebi/sofia-rilas-monasteri-5-dghe/)
+
+5 დღე / 4 ღამე14–18 მაისი 2027
+
+5 დღე სოფიაში: ალექსანდრე ნეველის ტაძარი, ვიტოშას ბულვარი, რილას მონასტერი, ბოიანას ეკლესია და წმ. გიორგის როტონდა.
+
+ერთ ადამიანზე1 100 ლარი
+
+ტურის ნახვა 
+
+ავიატური
+
 ### [ვარნა, ბულგარეთი — 4-დღიანი ტური ერევნიდან ფრენით](https://besttraveler.ge/ka/turebi/bulgareti-varna-4-dghiani-turi/)
 
 4 დღე / 3 ღამე24–27 ივნისი 2027
@@ -174,21 +186,9 @@ URL: https://besttraveler.ge/ka/turebi/bulgaretis-turi-nesebari-plovdivi-sofia/
 
 ავიატური
 
-### [საფრანგეთი: ელზასი და პარიზი — ჯგუფური ტური ქუთაისიდან](https://besttraveler.ge/ka/turebi/saprangeti-elzasi-parizi-turi/)
-
-8 დღე / 7 ღამე1–8 დეკემბერი 2026
-
-8 დღე: რეიმსი, მეცი, სტრასბურგი, ელზასის სოფლები, კოლმარი და პარიზი.
-
-ერთ ადამიანზე4 200 ლარი
-
-ტურის ნახვა 
-
-ავიატური
-
 ### [ნილოსის კრუიზი: კაირო, ლუქსორი, ასუანი, აბუ-სიმბელი, ალექსანდრია](https://besttraveler.ge/ka/turebi/nilosis-kruizi-kairo-luksori-aleksandria/)
 
-9 დღე6–14 დეკემბერი 2026
+9 დღე3–11 იანვარი 2027
 
 9 დღე ეგვიპტეში: კრუიზი ნილოსზე, აბუ-სიმბელი, გიზას პირამიდები და ალექსანდრია.
 

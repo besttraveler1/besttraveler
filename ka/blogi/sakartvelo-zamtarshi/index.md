@@ -96,7 +96,7 @@ URL: https://besttraveler.ge/ka/blogi/sakartvelo-zamtarshi/
 
 ### [გუდაურის ერთდღიანი ტური: თავისუფალი დრო სათხილამურო კურორტზე](https://besttraveler.ge/ka/turebi/gudauri-zamtarshi-ertdghiani-turi/)
 
-1 დღე12 დეკემბერი 2026
+1 დღე9 იანვარი 2027
 
 ერთი დღე გუდაურში: თავისუფალი დრო სათხილამურო კურორტზე, სრიალი, საბაგიროები და თოვლიანი ხედები.
 

@@ -148,18 +148,6 @@ Dates
 
 By plane
 
-### [Bari and Puglia, Italy — New Year Group Tour via Yerevan](https://besttraveler.ge/en/tours/italy-bari-puglia-new-year-tour/)
-
-5 days8–12 Dec 2026
-
-5 days in Puglia: Bari, Monopoli, Polignano a Mare, Alberobello and Matera. Flight from Yerevan.
-
-per person2,600 GEL
-
-View tour 
-
-By plane
-
 ### [Morocco Group Tour with a Stop in Rome](https://besttraveler.ge/en/tours/morocco-group-tour-via-rome/)
 
 10 days / 9 nights8–17 Jan 2027
@@ -179,5 +167,17 @@ By plane
 4 days in Venice during the carnival: San Marco, the Doge's Palace, Murano and Burano.
 
 per person1,500 GEL
+
+View tour 
+
+By plane
+
+### [Tuscany, Elba and San Marino — 10-Day Tour of Italy](https://besttraveler.ge/en/tours/tuscany-elba-san-marino-tour/)
+
+10 days / 9 nights15–24 Feb 2027
+
+Tuscan towns, the Saturnia hot springs, Elba island and San Marino — 10 days.
+
+per person4,500 GEL
 
 View tour

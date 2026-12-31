@@ -22,7 +22,7 @@ URL: https://besttraveler.ge/ka/turebi/italia-bari-apulia-saakhaltslo-turi/
 
 ხანგრძლივობა5 დღე
 
-უახლოესი გასვლა8–12 დეკემბერი 2026
+თარიღებიმოთხოვნით
 
 გასვლაერევანი (EVN)
 
@@ -104,7 +104,7 @@ URL: https://besttraveler.ge/ka/turebi/italia-bari-apulia-saakhaltslo-turi/
 
 **როდის არის გასვლა?**
 
-უახლოესი თარიღები: 8–12 დეკემბერი 2026. თავისუფალი ადგილები დააზუსტეთ ტელეფონით ან WhatsApp-ით.
+თარიღებსა და თავისუფალ ადგილებს გეტყვით ტელეფონით ან WhatsApp-ით.
 
 **რა შედის ფასში?**
 
@@ -122,7 +122,7 @@ URL: https://besttraveler.ge/ka/turebi/italia-bari-apulia-saakhaltslo-turi/
 
 თარიღები
 
-- 8–12 დეკემბერი 2026
+თარიღები — მოთხოვნით
 
 - ავიაბილეთები ერევანი–ბარი–ერევანი
 - ხელბარგი 10 კგ (40×30×20 სმ)

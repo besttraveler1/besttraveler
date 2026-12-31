@@ -15,7 +15,7 @@ Photo: [Alexey Okhrimenko](https://commons.wikimedia.org/wiki/File:Gudauri_Ski_R
 
 Duration1 day
 
-Next departure12 Dec 2026 +6
+Next departure9 Jan 2027 +2
 
 DepartureTbilisi, 08:00
 
@@ -59,7 +59,7 @@ The tour costs 60 GEL per person.
 
 **When does the tour leave?**
 
-Next dates: 12 Dec 2026, 20 Dec 2026, 26 Dec 2026, 29 Dec 2026, 9 Jan 2027, 17 Jan 2027. Please check free places by phone or WhatsApp.
+Next dates: 9 Jan 2027, 17 Jan 2027, 23 Jan 2027. Please check free places by phone or WhatsApp.
 
 **What is included in the price?**
 
@@ -75,10 +75,6 @@ Price: 60 GELper person:
 
 Dates
 
-- 12 Dec 2026
-- 20 Dec 2026
-- 26 Dec 2026
-- 29 Dec 2026
 - 9 Jan 2027
 - 17 Jan 2027
 - 23 Jan 2027
@@ -97,7 +93,7 @@ Day tour
 
 ### [Javakheti Lakes Tour: Paravani, Poka, Saghamo, Gorelovka](https://besttraveler.ge/en/tours/javakheti-lakes-paravani-tour/)
 
-1 day6 Dec 2026
+1 day10 Jan 2027
 
 Paravani and Saghamo lakes, the Poka monasteries, Gorelovka and the Madatapa reserve.
 

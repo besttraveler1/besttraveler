@@ -8,24 +8,12 @@ URL: https://besttraveler.ge/en/destinations/italy/
 
 Group tours to Italy: Rome, Venice, Tuscany, Sicily, the Amalfi Coast and southern Italy.
 
-- 17 tours
+- 19 tours
 - from 1500 ₾
 - 4–10 days
-- Next: 8–12 Dec 2026
+- Next: 23–26 Jan 2027
 
 ## Tours to Italy
-
-By plane
-
-### [Bari and Puglia, Italy — New Year Group Tour via Yerevan](https://besttraveler.ge/en/tours/italy-bari-puglia-new-year-tour/)
-
-5 days8–12 Dec 2026
-
-5 days in Puglia: Bari, Monopoli, Polignano a Mare, Alberobello and Matera. Flight from Yerevan.
-
-per person2,600 GEL
-
-View tour 
 
 By plane
 
@@ -60,6 +48,18 @@ By plane
 Tuscan towns, the Saturnia hot springs, Elba island and San Marino — 10 days.
 
 per person4,500 GEL
+
+View tour 
+
+By plane
+
+### [Milan and Lake Como — 4-Day Tour from Kutaisi](https://besttraveler.ge/en/tours/milan-lake-como-4-day-tour/)
+
+4 days / 3 nights2–5 Apr 2027
+
+A short break in Milan and on Lake Como: the Duomo, Sforzesco Castle, the Navigli, and Como, Bellagio and Varenna by boat.
+
+per person1,550 GEL
 
 View tour 
 
@@ -149,6 +149,18 @@ View tour
 
 By plane
 
+### [Milan, Lake Como, Bergamo and Verona — 6-Day Tour from Kutaisi](https://besttraveler.ge/en/tours/italy-tour-milan-lake-como-bergamo-verona/)
+
+6 days / 5 nights4–9 Jun 2027
+
+Milan, Lake Como by boat (Como, Bellagio, Varenna), Bergamo's Upper Town and Verona in 6 days.
+
+per person2,500 GEL
+
+View tour 
+
+By plane
+
 ### [Northern Italy Tour: Bergamo, Lake Iseo, Lake Garda, Verona](https://besttraveler.ge/en/tours/northern-italy-tour-bergamo-garda-verona/)
 
 10 days / 9 nights7–16 Jun 2027
@@ -216,6 +228,18 @@ By plane
 Four cities of northern Italy by train: Venice, Padua, Verona and Milan.
 
 per person2,500 GEL
+
+View tour 
+
+By plane
+
+### [Bari and Puglia, Italy — New Year Group Tour via Yerevan](https://besttraveler.ge/en/tours/italy-bari-puglia-new-year-tour/)
+
+5 daysItaly
+
+5 days in Puglia: Bari, Monopoli, Polignano a Mare, Alberobello and Matera. Flight from Yerevan.
+
+per person2,600 GEL
 
 View tour 
 

@@ -33,7 +33,7 @@ Photo: [Roman Kraft](https://commons.wikimedia.org/w/index.php?curid=49811814), 
 
 Duration8 days / 7 nights
 
-Next departure15–22 Dec 2026
+DatesOn request
 
 DepartureKutaisi (KUT)
 
@@ -146,7 +146,7 @@ The tour costs 4,200 GEL per person. The deposit to book is 900 GEL.
 
 **When does the tour leave?**
 
-Next dates: 15–22 Dec 2026. Please check free places by phone or WhatsApp.
+We will tell you the dates and free places by phone or WhatsApp.
 
 **What is included in the price?**
 
@@ -164,7 +164,7 @@ Deposit to book: 900 GEL
 
 Dates
 
-- 15–22 Dec 2026
+Dates on request
 
 - Return flights Kutaisi–Frankfurt-Hahn–Kutaisi
 - Hand luggage 10 kg (40×30×20 cm)
@@ -179,21 +179,9 @@ Dates
 
 By plane
 
-### [France: Alsace and Paris — Group Tour from Kutaisi](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
-
-8 days / 7 nights1–8 Dec 2026
-
-8 days: Reims, Metz, Strasbourg, Alsace villages, Colmar and Paris.
-
-per person4,200 GEL
-
-View tour 
-
-By plane
-
 ### [Paris, France — 5-Day Group Tour](https://besttraveler.ge/en/tours/paris-france-group-tour/)
 
-5 days22–26 Dec 2026
+5 days12–16 Jan 2027
 
 5 days in Paris: Versailles, the Louvre, Montmartre, the Champs-Élysées and Notre-Dame.
 
@@ -210,5 +198,17 @@ By plane
 Castles and abbeys of Burgundy, Dijon, Beaune and the waterfalls of Franche-Comté in 8 days.
 
 per person4,500 GEL
+
+View tour 
+
+By plane
+
+### [Netherlands and Germany: Tulip Festival — 8-Day Tour](https://besttraveler.ge/en/tours/netherlands-tulip-festival-tour/)
+
+8 days18–25 Mar 2027
+
+The tulip festival, Dutch castles, windmills and Amsterdam — 8 days.
+
+per person4,100 GEL
 
 View tour

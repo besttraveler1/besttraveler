@@ -145,7 +145,7 @@ URL: https://besttraveler.ge/ru/blog/dengi-za-granitsey-karty-nalichnye/
 
 ### [Франция: Эльзас и Париж — групповой тур из Кутаиси](https://besttraveler.ge/ru/tury/frantsiya-elzas-parizh-tur/)
 
-8 дней / 7 ночей1–8 декабря 2026
+8 дней / 7 ночей21–28 июня 2027
 
 8 дней: Реймс, Мец, Страсбург, деревни Эльзаса, Кольмар и Париж.
 

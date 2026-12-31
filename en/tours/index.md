@@ -12,21 +12,9 @@ Every besttraveler tour on one page: flight tours abroad, bus tours to Turkey an
 
 By plane
 
-### [France: Alsace and Paris — Group Tour from Kutaisi](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
-
-8 days / 7 nights1–8 Dec 2026
-
-8 days: Reims, Metz, Strasbourg, Alsace villages, Colmar and Paris.
-
-per person4,200 GEL
-
-View tour 
-
-By plane
-
 ### [Nile Cruise: Cairo, Luxor, Aswan, Abu Simbel and Alexandria](https://besttraveler.ge/en/tours/nile-cruise-cairo-luxor-alexandria/)
 
-9 days6–14 Dec 2026
+9 days3–11 Jan 2027
 
 9 days in Egypt: a Nile cruise, Abu Simbel, the Giza pyramids and Alexandria.
 
@@ -36,109 +24,13 @@ View tour
 
 By plane
 
-### [Nile Cruise: Luxor, Aswan, Abu Simbel, Hurghada and El Gouna](https://besttraveler.ge/en/tours/nile-cruise-luxor-aswan-hurghada/)
-
-8 days6–13 Dec 2026
-
-8 days in Egypt: a Nile cruise from Luxor to Aswan, plus Hurghada and El Gouna.
-
-per person4,500 GEL
-
-View tour 
-
-Day tour
-
-### [Javakheti Lakes Tour: Paravani, Poka, Saghamo, Gorelovka](https://besttraveler.ge/en/tours/javakheti-lakes-paravani-tour/)
-
-1 day6 Dec 2026
-
-Paravani and Saghamo lakes, the Poka monasteries, Gorelovka and the Madatapa reserve.
-
-per person65 GEL
-
-View tour 
-
-By plane
-
-### [Bari and Puglia, Italy — New Year Group Tour via Yerevan](https://besttraveler.ge/en/tours/italy-bari-puglia-new-year-tour/)
-
-5 days8–12 Dec 2026
-
-5 days in Puglia: Bari, Monopoli, Polignano a Mare, Alberobello and Matera. Flight from Yerevan.
-
-per person2,600 GEL
-
-View tour 
-
-Day tour
-
-### [Gudauri Day Trip: Free Time at the Ski Resort](https://besttraveler.ge/en/tours/gudauri-ski-day-trip-from-tbilisi/)
-
-1 day12 Dec 2026
-
-A day in Gudauri: free time at the ski resort for skiing, cable cars and snowy views.
-
-per person60 GEL
-
-View tour 
-
-By plane
-
-### [Hurghada, Luxor, Port Said and the Suez Canal — 7 Days](https://besttraveler.ge/en/tours/egypt-hurghada-luxor-suez-canal-tour/)
-
-7 days / 6 nights14–20 Dec 2026
-
-7 days in Hurghada: the Suez Canal and Port Said, Hula Hula island, Luxor and the monasteries.
-
-per person6,100 GEL
-
-View tour 
-
-By plane
-
 ### [Lake Nasser Cruise, Cairo and Luxor — Group Tour](https://besttraveler.ge/en/tours/egypt-lake-nasser-cruise-cairo-luxor/)
 
-11 days14–24 Dec 2026
+11 days8–18 Jan 2027
 
 11 days in Egypt: Cairo, a Lake Nasser cruise, Abu Simbel and Luxor, with 4 nights on board.
 
 per person6,650 GEL
-
-View tour 
-
-By plane
-
-### [New Year Tour: Alsace, Germany and Luxembourg — 15–22 December](https://besttraveler.ge/en/tours/new-year-tour-alsace-germany-luxembourg/)
-
-8 days / 7 nights15–22 Dec 2026
-
-Alsace and Germany at New Year: Strasbourg, Colmar, Alsace villages, Freiburg, Heidelberg, Rothenburg and Luxembourg.
-
-per person4,200 GEL
-
-View tour 
-
-By plane
-
-### [Paris, France — 5-Day Group Tour](https://besttraveler.ge/en/tours/paris-france-group-tour/)
-
-5 days22–26 Dec 2026
-
-5 days in Paris: Versailles, the Louvre, Montmartre, the Champs-Élysées and Notre-Dame.
-
-per person2,500 GEL
-
-View tour 
-
-By plane
-
-### [Egypt Tour: Cairo and Alexandria, 5 Days](https://besttraveler.ge/en/tours/egypt-cairo-alexandria-tour/)
-
-5 days / 4 nights24–28 Dec 2026
-
-5 days in Egypt: the Giza pyramids, Saqqara and Alexandria. Three meals a day, 2500 GEL.
-
-per person2,500 GEL
 
 View tour 
 
@@ -178,6 +70,66 @@ per person8,500 GEL
 
 View tour 
 
+Day tour
+
+### [Gudauri Day Trip: Free Time at the Ski Resort](https://besttraveler.ge/en/tours/gudauri-ski-day-trip-from-tbilisi/)
+
+1 day9 Jan 2027
+
+A day in Gudauri: free time at the ski resort for skiing, cable cars and snowy views.
+
+per person60 GEL
+
+View tour 
+
+Day tour
+
+### [Javakheti Lakes Tour: Paravani, Poka, Saghamo, Gorelovka](https://besttraveler.ge/en/tours/javakheti-lakes-paravani-tour/)
+
+1 day10 Jan 2027
+
+Paravani and Saghamo lakes, the Poka monasteries, Gorelovka and the Madatapa reserve.
+
+per person65 GEL
+
+View tour 
+
+By plane
+
+### [Paris, France — 5-Day Group Tour](https://besttraveler.ge/en/tours/paris-france-group-tour/)
+
+5 days12–16 Jan 2027
+
+5 days in Paris: Versailles, the Louvre, Montmartre, the Champs-Élysées and Notre-Dame.
+
+per person2,500 GEL
+
+View tour 
+
+By plane
+
+### [Hurghada, Luxor, Port Said and the Suez Canal — 7 Days](https://besttraveler.ge/en/tours/egypt-hurghada-luxor-suez-canal-tour/)
+
+7 days / 6 nights18–24 Jan 2027
+
+7 days in Hurghada: the Suez Canal and Port Said, Hula Hula island, Luxor and the monasteries.
+
+per person6,100 GEL
+
+View tour 
+
+By plane
+
+### [Egypt Tour: Cairo and Alexandria, 5 Days](https://besttraveler.ge/en/tours/egypt-cairo-alexandria-tour/)
+
+5 days / 4 nights21–26 Jan 2027
+
+5 days in Egypt: the Giza pyramids, Saqqara and Alexandria. Three meals a day, 2500 GEL.
+
+per person2,500 GEL
+
+View tour 
+
 By plane
 
 ### [Venice Carnival 2027 — 4-Day Tour of Italy](https://besttraveler.ge/en/tours/venice-carnival-tour/)
@@ -199,6 +151,18 @@ By plane
 8 days in Sharm el-Sheikh with unlimited meals, a trip to Petra and optional excursions.
 
 per person3,700 GEL
+
+View tour 
+
+By plane
+
+### [Nile Cruise: Luxor, Aswan, Abu Simbel, Hurghada and El Gouna](https://besttraveler.ge/en/tours/nile-cruise-luxor-aswan-hurghada/)
+
+8 days24–31 Jan 2027
+
+8 days in Egypt: a Nile cruise from Luxor to Aswan, plus Hurghada and El Gouna.
+
+per person4,500 GEL
 
 View tour 
 
@@ -331,6 +295,18 @@ By plane
 North from Madrid: the Basque Country, Cantabria, Asturias and Galicia, Santiago de Compostela and the Alcázar of Segovia.
 
 per person4,500 GEL
+
+View tour 
+
+By plane
+
+### [Barcelona in 4 Days: Gaudí, Montserrat and the Dalí Museum](https://besttraveler.ge/en/tours/barcelona-montserrat-4-day-tour/)
+
+4 days / 3 nights12–15 Mar 2027
+
+A short Barcelona trip: Gaudí's buildings, Montserrat, the Dalí Theatre-Museum and Ciutadella Park.
+
+per person1,800 GEL
 
 View tour 
 
@@ -475,6 +451,18 @@ Day tour
 Mamkoda monastery, a bear shelter, Tskhvarichamia, the Kor-Shevardeni tower and Sioni Lake.
 
 per person60 GEL
+
+View tour 
+
+By plane
+
+### [Milan and Lake Como — 4-Day Tour from Kutaisi](https://besttraveler.ge/en/tours/milan-lake-como-4-day-tour/)
+
+4 days / 3 nights2–5 Apr 2027
+
+A short break in Milan and on Lake Como: the Duomo, Sforzesco Castle, the Navigli, and Como, Bellagio and Varenna by boat.
+
+per person1,550 GEL
 
 View tour 
 
@@ -778,6 +766,18 @@ per person2,500 GEL
 
 View tour 
 
+By plane
+
+### [Sofia, Bulgaria: Rila Monastery and Boyana Church — 14–18 May](https://besttraveler.ge/en/tours/sofia-rila-monastery-5-day-tour/)
+
+5 days / 4 nights14–18 May 2027
+
+5 days in Sofia: Alexander Nevsky Cathedral, Vitosha Boulevard, Rila Monastery, Boyana Church and the Rotunda of St George.
+
+per person1,100 GEL
+
+View tour 
+
 By bus
 
 ### [Racha 2-Day Tour: Tskhrajvari, Shaori, Nikortsminda, Utsera, Ghebi](https://besttraveler.ge/en/tours/racha-shaori-nikortsminda-tour/)
@@ -1006,6 +1006,18 @@ per person4,500 GEL
 
 View tour 
 
+By plane
+
+### [Milan, Lake Como, Bergamo and Verona — 6-Day Tour from Kutaisi](https://besttraveler.ge/en/tours/italy-tour-milan-lake-como-bergamo-verona/)
+
+6 days / 5 nights4–9 Jun 2027
+
+Milan, Lake Como by boat (Como, Bellagio, Varenna), Bergamo's Upper Town and Verona in 6 days.
+
+per person2,500 GEL
+
+View tour 
+
 Day tour
 
 ### [Tabatskuri Lake Tour: Tskhratskaro Pass, Timotesubani](https://besttraveler.ge/en/tours/tabatskuri-lake-tour/)
@@ -1159,6 +1171,18 @@ Day tour
 A hike in Lagodekhi Reserve to the Ninoskhevi waterfall, 8.3 km one way.
 
 per person60 GEL
+
+View tour 
+
+By plane
+
+### [France: Alsace and Paris — Group Tour from Kutaisi](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
+
+8 days / 7 nights21–28 Jun 2027
+
+8 days: Reims, Metz, Strasbourg, Alsace villages, Colmar and Paris.
+
+per person4,200 GEL
 
 View tour 
 
@@ -1380,6 +1404,18 @@ View tour
 
 By plane
 
+### [Bari and Puglia, Italy — New Year Group Tour via Yerevan](https://besttraveler.ge/en/tours/italy-bari-puglia-new-year-tour/)
+
+5 daysItaly
+
+5 days in Puglia: Bari, Monopoli, Polignano a Mare, Alberobello and Matera. Flight from Yerevan.
+
+per person2,600 GEL
+
+View tour 
+
+By plane
+
 ### [Greece: Thessaloniki, Meteora and Athens — 8-Day Tour](https://besttraveler.ge/en/tours/greece-thessaloniki-meteora-athens-tour/)
 
 8 daysGreece
@@ -1387,6 +1423,18 @@ By plane
 Thessaloniki, the Meteora monasteries, Athens and Aegina island — 8 days in Greece.
 
 per person2,100 GEL
+
+View tour 
+
+By plane
+
+### [New Year Tour: Alsace, Germany and Luxembourg — 15–22 December](https://besttraveler.ge/en/tours/new-year-tour-alsace-germany-luxembourg/)
+
+8 days / 7 nightsFrance, Germany, Luxembourg
+
+Alsace and Germany at New Year: Strasbourg, Colmar, Alsace villages, Freiburg, Heidelberg, Rothenburg and Luxembourg.
+
+per person4,200 GEL
 
 View tour 
 
@@ -1636,4 +1684,4 @@ Nothing found
 
 [Tour calendar](https://besttraveler.ge/en/tour-calendar/)
 
-[December 2026 11](https://besttraveler.ge/en/tours/december-2026/)[January 2027 14](https://besttraveler.ge/en/tours/january-2027/)[February 2027 13](https://besttraveler.ge/en/tours/february-2027/)[March 2027 28](https://besttraveler.ge/en/tours/march-2027/)[April 2027 43](https://besttraveler.ge/en/tours/april-2027/)[May 2027 61](https://besttraveler.ge/en/tours/may-2027/)[June 2027 56](https://besttraveler.ge/en/tours/june-2027/)[July 2027 42](https://besttraveler.ge/en/tours/july-2027/)[August 2027 31](https://besttraveler.ge/en/tours/august-2027/)[September 2027 36](https://besttraveler.ge/en/tours/september-2027/)[October 2027 21](https://besttraveler.ge/en/tours/october-2027/)[New Year tours 2027 12](https://besttraveler.ge/en/tours/new-year-tours-2027/)
+[January 2027 14](https://besttraveler.ge/en/tours/january-2027/)[February 2027 13](https://besttraveler.ge/en/tours/february-2027/)[March 2027 29](https://besttraveler.ge/en/tours/march-2027/)[April 2027 45](https://besttraveler.ge/en/tours/april-2027/)[May 2027 63](https://besttraveler.ge/en/tours/may-2027/)[June 2027 58](https://besttraveler.ge/en/tours/june-2027/)[July 2027 43](https://besttraveler.ge/en/tours/july-2027/)[August 2027 31](https://besttraveler.ge/en/tours/august-2027/)[September 2027 36](https://besttraveler.ge/en/tours/september-2027/)[October 2027 21](https://besttraveler.ge/en/tours/october-2027/)[New Year tours 2027 7](https://besttraveler.ge/en/tours/new-year-tours-2027/)

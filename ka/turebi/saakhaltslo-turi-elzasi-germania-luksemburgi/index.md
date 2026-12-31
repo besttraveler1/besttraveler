@@ -33,7 +33,7 @@ URL: https://besttraveler.ge/ka/turebi/saakhaltslo-turi-elzasi-germania-luksembu
 
 ხანგრძლივობა8 დღე / 7 ღამე
 
-უახლოესი გასვლა15–22 დეკემბერი 2026
+თარიღებიმოთხოვნით
 
 გასვლაქუთაისი (KUT)
 
@@ -146,7 +146,7 @@ URL: https://besttraveler.ge/ka/turebi/saakhaltslo-turi-elzasi-germania-luksembu
 
 **როდის არის გასვლა?**
 
-უახლოესი თარიღები: 15–22 დეკემბერი 2026. თავისუფალი ადგილები დააზუსტეთ ტელეფონით ან WhatsApp-ით.
+თარიღებსა და თავისუფალ ადგილებს გეტყვით ტელეფონით ან WhatsApp-ით.
 
 **რა შედის ფასში?**
 
@@ -164,7 +164,7 @@ URL: https://besttraveler.ge/ka/turebi/saakhaltslo-turi-elzasi-germania-luksembu
 
 თარიღები
 
-- 15–22 დეკემბერი 2026
+თარიღები — მოთხოვნით
 
 - ორმხრივი ავიაბილეთები ქუთაისი–ფრანკფურტ-ჰანი–ქუთაისი
 - ხელბარგი 10 კგ (40×30×20 სმ)
@@ -179,21 +179,9 @@ URL: https://besttraveler.ge/ka/turebi/saakhaltslo-turi-elzasi-germania-luksembu
 
 ავიატური
 
-### [საფრანგეთი: ელზასი და პარიზი — ჯგუფური ტური ქუთაისიდან](https://besttraveler.ge/ka/turebi/saprangeti-elzasi-parizi-turi/)
-
-8 დღე / 7 ღამე1–8 დეკემბერი 2026
-
-8 დღე: რეიმსი, მეცი, სტრასბურგი, ელზასის სოფლები, კოლმარი და პარიზი.
-
-ერთ ადამიანზე4 200 ლარი
-
-ტურის ნახვა 
-
-ავიატური
-
 ### [პარიზი, საფრანგეთი — 5-დღიანი ჯგუფური ტური](https://besttraveler.ge/ka/turebi/parizi-saprangeti-jgupuri-turi/)
 
-5 დღე22–26 დეკემბერი 2026
+5 დღე12–16 იანვარი 2027
 
 5 დღე პარიზში: ვერსალი, ლუვრი, მონმარტრი, შანზ-ელიზე და ნოტრ-დამი.
 
@@ -210,5 +198,17 @@ URL: https://besttraveler.ge/ka/turebi/saakhaltslo-turi-elzasi-germania-luksembu
 ბურგუნდიის ციხეები და სააბატოები, დიჟონი, ბონი და ფრანშ-კონტეს ჩანჩქერები — 8 დღე.
 
 ერთ ადამიანზე4 500 ლარი
+
+ტურის ნახვა 
+
+ავიატური
+
+### [ნიდერლანდები და გერმანია: ტიტების ფესტივალი — 8-დღიანი ტური](https://besttraveler.ge/ka/turebi/niderlandebi-titebis-festivali-turi/)
+
+8 დღე18–25 მარტი 2027
+
+ტიტების ფესტივალი, ჰოლანდიური ციხეები, ქარის წისქვილები და ამსტერდამი — 8 დღე.
+
+ერთ ადამიანზე4 100 ლარი
 
 ტურის ნახვა

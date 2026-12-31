@@ -109,7 +109,7 @@ URL: https://besttraveler.ge/ka/blogi/egviptis-viza-kartvelebistvis/
 
 ### [ეგვიპტის ტური: კაირო და ალექსანდრია, 5 დღე](https://besttraveler.ge/ka/turebi/egvipte-kairo-aleksandria-turi/)
 
-5 დღე / 4 ღამე24–28 დეკემბერი 2026
+5 დღე / 4 ღამე21–26 იანვარი 2027
 
 5 დღე ეგვიპტეში: გიზას პირამიდები, საკარა და ალექსანდრია. 3-ჯერადი კვება, 2500 ლარი.
 
@@ -121,7 +121,7 @@ URL: https://besttraveler.ge/ka/blogi/egviptis-viza-kartvelebistvis/
 
 ### [ჰურგადა, ლუქსორი, პორტ-საიდი და სუეცის არხი — 7 დღე](https://besttraveler.ge/ka/turebi/egvipte-hurgada-luksori-suetsis-arkhi/)
 
-7 დღე / 6 ღამე14–20 დეკემბერი 2026
+7 დღე / 6 ღამე18–24 იანვარი 2027
 
 7 დღე ჰურგადაში: სუეცის არხი და პორტ-საიდი, ჰულა-ჰულას კუნძული, ლუქსორი და მონასტრები.
 
@@ -133,7 +133,7 @@ URL: https://besttraveler.ge/ka/blogi/egviptis-viza-kartvelebistvis/
 
 ### [ნასერის ტბის კრუიზი, კაირო და ლუქსორი — ჯგუფური ტური](https://besttraveler.ge/ka/turebi/egvipte-naseris-tbis-kruizi/)
 
-11 დღე14–24 დეკემბერი 2026
+11 დღე8–18 იანვარი 2027
 
 11 დღე ეგვიპტეში: კაირო, კრუიზი ნასერის ტბაზე, აბუ-სიმბელი და ლუქსორი, 4 ღამე ლაინერზე.
 
@@ -145,7 +145,7 @@ URL: https://besttraveler.ge/ka/blogi/egviptis-viza-kartvelebistvis/
 
 ### [ნილოსის კრუიზი: ლუქსორი, ასუანი, აბუ-სიმბელი, ჰურგადა და ელ-გუნა](https://besttraveler.ge/ka/turebi/nilosis-kruizi-luksori-asuani-hurgada/)
 
-8 დღე6–13 დეკემბერი 2026
+8 დღე24–31 იანვარი 2027
 
 8 დღე ეგვიპტეში: კრუიზი ნილოსზე ლუქსორიდან ასუანამდე, ჰურგადა და ელ-გუნა.
 

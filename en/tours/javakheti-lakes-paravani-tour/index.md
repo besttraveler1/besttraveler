@@ -19,7 +19,7 @@ Photo: [Jelger Groeneveld](https://commons.wikimedia.org/wiki/File:Paravani_Lake
 
 Duration1 day
 
-Next departure6 Dec 2026 +17
+Next departure10 Jan 2027 +15
 
 DepartureTbilisi, 07:00
 
@@ -61,7 +61,7 @@ The tour costs 65 GEL per person.
 
 **When does the tour leave?**
 
-Next dates: 6 Dec 2026, 19 Dec 2026, 10 Jan 2027, 23 Jan 2027, 20 Feb 2027, 11 Apr 2027. Please check free places by phone or WhatsApp.
+Next dates: 10 Jan 2027, 23 Jan 2027, 20 Feb 2027, 11 Apr 2027, 25 Apr 2027, 1 May 2027. Please check free places by phone or WhatsApp.
 
 **What is included in the price?**
 
@@ -77,8 +77,6 @@ Price: 65 GELper person:
 
 Dates
 
-- 6 Dec 2026
-- 19 Dec 2026
 - 10 Jan 2027
 - 23 Jan 2027
 - 20 Feb 2027
@@ -110,7 +108,7 @@ Day tour
 
 ### [Gudauri Day Trip: Free Time at the Ski Resort](https://besttraveler.ge/en/tours/gudauri-ski-day-trip-from-tbilisi/)
 
-1 day12 Dec 2026
+1 day9 Jan 2027
 
 A day in Gudauri: free time at the ski resort for skiing, cable cars and snowy views.
 

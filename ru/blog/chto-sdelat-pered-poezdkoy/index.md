@@ -137,7 +137,7 @@ URL: https://besttraveler.ge/ru/blog/chto-sdelat-pered-poezdkoy/
 
 ### [Париж, Франция — групповой тур на 5 дней](https://besttraveler.ge/ru/tury/parizh-frantsiya-gruppovoy-tur/)
 
-5 дней22–26 декабря 2026
+5 дней12–16 января 2027
 
 5 дней в Париже: Версаль, Лувр, Монмартр, Елисейские Поля и Нотр-Дам.
 
@@ -149,7 +149,7 @@ URL: https://besttraveler.ge/ru/blog/chto-sdelat-pered-poezdkoy/
 
 ### [Тур в Египет: Каир и Александрия, 5 дней](https://besttraveler.ge/ru/tury/egipet-kair-aleksandriya-tur/)
 
-5 дней / 4 ночи24–28 декабря 2026
+5 дней / 4 ночи21–26 января 2027
 
 5 дней в Египте: пирамиды Гизы, Саккара и Александрия. Трёхразовое питание, 2500 лари.
 

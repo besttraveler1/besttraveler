@@ -1,12 +1,12 @@
 # ტურები 2027 წლის მარტში — ფასები
 
-> 28 ტური, რომელიც 2027 წლის მარტში იწყება: ავიატურები, ავტობუსით ტურები და ერთდღიანი ტურები. ფასი, თარიღები და პროგრამა.
+> 29 ტური, რომელიც 2027 წლის მარტში იწყება: ავიატურები, ავტობუსით ტურები და ერთდღიანი ტურები. ფასი, თარიღები და პროგრამა.
 
 URL: https://besttraveler.ge/ka/turebi/marti-2027/
 
 # ტურები 2027 წლის მარტში
 
-ყველა ჩვენი ტური, რომელიც 2027 წლის მარტში იწყება: 28 ტური საზღვარგარეთ და საქართველოში, ფასებითა და პროგრამით.
+ყველა ჩვენი ტური, რომელიც 2027 წლის მარტში იწყება: 29 ტური საზღვარგარეთ და საქართველოში, ფასებითა და პროგრამით.
 
 ## ტურები 2027 წლის მარტში
 
@@ -14,7 +14,7 @@ URL: https://besttraveler.ge/ka/turebi/marti-2027/
 
 ### [ნილოსის კრუიზი: კაირო, ლუქსორი, ასუანი, აბუ-სიმბელი, ალექსანდრია](https://besttraveler.ge/ka/turebi/nilosis-kruizi-kairo-luksori-aleksandria/)
 
-9 დღე6–14 დეკემბერი 2026
+9 დღე3–11 იანვარი 2027
 
 9 დღე ეგვიპტეში: კრუიზი ნილოსზე, აბუ-სიმბელი, გიზას პირამიდები და ალექსანდრია.
 
@@ -24,33 +24,9 @@ URL: https://besttraveler.ge/ka/turebi/marti-2027/
 
 ავიატური
 
-### [ნილოსის კრუიზი: ლუქსორი, ასუანი, აბუ-სიმბელი, ჰურგადა და ელ-გუნა](https://besttraveler.ge/ka/turebi/nilosis-kruizi-luksori-asuani-hurgada/)
-
-8 დღე6–13 დეკემბერი 2026
-
-8 დღე ეგვიპტეში: კრუიზი ნილოსზე ლუქსორიდან ასუანამდე, ჰურგადა და ელ-გუნა.
-
-ერთ ადამიანზე4 500 ლარი
-
-ტურის ნახვა 
-
-ავიატური
-
-### [ჰურგადა, ლუქსორი, პორტ-საიდი და სუეცის არხი — 7 დღე](https://besttraveler.ge/ka/turebi/egvipte-hurgada-luksori-suetsis-arkhi/)
-
-7 დღე / 6 ღამე14–20 დეკემბერი 2026
-
-7 დღე ჰურგადაში: სუეცის არხი და პორტ-საიდი, ჰულა-ჰულას კუნძული, ლუქსორი და მონასტრები.
-
-ერთ ადამიანზე6 100 ლარი
-
-ტურის ნახვა 
-
-ავიატური
-
 ### [ნასერის ტბის კრუიზი, კაირო და ლუქსორი — ჯგუფური ტური](https://besttraveler.ge/ka/turebi/egvipte-naseris-tbis-kruizi/)
 
-11 დღე14–24 დეკემბერი 2026
+11 დღე8–18 იანვარი 2027
 
 11 დღე ეგვიპტეში: კაირო, კრუიზი ნასერის ტბაზე, აბუ-სიმბელი და ლუქსორი, 4 ღამე ლაინერზე.
 
@@ -62,7 +38,7 @@ URL: https://besttraveler.ge/ka/turebi/marti-2027/
 
 ### [პარიზი, საფრანგეთი — 5-დღიანი ჯგუფური ტური](https://besttraveler.ge/ka/turebi/parizi-saprangeti-jgupuri-turi/)
 
-5 დღე22–26 დეკემბერი 2026
+5 დღე12–16 იანვარი 2027
 
 5 დღე პარიზში: ვერსალი, ლუვრი, მონმარტრი, შანზ-ელიზე და ნოტრ-დამი.
 
@@ -72,9 +48,21 @@ URL: https://besttraveler.ge/ka/turebi/marti-2027/
 
 ავიატური
 
+### [ჰურგადა, ლუქსორი, პორტ-საიდი და სუეცის არხი — 7 დღე](https://besttraveler.ge/ka/turebi/egvipte-hurgada-luksori-suetsis-arkhi/)
+
+7 დღე / 6 ღამე18–24 იანვარი 2027
+
+7 დღე ჰურგადაში: სუეცის არხი და პორტ-საიდი, ჰულა-ჰულას კუნძული, ლუქსორი და მონასტრები.
+
+ერთ ადამიანზე6 100 ლარი
+
+ტურის ნახვა 
+
+ავიატური
+
 ### [ეგვიპტის ტური: კაირო და ალექსანდრია, 5 დღე](https://besttraveler.ge/ka/turebi/egvipte-kairo-aleksandria-turi/)
 
-5 დღე / 4 ღამე24–28 დეკემბერი 2026
+5 დღე / 4 ღამე21–26 იანვარი 2027
 
 5 დღე ეგვიპტეში: გიზას პირამიდები, საკარა და ალექსანდრია. 3-ჯერადი კვება, 2500 ლარი.
 
@@ -91,6 +79,18 @@ URL: https://besttraveler.ge/ka/turebi/marti-2027/
 8 დღე შარმ-ელ-შეიხში შეუზღუდავი კვებით, ტური პეტრაში და სურვილისამებრ ექსკურსიები.
 
 ერთ ადამიანზე3 700 ლარი
+
+ტურის ნახვა 
+
+ავიატური
+
+### [ნილოსის კრუიზი: ლუქსორი, ასუანი, აბუ-სიმბელი, ჰურგადა და ელ-გუნა](https://besttraveler.ge/ka/turebi/nilosis-kruizi-luksori-asuani-hurgada/)
+
+8 დღე24–31 იანვარი 2027
+
+8 დღე ეგვიპტეში: კრუიზი ნილოსზე ლუქსორიდან ასუანამდე, ჰურგადა და ელ-გუნა.
+
+ერთ ადამიანზე4 500 ლარი
 
 ტურის ნახვა 
 
@@ -199,6 +199,18 @@ URL: https://besttraveler.ge/ka/turebi/marti-2027/
 მადრიდიდან ჩრდილოეთით: ბასკეთი, კანტაბრია, ასტურია და გალისია, სანტიაგო-დე-კომპოსტელა და სეგოვიის ალკასარი.
 
 ერთ ადამიანზე4 500 ლარი
+
+ტურის ნახვა 
+
+ავიატური
+
+### [ბარსელონა 4 დღით: გაუდი, მონსერატი და დალის მუზეუმი](https://besttraveler.ge/ka/turebi/barselona-monserati-4-dghe/)
+
+4 დღე / 3 ღამე12–15 მარტი 2027
+
+მოკლე ტური ბარსელონაში: გაუდის ნამუშევრები, მონსერატი, დალის თეატრ-მუზეუმი და ციუტადელას პარკი.
+
+ერთ ადამიანზე1 800 ლარი
 
 ტურის ნახვა 
 
@@ -348,4 +360,4 @@ URL: https://besttraveler.ge/ka/turebi/marti-2027/
 
 ## ტურები თვეების მიხედვით
 
-[დეკემბერში 2026 11](https://besttraveler.ge/ka/turebi/dekemberi-2026/)[იანვარში 2027 14](https://besttraveler.ge/ka/turebi/ianvari-2027/)[თებერვალში 2027 13](https://besttraveler.ge/ka/turebi/tebervali-2027/)[აპრილში 2027 43](https://besttraveler.ge/ka/turebi/aprili-2027/)[მაისში 2027 61](https://besttraveler.ge/ka/turebi/maisi-2027/)[ივნისში 2027 56](https://besttraveler.ge/ka/turebi/ivnisi-2027/)[ივლისში 2027 42](https://besttraveler.ge/ka/turebi/ivlisi-2027/)[აგვისტოში 2027 31](https://besttraveler.ge/ka/turebi/agvisto-2027/)[სექტემბერში 2027 36](https://besttraveler.ge/ka/turebi/seqtemberi-2027/)[ოქტომბერში 2027 21](https://besttraveler.ge/ka/turebi/oqtomberi-2027/)[საახალწლო ტურები 2027 12](https://besttraveler.ge/ka/turebi/saakhaltslo-turebi-2027/)
+[იანვარში 2027 14](https://besttraveler.ge/ka/turebi/ianvari-2027/)[თებერვალში 2027 13](https://besttraveler.ge/ka/turebi/tebervali-2027/)[აპრილში 2027 45](https://besttraveler.ge/ka/turebi/aprili-2027/)[მაისში 2027 63](https://besttraveler.ge/ka/turebi/maisi-2027/)[ივნისში 2027 58](https://besttraveler.ge/ka/turebi/ivnisi-2027/)[ივლისში 2027 43](https://besttraveler.ge/ka/turebi/ivlisi-2027/)[აგვისტოში 2027 31](https://besttraveler.ge/ka/turebi/agvisto-2027/)[სექტემბერში 2027 36](https://besttraveler.ge/ka/turebi/seqtemberi-2027/)[ოქტომბერში 2027 21](https://besttraveler.ge/ka/turebi/oqtomberi-2027/)[საახალწლო ტურები 2027 7](https://besttraveler.ge/ka/turebi/saakhaltslo-turebi-2027/)

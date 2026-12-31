@@ -113,7 +113,7 @@ By plane
 
 ### [Egypt Tour: Cairo and Alexandria, 5 Days](https://besttraveler.ge/en/tours/egypt-cairo-alexandria-tour/)
 
-5 days / 4 nights24–28 Dec 2026
+5 days / 4 nights21–26 Jan 2027
 
 5 days in Egypt: the Giza pyramids, Saqqara and Alexandria. Three meals a day, 2500 GEL.
 
@@ -125,7 +125,7 @@ By plane
 
 ### [Hurghada, Luxor, Port Said and the Suez Canal — 7 Days](https://besttraveler.ge/en/tours/egypt-hurghada-luxor-suez-canal-tour/)
 
-7 days / 6 nights14–20 Dec 2026
+7 days / 6 nights18–24 Jan 2027
 
 7 days in Hurghada: the Suez Canal and Port Said, Hula Hula island, Luxor and the monasteries.
 

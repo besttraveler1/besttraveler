@@ -173,18 +173,6 @@ Dates
 
 By plane
 
-### [New Year Tour: Alsace, Germany and Luxembourg — 15–22 December](https://besttraveler.ge/en/tours/new-year-tour-alsace-germany-luxembourg/)
-
-8 days / 7 nights15–22 Dec 2026
-
-Alsace and Germany at New Year: Strasbourg, Colmar, Alsace villages, Freiburg, Heidelberg, Rothenburg and Luxembourg.
-
-per person4,200 GEL
-
-View tour 
-
-By plane
-
 ### [Netherlands and Germany: Tulip Festival — 8-Day Tour](https://besttraveler.ge/en/tours/netherlands-tulip-festival-tour/)
 
 8 days18–25 Mar 2027
@@ -204,5 +192,17 @@ By plane
 4 countries in 10 days: Cologne, Normandy, Mont-Saint-Michel, La Rochelle, the Loire châteaux, Champagne and Luxembourg.
 
 per person4,600 GEL
+
+View tour 
+
+By plane
+
+### [France, Germany and Switzerland: Alsace, the Black Forest and Basel](https://besttraveler.ge/en/tours/france-germany-switzerland-tour/)
+
+8 days / 7 nights24–31 May 2027
+
+Alsace villages, Colmar, Strasbourg, the Black Forest, Freiburg and small Swiss towns in 8 days.
+
+per person4,500 GEL
 
 View tour

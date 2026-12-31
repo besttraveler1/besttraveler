@@ -1,32 +1,20 @@
 # ტურები 2027 წლის ივნისში — ფასები
 
-> 56 ტური, რომელიც 2027 წლის ივნისში იწყება: ავიატურები, ავტობუსით ტურები და ერთდღიანი ტურები. ფასი, თარიღები და პროგრამა.
+> 58 ტური, რომელიც 2027 წლის ივნისში იწყება: ავიატურები, ავტობუსით ტურები და ერთდღიანი ტურები. ფასი, თარიღები და პროგრამა.
 
 URL: https://besttraveler.ge/ka/turebi/ivnisi-2027/
 
 # ტურები 2027 წლის ივნისში
 
-ყველა ჩვენი ტური, რომელიც 2027 წლის ივნისში იწყება: 56 ტური საზღვარგარეთ და საქართველოში, ფასებითა და პროგრამით.
+ყველა ჩვენი ტური, რომელიც 2027 წლის ივნისში იწყება: 58 ტური საზღვარგარეთ და საქართველოში, ფასებითა და პროგრამით.
 
 ## ტურები 2027 წლის ივნისში
-
-ავიატური
-
-### [საფრანგეთი: ელზასი და პარიზი — ჯგუფური ტური ქუთაისიდან](https://besttraveler.ge/ka/turebi/saprangeti-elzasi-parizi-turi/)
-
-8 დღე / 7 ღამე1–8 დეკემბერი 2026
-
-8 დღე: რეიმსი, მეცი, სტრასბურგი, ელზასის სოფლები, კოლმარი და პარიზი.
-
-ერთ ადამიანზე4 200 ლარი
-
-ტურის ნახვა 
 
 ერთდღიანი
 
 ### [ჯავახეთის ტბების ტური: ფარავანი, ფოკა, საღამო, გორელოვკა](https://besttraveler.ge/ka/turebi/javakhetis-tbebi-paravani-turi/)
 
-1 დღე6 დეკემბერი 2026
+1 დღე10 იანვარი 2027
 
 ფარავნისა და საღამოს ტბები, ფოკას მონასტრები, გორელოვკა და მადათაფას აღკვეთილი.
 
@@ -38,7 +26,7 @@ URL: https://besttraveler.ge/ka/turebi/ivnisi-2027/
 
 ### [პარიზი, საფრანგეთი — 5-დღიანი ჯგუფური ტური](https://besttraveler.ge/ka/turebi/parizi-saprangeti-jgupuri-turi/)
 
-5 დღე22–26 დეკემბერი 2026
+5 დღე12–16 იანვარი 2027
 
 5 დღე პარიზში: ვერსალი, ლუვრი, მონმარტრი, შანზ-ელიზე და ნოტრ-დამი.
 
@@ -91,6 +79,18 @@ URL: https://besttraveler.ge/ka/turebi/ivnisi-2027/
 3 დღე ტრაპიზონსა და მის შემოგარენში — ბოზტეპე, კაიაბაშის პარკი, აია-სოფია და სუმელა.
 
 ერთ ადამიანზე480 ლარი
+
+ტურის ნახვა 
+
+ავიატური
+
+### [მილანი და კომოს ტბა — 4-დღიანი ტური ქუთაისიდან](https://besttraveler.ge/ka/turebi/milani-da-komos-tba-4-dghiani-turi/)
+
+4 დღე / 3 ღამე2–5 აპრილი 2027
+
+მოკლე ტური მილანში და კომოს ტბაზე: დუომო, სფორცას ციხე, ნავილი, გემით კომო, ბელაჯო და ვარენა.
+
+ერთ ადამიანზე1 550 ლარი
 
 ტურის ნახვა 
 
@@ -490,6 +490,18 @@ URL: https://besttraveler.ge/ka/turebi/ivnisi-2027/
 
 ტურის ნახვა 
 
+ავიატური
+
+### [მილანი, კომოს ტბა, ბერგამო და ვერონა — 6-დღიანი ტური ქუთაისიდან](https://besttraveler.ge/ka/turebi/milani-komo-bergamo-verona/)
+
+6 დღე / 5 ღამე4–9 ივნისი 2027
+
+მილანი, კომოს ტბა გემით (კომო, ბელაჯო, ვარენა), ბერგამოს ზემო ქალაქი და ვერონა — 6 დღე.
+
+ერთ ადამიანზე2 500 ლარი
+
+ტურის ნახვა 
+
 ერთდღიანი
 
 ### [ტაბაწყურის ტბის ტური: ცხრაწყაროს უღელტეხილი, ტიმოთესუბანი](https://besttraveler.ge/ka/turebi/tabatskuris-tba-turi/)
@@ -648,6 +660,18 @@ URL: https://besttraveler.ge/ka/turebi/ivnisi-2027/
 
 ავიატური
 
+### [საფრანგეთი: ელზასი და პარიზი — ჯგუფური ტური ქუთაისიდან](https://besttraveler.ge/ka/turebi/saprangeti-elzasi-parizi-turi/)
+
+8 დღე / 7 ღამე21–28 ივნისი 2027
+
+8 დღე: რეიმსი, მეცი, სტრასბურგი, ელზასის სოფლები, კოლმარი და პარიზი.
+
+ერთ ადამიანზე4 200 ლარი
+
+ტურის ნახვა 
+
+ავიატური
+
 ### [გერმანია: ბადენ-ვიურტემბერგი და ბოდენზეს ტბა — 23–30 ივნისი](https://besttraveler.ge/ka/turebi/germania-baden-viurtembergi-bodenzes-tba/)
 
 8 დღე / 7 ღამე23–30 ივნისი 2027
@@ -684,4 +708,4 @@ URL: https://besttraveler.ge/ka/turebi/ivnisi-2027/
 
 ## ტურები თვეების მიხედვით
 
-[დეკემბერში 2026 11](https://besttraveler.ge/ka/turebi/dekemberi-2026/)[იანვარში 2027 14](https://besttraveler.ge/ka/turebi/ianvari-2027/)[თებერვალში 2027 13](https://besttraveler.ge/ka/turebi/tebervali-2027/)[მარტში 2027 28](https://besttraveler.ge/ka/turebi/marti-2027/)[აპრილში 2027 43](https://besttraveler.ge/ka/turebi/aprili-2027/)[მაისში 2027 61](https://besttraveler.ge/ka/turebi/maisi-2027/)[ივლისში 2027 42](https://besttraveler.ge/ka/turebi/ivlisi-2027/)[აგვისტოში 2027 31](https://besttraveler.ge/ka/turebi/agvisto-2027/)[სექტემბერში 2027 36](https://besttraveler.ge/ka/turebi/seqtemberi-2027/)[ოქტომბერში 2027 21](https://besttraveler.ge/ka/turebi/oqtomberi-2027/)[საახალწლო ტურები 2027 12](https://besttraveler.ge/ka/turebi/saakhaltslo-turebi-2027/)
+[იანვარში 2027 14](https://besttraveler.ge/ka/turebi/ianvari-2027/)[თებერვალში 2027 13](https://besttraveler.ge/ka/turebi/tebervali-2027/)[მარტში 2027 29](https://besttraveler.ge/ka/turebi/marti-2027/)[აპრილში 2027 45](https://besttraveler.ge/ka/turebi/aprili-2027/)[მაისში 2027 63](https://besttraveler.ge/ka/turebi/maisi-2027/)[ივლისში 2027 43](https://besttraveler.ge/ka/turebi/ivlisi-2027/)[აგვისტოში 2027 31](https://besttraveler.ge/ka/turebi/agvisto-2027/)[სექტემბერში 2027 36](https://besttraveler.ge/ka/turebi/seqtemberi-2027/)[ოქტომბერში 2027 21](https://besttraveler.ge/ka/turebi/oqtomberi-2027/)[საახალწლო ტურები 2027 7](https://besttraveler.ge/ka/turebi/saakhaltslo-turebi-2027/)

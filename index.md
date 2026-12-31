@@ -4,7 +4,7 @@
 
 URL: https://besttraveler.ge/
 
-გასვლები: დეკემბერი – ნოემბერი
+გასვლები: იანვარი – ნოემბერი
 
 # ტურები საზღვარგარეთდა საქართველოში
 
@@ -13,7 +13,7 @@ URL: https://besttraveler.ge/
 [ტურების ნახვა](https://besttraveler.ge/ka/turebi/)
 [მოგვწერეთ WhatsApp-ზე](https://wa.me/995579575636?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%21%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%98)
 
-- 135ტური
+- 139ტური
 - 35ქვეყანა
 - 50ერთდღიანი ტური
 - 60 ₾-დანერთდღიანი ტურები
@@ -26,7 +26,7 @@ URL: https://besttraveler.ge/
 
 ## აირჩიეთ ტურის ტიპი
 
-[62 ტური 
+[66 ტური 
 
 ### ტურები საზღვარგარეთ
 
@@ -46,21 +46,9 @@ URL: https://besttraveler.ge/
 
 ავიატური
 
-### [საფრანგეთი: ელზასი და პარიზი — ჯგუფური ტური ქუთაისიდან](https://besttraveler.ge/ka/turebi/saprangeti-elzasi-parizi-turi/)
-
-8 დღე / 7 ღამე1–8 დეკემბერი 2026
-
-8 დღე: რეიმსი, მეცი, სტრასბურგი, ელზასის სოფლები, კოლმარი და პარიზი.
-
-ერთ ადამიანზე4 200 ლარი
-
-ტურის ნახვა 
-
-ავიატური
-
 ### [ნილოსის კრუიზი: კაირო, ლუქსორი, ასუანი, აბუ-სიმბელი, ალექსანდრია](https://besttraveler.ge/ka/turebi/nilosis-kruizi-kairo-luksori-aleksandria/)
 
-9 დღე6–14 დეკემბერი 2026
+9 დღე3–11 იანვარი 2027
 
 9 დღე ეგვიპტეში: კრუიზი ნილოსზე, აბუ-სიმბელი, გიზას პირამიდები და ალექსანდრია.
 
@@ -70,37 +58,49 @@ URL: https://besttraveler.ge/
 
 ავიატური
 
-### [ნილოსის კრუიზი: ლუქსორი, ასუანი, აბუ-სიმბელი, ჰურგადა და ელ-გუნა](https://besttraveler.ge/ka/turebi/nilosis-kruizi-luksori-asuani-hurgada/)
+### [ნასერის ტბის კრუიზი, კაირო და ლუქსორი — ჯგუფური ტური](https://besttraveler.ge/ka/turebi/egvipte-naseris-tbis-kruizi/)
 
-8 დღე6–13 დეკემბერი 2026
+11 დღე8–18 იანვარი 2027
 
-8 დღე ეგვიპტეში: კრუიზი ნილოსზე ლუქსორიდან ასუანამდე, ჰურგადა და ელ-გუნა.
+11 დღე ეგვიპტეში: კაირო, კრუიზი ნასერის ტბაზე, აბუ-სიმბელი და ლუქსორი, 4 ღამე ლაინერზე.
 
-ერთ ადამიანზე4 500 ლარი
-
-ტურის ნახვა 
-
-ერთდღიანი
-
-### [ჯავახეთის ტბების ტური: ფარავანი, ფოკა, საღამო, გორელოვკა](https://besttraveler.ge/ka/turebi/javakhetis-tbebi-paravani-turi/)
-
-1 დღე6 დეკემბერი 2026
-
-ფარავნისა და საღამოს ტბები, ფოკას მონასტრები, გორელოვკა და მადათაფას აღკვეთილი.
-
-ერთ ადამიანზე65 ლარი
+ერთ ადამიანზე6 650 ლარი
 
 ტურის ნახვა 
 
 ავიატური
 
-### [ბარი და აპულია, იტალია — საახალწლო ჯგუფური ტური ერევნიდან](https://besttraveler.ge/ka/turebi/italia-bari-apulia-saakhaltslo-turi/)
+### [მაროკოს ჯგუფური ტური რომის გავლით](https://besttraveler.ge/ka/turebi/maroko-jgupuri-turi-romis-gavlit/)
 
-5 დღე8–12 დეკემბერი 2026
+10 დღე / 9 ღამე8–17 იანვარი 2027
 
-5 დღე აპულიაში: ბარი, მონოპოლი, პოლინიანო-ა-მარე, ალბერობელო და მატერა. გაფრენა ერევნიდან.
+10 დღე: რომი, მარაქეში, აიტ-ბენ-ჰადუ, რაბატი, შეფშაუენი, ფესი და კასაბლანკა. მაროკოს ვიზა შედის.
 
-ერთ ადამიანზე2 600 ლარი
+ერთ ადამიანზე2 200 ევრო
+
+ტურის ნახვა 
+
+ავიატური
+
+### [შრი-ლანკა: სიგირია, კანდი, ელა, მირისა და კოლომბო](https://besttraveler.ge/ka/turebi/shri-lanka-kandi-ela-mirisa-turi/)
+
+8 დღე / 6 ღამე9–16 იანვარი 2027
+
+7 დღე შრი-ლანკაში: სიგირია, კანდი, ჩაის პლანტაციები, მატარებლით მგზავრობა, საფარი და ოკეანე.
+
+ერთ ადამიანზე4 500 ლარი
+
+ტურის ნახვა 
+
+ავიატური
+
+### [შრი-ლანკა და მალდივები — ჯგუფური ტური](https://besttraveler.ge/ka/turebi/shri-lanka-maldivebi-jgupuri-turi/)
+
+11 დღე9–19 იანვარი 2027
+
+7 დღე შრი-ლანკაში და 3 ღამე მალდივებზე — 9–19 იანვარი, 8500 ლარი.
+
+ერთ ადამიანზე8 500 ლარი
 
 ტურის ნახვა 
 
@@ -108,7 +108,7 @@ URL: https://besttraveler.ge/
 
 ### [გუდაურის ერთდღიანი ტური: თავისუფალი დრო სათხილამურო კურორტზე](https://besttraveler.ge/ka/turebi/gudauri-zamtarshi-ertdghiani-turi/)
 
-1 დღე12 დეკემბერი 2026
+1 დღე9 იანვარი 2027
 
 ერთი დღე გუდაურში: თავისუფალი დრო სათხილამურო კურორტზე, სრიალი, საბაგიროები და თოვლიანი ხედები.
 
@@ -120,7 +120,7 @@ URL: https://besttraveler.ge/
 
 [მიმართულებები](https://besttraveler.ge/ka/mimartulebebi/)
 
-[ეგვიპტე 6 ტური](https://besttraveler.ge/ka/mimartulebebi/egvipte/)[იტალია 17 ტური](https://besttraveler.ge/ka/mimartulebebi/italia/)[თურქეთი 8 ტური](https://besttraveler.ge/ka/mimartulebebi/turketi/)[ესპანეთი 7 ტური](https://besttraveler.ge/ka/mimartulebebi/espaneti/)[საფრანგეთი 14 ტური](https://besttraveler.ge/ka/mimartulebebi/saprangeti/)[ბულგარეთი 2 ტური](https://besttraveler.ge/ka/mimartulebebi/bulgareti/)[საბერძნეთი 3 ტური](https://besttraveler.ge/ka/mimartulebebi/saberdzneti/)[სომხეთი 5 ტური](https://besttraveler.ge/ka/mimartulebebi/somkheti/)[ნიდერლანდები 2 ტური](https://besttraveler.ge/ka/mimartulebebi/niderlandebi/)[შრი-ლანკა 2 ტური](https://besttraveler.ge/ka/mimartulebebi/shri-lanka/)[საქართველო 61 ტური](https://besttraveler.ge/ka/mimartulebebi/sakartvelo/)
+[ეგვიპტე 6 ტური](https://besttraveler.ge/ka/mimartulebebi/egvipte/)[იტალია 19 ტური](https://besttraveler.ge/ka/mimartulebebi/italia/)[თურქეთი 8 ტური](https://besttraveler.ge/ka/mimartulebebi/turketi/)[ესპანეთი 8 ტური](https://besttraveler.ge/ka/mimartulebebi/espaneti/)[საფრანგეთი 14 ტური](https://besttraveler.ge/ka/mimartulebebi/saprangeti/)[ბულგარეთი 3 ტური](https://besttraveler.ge/ka/mimartulebebi/bulgareti/)[საბერძნეთი 3 ტური](https://besttraveler.ge/ka/mimartulebebi/saberdzneti/)[სომხეთი 5 ტური](https://besttraveler.ge/ka/mimartulebebi/somkheti/)[ნიდერლანდები 2 ტური](https://besttraveler.ge/ka/mimartulebebi/niderlandebi/)[შრი-ლანკა 2 ტური](https://besttraveler.ge/ka/mimartulebebi/shri-lanka/)[საქართველო 61 ტური](https://besttraveler.ge/ka/mimartulebebi/sakartvelo/)
 
 ## რატომ besttraveler
 

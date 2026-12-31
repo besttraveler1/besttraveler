@@ -8,12 +8,24 @@ URL: https://besttraveler.ge/en/destinations/bulgaria/
 
 Group tours to Bulgaria with flights from Yerevan: Varna and the Black Sea coast, Nessebar, Plovdiv, Rila Monastery and Sofia.
 
-- 2 tours
-- from 1500 ₾
+- 3 tours
+- from 1100 ₾
 - 4–8 days
-- Next: 24–27 Jun 2027
+- Next: 14–18 May 2027
 
 ## Tours to Bulgaria
+
+By plane
+
+### [Sofia, Bulgaria: Rila Monastery and Boyana Church — 14–18 May](https://besttraveler.ge/en/tours/sofia-rila-monastery-5-day-tour/)
+
+5 days / 4 nights14–18 May 2027
+
+5 days in Sofia: Alexander Nevsky Cathedral, Vitosha Boulevard, Rila Monastery, Boyana Church and the Rotunda of St George.
+
+per person1,100 GEL
+
+View tour 
 
 By plane
 
@@ -43,7 +55,7 @@ View tour
 
 **How much do tours to bulgaria cost?**
 
-Our tours start from 1,500 GEL per person. The exact price and what it includes are on each tour page.
+Our tours start from 1,100 GEL per person. The exact price and what it includes are on each tour page.
 
 **How long are the tours?**
 

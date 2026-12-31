@@ -208,36 +208,36 @@ Dates
 
 By plane
 
-### [France: Alsace and Paris — Group Tour from Kutaisi](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
-
-8 days / 7 nights1–8 Dec 2026
-
-8 days: Reims, Metz, Strasbourg, Alsace villages, Colmar and Paris.
-
-per person4,200 GEL
-
-View tour 
-
-By plane
-
-### [New Year Tour: Alsace, Germany and Luxembourg — 15–22 December](https://besttraveler.ge/en/tours/new-year-tour-alsace-germany-luxembourg/)
-
-8 days / 7 nights15–22 Dec 2026
-
-Alsace and Germany at New Year: Strasbourg, Colmar, Alsace villages, Freiburg, Heidelberg, Rothenburg and Luxembourg.
-
-per person4,200 GEL
-
-View tour 
-
-By plane
-
 ### [Paris, France — 5-Day Group Tour](https://besttraveler.ge/en/tours/paris-france-group-tour/)
 
-5 days22–26 Dec 2026
+5 days12–16 Jan 2027
 
 5 days in Paris: Versailles, the Louvre, Montmartre, the Champs-Élysées and Notre-Dame.
 
 per person2,500 GEL
+
+View tour 
+
+By plane
+
+### [Southern Spain and Gibraltar — Group Tour, 27 January – 3 February](https://besttraveler.ge/en/tours/southern-spain-andalusia-gibraltar-tour/)
+
+8 days / 7 nights27 Jan – 3 Feb 2027
+
+8 days in Andalusia: Gibraltar, white villages, Ronda, Seville, Córdoba and the Alhambra.
+
+per person4,800 GEL
+
+View tour 
+
+By plane
+
+### [Spain Tour: Barcelona, Toledo, Andalusia and Valencia — 10 Days](https://besttraveler.ge/en/tours/spain-barcelona-andalusia-valencia-tour/)
+
+10 days7–14 Feb 2027
+
+A loop around Spain: from Catalonia via Toledo, Seville and Granada to Valencia, 10 days.
+
+per person4,500 GEL
 
 View tour

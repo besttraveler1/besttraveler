@@ -22,7 +22,7 @@ URL: https://besttraveler.ge/ru/tury/italiya-bari-apuliya-novogodniy-tur/
 
 Длительность5 дней
 
-Ближайший выезд8–12 декабря 2026
+ДатыПо запросу
 
 ВыездЕреван (EVN)
 
@@ -104,7 +104,7 @@ URL: https://besttraveler.ge/ru/tury/italiya-bari-apuliya-novogodniy-tur/
 
 **Когда выезд?**
 
-Ближайшие даты: 8–12 декабря 2026. Свободные места уточняйте по телефону или в WhatsApp.
+Даты и свободные места подскажем по телефону или в WhatsApp.
 
 **Что входит в цену?**
 
@@ -122,7 +122,7 @@ URL: https://besttraveler.ge/ru/tury/italiya-bari-apuliya-novogodniy-tur/
 
 Даты
 
-- 8–12 декабря 2026
+Даты по запросу
 
 - Авиабилеты Ереван–Бари–Ереван
 - Ручная кладь 10 кг (40x30x20 см)

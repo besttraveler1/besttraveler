@@ -33,7 +33,7 @@ URL: https://besttraveler.ge/ru/tury/novogodniy-tur-elzas-germaniya-lyuksemburg/
 
 Длительность8 дней / 7 ночей
 
-Ближайший выезд15–22 декабря 2026
+ДатыПо запросу
 
 ВыездКутаиси (KUT)
 
@@ -146,7 +146,7 @@ URL: https://besttraveler.ge/ru/tury/novogodniy-tur-elzas-germaniya-lyuksemburg/
 
 **Когда выезд?**
 
-Ближайшие даты: 15–22 декабря 2026. Свободные места уточняйте по телефону или в WhatsApp.
+Даты и свободные места подскажем по телефону или в WhatsApp.
 
 **Что входит в цену?**
 
@@ -164,7 +164,7 @@ URL: https://besttraveler.ge/ru/tury/novogodniy-tur-elzas-germaniya-lyuksemburg/
 
 Даты
 
-- 15–22 декабря 2026
+Даты по запросу
 
 - Авиабилеты Кутаиси–Франкфурт-Хан–Кутаиси
 - Ручная кладь 10 кг (40×30×20 см)
@@ -179,21 +179,9 @@ URL: https://besttraveler.ge/ru/tury/novogodniy-tur-elzas-germaniya-lyuksemburg/
 
 Авиатур
 
-### [Франция: Эльзас и Париж — групповой тур из Кутаиси](https://besttraveler.ge/ru/tury/frantsiya-elzas-parizh-tur/)
-
-8 дней / 7 ночей1–8 декабря 2026
-
-8 дней: Реймс, Мец, Страсбург, деревни Эльзаса, Кольмар и Париж.
-
-за человека4 200 лари
-
-Смотреть тур 
-
-Авиатур
-
 ### [Париж, Франция — групповой тур на 5 дней](https://besttraveler.ge/ru/tury/parizh-frantsiya-gruppovoy-tur/)
 
-5 дней22–26 декабря 2026
+5 дней12–16 января 2027
 
 5 дней в Париже: Версаль, Лувр, Монмартр, Елисейские Поля и Нотр-Дам.
 
@@ -210,5 +198,17 @@ URL: https://besttraveler.ge/ru/tury/novogodniy-tur-elzas-germaniya-lyuksemburg/
 Замки и аббатства Бургундии, Дижон, Бон и водопады Франш-Конте — за 8 дней.
 
 за человека4 500 лари
+
+Смотреть тур 
+
+Авиатур
+
+### [Нидерланды и Германия: фестиваль тюльпанов — тур на 8 дней](https://besttraveler.ge/ru/tury/niderlandy-festival-tyulpanov-tur/)
+
+8 дней18–25 марта 2027
+
+Фестиваль тюльпанов, голландские замки, мельницы и Амстердам — 8 дней.
+
+за человека4 100 лари
 
 Смотреть тур

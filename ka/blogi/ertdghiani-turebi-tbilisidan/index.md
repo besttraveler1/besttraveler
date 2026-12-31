@@ -139,7 +139,7 @@ URL: https://besttraveler.ge/ka/blogi/ertdghiani-turebi-tbilisidan/
 
 ### [ჯავახეთის ტბების ტური: ფარავანი, ფოკა, საღამო, გორელოვკა](https://besttraveler.ge/ka/turebi/javakhetis-tbebi-paravani-turi/)
 
-1 დღე6 დეკემბერი 2026
+1 დღე10 იანვარი 2027
 
 ფარავნისა და საღამოს ტბები, ფოკას მონასტრები, გორელოვკა და მადათაფას აღკვეთილი.
 

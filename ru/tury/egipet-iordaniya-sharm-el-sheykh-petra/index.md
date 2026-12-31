@@ -169,7 +169,7 @@ URL: https://besttraveler.ge/ru/tury/egipet-iordaniya-sharm-el-sheykh-petra/
 
 ### [Круиз по Нилу: Каир, Луксор, Асуан, Абу-Симбел и Александрия](https://besttraveler.ge/ru/tury/kruiz-po-nilu-kair-luksor-aleksandriya/)
 
-9 дней6–14 декабря 2026
+9 дней3–11 января 2027
 
 9 дней в Египте: круиз по Нилу, Абу-Симбел, пирамиды Гизы и Александрия.
 
@@ -179,13 +179,13 @@ URL: https://besttraveler.ge/ru/tury/egipet-iordaniya-sharm-el-sheykh-petra/
 
 Авиатур
 
-### [Круиз по Нилу: Луксор, Асуан, Абу-Симбел, Хургада и Эль-Гуна](https://besttraveler.ge/ru/tury/kruiz-po-nilu-luksor-asuan-khurgada/)
+### [Круиз по озеру Насер, Каир и Луксор — групповой тур](https://besttraveler.ge/ru/tury/egipet-kruiz-po-ozeru-naser/)
 
-8 дней6–13 декабря 2026
+11 дней8–18 января 2027
 
-8 дней в Египте: круиз по Нилу от Луксора до Асуана, Хургада и Эль-Гуна.
+11 дней в Египте: Каир, круиз по озеру Насер, Абу-Симбел и Луксор, 4 ночи на лайнере.
 
-за человека4 500 лари
+за человека6 650 лари
 
 Смотреть тур 
 
@@ -193,7 +193,7 @@ URL: https://besttraveler.ge/ru/tury/egipet-iordaniya-sharm-el-sheykh-petra/
 
 ### [Хургада, Луксор, Порт-Саид и Суэцкий канал — 7 дней](https://besttraveler.ge/ru/tury/egipet-khurgada-luksor-suetskiy-kanal/)
 
-7 дней / 6 ночей14–20 декабря 2026
+7 дней / 6 ночей18–24 января 2027
 
 7 дней в Хургаде: Суэцкий канал и Порт-Саид, остров Хула-Хула, Луксор и монастыри.
 

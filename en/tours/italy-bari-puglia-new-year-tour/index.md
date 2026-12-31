@@ -22,7 +22,7 @@ Photo: [Pizzaemandolino](https://commons.wikimedia.org/w/index.php?curid=1872880
 
 Duration5 days
 
-Next departure8–12 Dec 2026
+DatesOn request
 
 DepartureYerevan (EVN)
 
@@ -104,7 +104,7 @@ The tour costs 2,600 GEL per person. The deposit to book is 800 GEL.
 
 **When does the tour leave?**
 
-Next dates: 8–12 Dec 2026. Please check free places by phone or WhatsApp.
+We will tell you the dates and free places by phone or WhatsApp.
 
 **What is included in the price?**
 
@@ -122,7 +122,7 @@ Deposit to book: 800 GEL
 
 Dates
 
-- 8–12 Dec 2026
+Dates on request
 
 - Flights Yerevan–Bari–Yerevan
 - Hand luggage 10 kg (40x30x20 cm)

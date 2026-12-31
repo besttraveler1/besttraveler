@@ -96,7 +96,7 @@ Day tour
 
 ### [Gudauri Day Trip: Free Time at the Ski Resort](https://besttraveler.ge/en/tours/gudauri-ski-day-trip-from-tbilisi/)
 
-1 day12 Dec 2026
+1 day9 Jan 2027
 
 A day in Gudauri: free time at the ski resort for skiing, cable cars and snowy views.
 

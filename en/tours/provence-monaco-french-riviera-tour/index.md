@@ -171,36 +171,36 @@ Dates
 
 By plane
 
-### [France: Alsace and Paris — Group Tour from Kutaisi](https://besttraveler.ge/en/tours/france-alsace-paris-group-tour/)
+### [Morocco Group Tour with a Stop in Rome](https://besttraveler.ge/en/tours/morocco-group-tour-via-rome/)
 
-8 days / 7 nights1–8 Dec 2026
+10 days / 9 nights8–17 Jan 2027
 
-8 days: Reims, Metz, Strasbourg, Alsace villages, Colmar and Paris.
+10 days: Rome, Marrakesh, Ait Ben Haddou, Rabat, Chefchaouen, Fes and Casablanca. Morocco visa included.
 
-per person4,200 GEL
-
-View tour 
-
-By plane
-
-### [Bari and Puglia, Italy — New Year Group Tour via Yerevan](https://besttraveler.ge/en/tours/italy-bari-puglia-new-year-tour/)
-
-5 days8–12 Dec 2026
-
-5 days in Puglia: Bari, Monopoli, Polignano a Mare, Alberobello and Matera. Flight from Yerevan.
-
-per person2,600 GEL
+per person2,200 EUR
 
 View tour 
 
 By plane
 
-### [New Year Tour: Alsace, Germany and Luxembourg — 15–22 December](https://besttraveler.ge/en/tours/new-year-tour-alsace-germany-luxembourg/)
+### [Paris, France — 5-Day Group Tour](https://besttraveler.ge/en/tours/paris-france-group-tour/)
 
-8 days / 7 nights15–22 Dec 2026
+5 days12–16 Jan 2027
 
-Alsace and Germany at New Year: Strasbourg, Colmar, Alsace villages, Freiburg, Heidelberg, Rothenburg and Luxembourg.
+5 days in Paris: Versailles, the Louvre, Montmartre, the Champs-Élysées and Notre-Dame.
 
-per person4,200 GEL
+per person2,500 GEL
+
+View tour 
+
+By plane
+
+### [Venice Carnival 2027 — 4-Day Tour of Italy](https://besttraveler.ge/en/tours/venice-carnival-tour/)
+
+4 days23–26 Jan 2027
+
+4 days in Venice during the carnival: San Marco, the Doge's Palace, Murano and Burano.
+
+per person1,500 GEL
 
 View tour

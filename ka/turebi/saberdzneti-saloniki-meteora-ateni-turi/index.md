@@ -177,12 +177,12 @@ URL: https://besttraveler.ge/ka/turebi/saberdzneti-saloniki-meteora-ateni-turi/
 
 ავიატური
 
-### [საფრანგეთი: ელზასი და პარიზი — ჯგუფური ტური ქუთაისიდან](https://besttraveler.ge/ka/turebi/saprangeti-elzasi-parizi-turi/)
+### [ნილოსის კრუიზი: კაირო, ლუქსორი, ასუანი, აბუ-სიმბელი, ალექსანდრია](https://besttraveler.ge/ka/turebi/nilosis-kruizi-kairo-luksori-aleksandria/)
 
-8 დღე / 7 ღამე1–8 დეკემბერი 2026
+9 დღე3–11 იანვარი 2027
 
-8 დღე: რეიმსი, მეცი, სტრასბურგი, ელზასის სოფლები, კოლმარი და პარიზი.
+9 დღე ეგვიპტეში: კრუიზი ნილოსზე, აბუ-სიმბელი, გიზას პირამიდები და ალექსანდრია.
 
-ერთ ადამიანზე4 200 ლარი
+ერთ ადამიანზე6 550 ლარი
 
 ტურის ნახვა

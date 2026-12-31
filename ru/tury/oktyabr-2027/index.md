@@ -14,7 +14,7 @@ URL: https://besttraveler.ge/ru/tury/oktyabr-2027/
 
 ### [Париж, Франция — групповой тур на 5 дней](https://besttraveler.ge/ru/tury/parizh-frantsiya-gruppovoy-tur/)
 
-5 дней22–26 декабря 2026
+5 дней12–16 января 2027
 
 5 дней в Париже: Версаль, Лувр, Монмартр, Елисейские Поля и Нотр-Дам.
 
@@ -264,4 +264,4 @@ URL: https://besttraveler.ge/ru/tury/oktyabr-2027/
 
 ## Туры по месяцам
 
-[В декабре 2026 11](https://besttraveler.ge/ru/tury/dekabr-2026/)[В январе 2027 14](https://besttraveler.ge/ru/tury/yanvar-2027/)[В феврале 2027 13](https://besttraveler.ge/ru/tury/fevral-2027/)[В марте 2027 28](https://besttraveler.ge/ru/tury/mart-2027/)[В апреле 2027 43](https://besttraveler.ge/ru/tury/aprel-2027/)[В мае 2027 61](https://besttraveler.ge/ru/tury/may-2027/)[В июне 2027 56](https://besttraveler.ge/ru/tury/iyun-2027/)[В июле 2027 42](https://besttraveler.ge/ru/tury/iyul-2027/)[В августе 2027 31](https://besttraveler.ge/ru/tury/avgust-2027/)[В сентябре 2027 36](https://besttraveler.ge/ru/tury/sentyabr-2027/)[Новогодние туры 2027 12](https://besttraveler.ge/ru/tury/novogodnie-tury-2027/)
+[В январе 2027 14](https://besttraveler.ge/ru/tury/yanvar-2027/)[В феврале 2027 13](https://besttraveler.ge/ru/tury/fevral-2027/)[В марте 2027 29](https://besttraveler.ge/ru/tury/mart-2027/)[В апреле 2027 45](https://besttraveler.ge/ru/tury/aprel-2027/)[В мае 2027 63](https://besttraveler.ge/ru/tury/may-2027/)[В июне 2027 58](https://besttraveler.ge/ru/tury/iyun-2027/)[В июле 2027 43](https://besttraveler.ge/ru/tury/iyul-2027/)[В августе 2027 31](https://besttraveler.ge/ru/tury/avgust-2027/)[В сентябре 2027 36](https://besttraveler.ge/ru/tury/sentyabr-2027/)[Новогодние туры 2027 7](https://besttraveler.ge/ru/tury/novogodnie-tury-2027/)

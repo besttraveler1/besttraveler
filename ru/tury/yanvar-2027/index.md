@@ -14,7 +14,7 @@ URL: https://besttraveler.ge/ru/tury/yanvar-2027/
 
 ### [Круиз по Нилу: Каир, Луксор, Асуан, Абу-Симбел и Александрия](https://besttraveler.ge/ru/tury/kruiz-po-nilu-kair-luksor-aleksandriya/)
 
-9 дней6–14 декабря 2026
+9 дней3–11 января 2027
 
 9 дней в Египте: круиз по Нилу, Абу-Симбел, пирамиды Гизы и Александрия.
 
@@ -24,85 +24,13 @@ URL: https://besttraveler.ge/ru/tury/yanvar-2027/
 
 Авиатур
 
-### [Круиз по Нилу: Луксор, Асуан, Абу-Симбел, Хургада и Эль-Гуна](https://besttraveler.ge/ru/tury/kruiz-po-nilu-luksor-asuan-khurgada/)
-
-8 дней6–13 декабря 2026
-
-8 дней в Египте: круиз по Нилу от Луксора до Асуана, Хургада и Эль-Гуна.
-
-за человека4 500 лари
-
-Смотреть тур 
-
-Однодневный
-
-### [Тур по озёрам Джавахети: Паравани, Пока, Сагамо, Гореловка](https://besttraveler.ge/ru/tury/ozera-dzhavakheti-paravani-tur/)
-
-1 день6 декабря 2026
-
-Озёра Паравани и Сагамо, монастыри Пока, Гореловка и заказник Мадатапа.
-
-за человека65 лари
-
-Смотреть тур 
-
-Однодневный
-
-### [Однодневный тур в Гудаури: свободное время на горнолыжном курорте](https://besttraveler.ge/ru/tury/gudauri-zimoy-odnodnevnyy-tur/)
-
-1 день12 декабря 2026
-
-Один день в Гудаури: свободное время на горнолыжном курорте, канатные дороги и снежные виды.
-
-за человека60 лари
-
-Смотреть тур 
-
-Авиатур
-
-### [Хургада, Луксор, Порт-Саид и Суэцкий канал — 7 дней](https://besttraveler.ge/ru/tury/egipet-khurgada-luksor-suetskiy-kanal/)
-
-7 дней / 6 ночей14–20 декабря 2026
-
-7 дней в Хургаде: Суэцкий канал и Порт-Саид, остров Хула-Хула, Луксор и монастыри.
-
-за человека6 100 лари
-
-Смотреть тур 
-
-Авиатур
-
 ### [Круиз по озеру Насер, Каир и Луксор — групповой тур](https://besttraveler.ge/ru/tury/egipet-kruiz-po-ozeru-naser/)
 
-11 дней14–24 декабря 2026
+11 дней8–18 января 2027
 
 11 дней в Египте: Каир, круиз по озеру Насер, Абу-Симбел и Луксор, 4 ночи на лайнере.
 
 за человека6 650 лари
-
-Смотреть тур 
-
-Авиатур
-
-### [Париж, Франция — групповой тур на 5 дней](https://besttraveler.ge/ru/tury/parizh-frantsiya-gruppovoy-tur/)
-
-5 дней22–26 декабря 2026
-
-5 дней в Париже: Версаль, Лувр, Монмартр, Елисейские Поля и Нотр-Дам.
-
-за человека2 500 лари
-
-Смотреть тур 
-
-Авиатур
-
-### [Тур в Египет: Каир и Александрия, 5 дней](https://besttraveler.ge/ru/tury/egipet-kair-aleksandriya-tur/)
-
-5 дней / 4 ночи24–28 декабря 2026
-
-5 дней в Египте: пирамиды Гизы, Саккара и Александрия. Трёхразовое питание, 2500 лари.
-
-за человека2 500 лари
 
 Смотреть тур 
 
@@ -142,6 +70,66 @@ URL: https://besttraveler.ge/ru/tury/yanvar-2027/
 
 Смотреть тур 
 
+Однодневный
+
+### [Однодневный тур в Гудаури: свободное время на горнолыжном курорте](https://besttraveler.ge/ru/tury/gudauri-zimoy-odnodnevnyy-tur/)
+
+1 день9 января 2027
+
+Один день в Гудаури: свободное время на горнолыжном курорте, канатные дороги и снежные виды.
+
+за человека60 лари
+
+Смотреть тур 
+
+Однодневный
+
+### [Тур по озёрам Джавахети: Паравани, Пока, Сагамо, Гореловка](https://besttraveler.ge/ru/tury/ozera-dzhavakheti-paravani-tur/)
+
+1 день10 января 2027
+
+Озёра Паравани и Сагамо, монастыри Пока, Гореловка и заказник Мадатапа.
+
+за человека65 лари
+
+Смотреть тур 
+
+Авиатур
+
+### [Париж, Франция — групповой тур на 5 дней](https://besttraveler.ge/ru/tury/parizh-frantsiya-gruppovoy-tur/)
+
+5 дней12–16 января 2027
+
+5 дней в Париже: Версаль, Лувр, Монмартр, Елисейские Поля и Нотр-Дам.
+
+за человека2 500 лари
+
+Смотреть тур 
+
+Авиатур
+
+### [Хургада, Луксор, Порт-Саид и Суэцкий канал — 7 дней](https://besttraveler.ge/ru/tury/egipet-khurgada-luksor-suetskiy-kanal/)
+
+7 дней / 6 ночей18–24 января 2027
+
+7 дней в Хургаде: Суэцкий канал и Порт-Саид, остров Хула-Хула, Луксор и монастыри.
+
+за человека6 100 лари
+
+Смотреть тур 
+
+Авиатур
+
+### [Тур в Египет: Каир и Александрия, 5 дней](https://besttraveler.ge/ru/tury/egipet-kair-aleksandriya-tur/)
+
+5 дней / 4 ночи21–26 января 2027
+
+5 дней в Египте: пирамиды Гизы, Саккара и Александрия. Трёхразовое питание, 2500 лари.
+
+за человека2 500 лари
+
+Смотреть тур 
+
 Авиатур
 
 ### [Карнавал в Венеции 2027 — тур на 4 дня](https://besttraveler.ge/ru/tury/venetsianskiy-karnaval-tur/)
@@ -168,6 +156,18 @@ URL: https://besttraveler.ge/ru/tury/yanvar-2027/
 
 Авиатур
 
+### [Круиз по Нилу: Луксор, Асуан, Абу-Симбел, Хургада и Эль-Гуна](https://besttraveler.ge/ru/tury/kruiz-po-nilu-luksor-asuan-khurgada/)
+
+8 дней24–31 января 2027
+
+8 дней в Египте: круиз по Нилу от Луксора до Асуана, Хургада и Эль-Гуна.
+
+за человека4 500 лари
+
+Смотреть тур 
+
+Авиатур
+
 ### [Юг Испании и Гибралтар — групповой тур, 27 января – 3 февраля](https://besttraveler.ge/ru/tury/yug-ispanii-gibraltar-tur/)
 
 8 дней / 7 ночей27 января – 3 февраля 2027
@@ -180,4 +180,4 @@ URL: https://besttraveler.ge/ru/tury/yanvar-2027/
 
 ## Туры по месяцам
 
-[В декабре 2026 11](https://besttraveler.ge/ru/tury/dekabr-2026/)[В феврале 2027 13](https://besttraveler.ge/ru/tury/fevral-2027/)[В марте 2027 28](https://besttraveler.ge/ru/tury/mart-2027/)[В апреле 2027 43](https://besttraveler.ge/ru/tury/aprel-2027/)[В мае 2027 61](https://besttraveler.ge/ru/tury/may-2027/)[В июне 2027 56](https://besttraveler.ge/ru/tury/iyun-2027/)[В июле 2027 42](https://besttraveler.ge/ru/tury/iyul-2027/)[В августе 2027 31](https://besttraveler.ge/ru/tury/avgust-2027/)[В сентябре 2027 36](https://besttraveler.ge/ru/tury/sentyabr-2027/)[В октябре 2027 21](https://besttraveler.ge/ru/tury/oktyabr-2027/)[Новогодние туры 2027 12](https://besttraveler.ge/ru/tury/novogodnie-tury-2027/)
+[В феврале 2027 13](https://besttraveler.ge/ru/tury/fevral-2027/)[В марте 2027 29](https://besttraveler.ge/ru/tury/mart-2027/)[В апреле 2027 45](https://besttraveler.ge/ru/tury/aprel-2027/)[В мае 2027 63](https://besttraveler.ge/ru/tury/may-2027/)[В июне 2027 58](https://besttraveler.ge/ru/tury/iyun-2027/)[В июле 2027 43](https://besttraveler.ge/ru/tury/iyul-2027/)[В августе 2027 31](https://besttraveler.ge/ru/tury/avgust-2027/)[В сентябре 2027 36](https://besttraveler.ge/ru/tury/sentyabr-2027/)[В октябре 2027 21](https://besttraveler.ge/ru/tury/oktyabr-2027/)[Новогодние туры 2027 7](https://besttraveler.ge/ru/tury/novogodnie-tury-2027/)

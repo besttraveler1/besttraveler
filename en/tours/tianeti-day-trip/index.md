@@ -94,25 +94,25 @@ Dates
 
 Day tour
 
-### [Javakheti Lakes Tour: Paravani, Poka, Saghamo, Gorelovka](https://besttraveler.ge/en/tours/javakheti-lakes-paravani-tour/)
+### [Gudauri Day Trip: Free Time at the Ski Resort](https://besttraveler.ge/en/tours/gudauri-ski-day-trip-from-tbilisi/)
 
-1 day6 Dec 2026
+1 day9 Jan 2027
 
-Paravani and Saghamo lakes, the Poka monasteries, Gorelovka and the Madatapa reserve.
+A day in Gudauri: free time at the ski resort for skiing, cable cars and snowy views.
 
-per person65 GEL
+per person60 GEL
 
 View tour 
 
 Day tour
 
-### [Gudauri Day Trip: Free Time at the Ski Resort](https://besttraveler.ge/en/tours/gudauri-ski-day-trip-from-tbilisi/)
+### [Javakheti Lakes Tour: Paravani, Poka, Saghamo, Gorelovka](https://besttraveler.ge/en/tours/javakheti-lakes-paravani-tour/)
 
-1 day12 Dec 2026
+1 day10 Jan 2027
 
-A day in Gudauri: free time at the ski resort for skiing, cable cars and snowy views.
+Paravani and Saghamo lakes, the Poka monasteries, Gorelovka and the Madatapa reserve.
 
-per person60 GEL
+per person65 GEL
 
 View tour 
 

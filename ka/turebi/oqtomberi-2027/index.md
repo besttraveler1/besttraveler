@@ -14,7 +14,7 @@ URL: https://besttraveler.ge/ka/turebi/oqtomberi-2027/
 
 ### [პარიზი, საფრანგეთი — 5-დღიანი ჯგუფური ტური](https://besttraveler.ge/ka/turebi/parizi-saprangeti-jgupuri-turi/)
 
-5 დღე22–26 დეკემბერი 2026
+5 დღე12–16 იანვარი 2027
 
 5 დღე პარიზში: ვერსალი, ლუვრი, მონმარტრი, შანზ-ელიზე და ნოტრ-დამი.
 
@@ -264,4 +264,4 @@ URL: https://besttraveler.ge/ka/turebi/oqtomberi-2027/
 
 ## ტურები თვეების მიხედვით
 
-[დეკემბერში 2026 11](https://besttraveler.ge/ka/turebi/dekemberi-2026/)[იანვარში 2027 14](https://besttraveler.ge/ka/turebi/ianvari-2027/)[თებერვალში 2027 13](https://besttraveler.ge/ka/turebi/tebervali-2027/)[მარტში 2027 28](https://besttraveler.ge/ka/turebi/marti-2027/)[აპრილში 2027 43](https://besttraveler.ge/ka/turebi/aprili-2027/)[მაისში 2027 61](https://besttraveler.ge/ka/turebi/maisi-2027/)[ივნისში 2027 56](https://besttraveler.ge/ka/turebi/ivnisi-2027/)[ივლისში 2027 42](https://besttraveler.ge/ka/turebi/ivlisi-2027/)[აგვისტოში 2027 31](https://besttraveler.ge/ka/turebi/agvisto-2027/)[სექტემბერში 2027 36](https://besttraveler.ge/ka/turebi/seqtemberi-2027/)[საახალწლო ტურები 2027 12](https://besttraveler.ge/ka/turebi/saakhaltslo-turebi-2027/)
+[იანვარში 2027 14](https://besttraveler.ge/ka/turebi/ianvari-2027/)[თებერვალში 2027 13](https://besttraveler.ge/ka/turebi/tebervali-2027/)[მარტში 2027 29](https://besttraveler.ge/ka/turebi/marti-2027/)[აპრილში 2027 45](https://besttraveler.ge/ka/turebi/aprili-2027/)[მაისში 2027 63](https://besttraveler.ge/ka/turebi/maisi-2027/)[ივნისში 2027 58](https://besttraveler.ge/ka/turebi/ivnisi-2027/)[ივლისში 2027 43](https://besttraveler.ge/ka/turebi/ivlisi-2027/)[აგვისტოში 2027 31](https://besttraveler.ge/ka/turebi/agvisto-2027/)[სექტემბერში 2027 36](https://besttraveler.ge/ka/turebi/seqtemberi-2027/)[საახალწლო ტურები 2027 7](https://besttraveler.ge/ka/turebi/saakhaltslo-turebi-2027/)
